@@ -129,7 +129,7 @@
 (function(){
   const ROOT=document.getElementById('bolt-bird-crossword');
   if(!ROOT || ROOT.dataset.started) return; ROOT.dataset.started='1';
-  const BASE='RAW_BASE_URL'; // Replace with your GitHub Pages base URL.
+  const BASE='https://craniumbolts.github.io/bolt-bird-crossword'; // Replace with your GitHub Pages base URL.
   const $=id=>ROOT.querySelector('#bbc-'+id);
   const today=new Date(), dateKey=[today.getFullYear(),String(today.getMonth()+1).padStart(2,'0'),String(today.getDate()).padStart(2,'0')].join('-');
   $('date').textContent=today.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
