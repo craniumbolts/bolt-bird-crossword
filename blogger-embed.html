@@ -268,3 +268,29 @@
   async function start(){try{if(BASE==='RAW_BASE_URL')throw new Error('Set RAW_BASE_URL in the embed code first.');const res=await fetch(BASE.replace(/\/$/,'')+'/puzzles/daily/'+dateKey+'.json');if(!res.ok)throw new Error('No puzzle published for '+dateKey+'.');puzzle=await res.json();entries=puzzle.entries||[];if(!entries.length)throw new Error('Puzzle file has no entries.');render();say('Select a clue or square to begin.');timer=setInterval(()=>{seconds++;$('time').textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')},1000)}catch(e){say(e.message+' Check back when today’s puzzle is published.')}}start();
 })();
 </script>
+
+/* Mobile width correction: use the phone viewport instead of the narrow
+   Blogger post column, while keeping the desktop layout unchanged. */
+@media screen and (max-width:760px){
+  #bolt-bird-crossword.bbc{
+    box-sizing:border-box!important;
+    width:calc(100vw - 24px)!important;
+    max-width:700px!important;
+    position:relative!important;
+    left:50%!important;
+    transform:translateX(-50%)!important;
+    margin:12px 0!important;
+  }
+  #bolt-bird-crossword.bbc .bbc-layout{
+    width:100%!important;
+    grid-template-columns:minmax(0,1fr)!important;
+  }
+  #bolt-bird-crossword.bbc .bbc-grid{
+    width:min(100%,430px)!important;
+    max-width:430px!important;
+    margin:0 auto!important;
+  }
+  #bolt-bird-crossword.bbc .bbc-cell input{
+    font-size:clamp(19px,5.5vw,27px)!important;
+  }
+}
