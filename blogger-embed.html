@@ -136,7 +136,20 @@
   #bolt-bird-crossword .bbc-board-wrap,
   #bolt-bird-crossword .bbc-clues{min-width:0;width:100%}
   #bolt-bird-crossword .bbc-grid{width:min(100%,430px)}
-}</style>
+}
+/* Mobile: full-width board first, clues below it. */
+@media screen and (max-width:760px){
+#bolt-bird-crossword.bbc .bbc-layout{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:14px!important;align-items:start!important}
+#bolt-bird-crossword.bbc .bbc-board-wrap{display:flex!important;flex-direction:column!important;width:100%!important;min-width:0!important}
+#bolt-bird-crossword.bbc .bbc-grid{display:grid!important;width:100%!important;max-width:430px!important;margin:0 auto!important;gap:2px!important}
+#bolt-bird-crossword.bbc .bbc-clues{display:block!important;width:100%!important;min-width:0!important;margin:0!important}
+#bolt-bird-crossword.bbc .bbc-tabs{display:flex!important;width:100%!important;margin:0 0 8px!important}
+#bolt-bird-crossword.bbc .bbc-clue-list{width:100%!important;max-height:300px!important}
+#bolt-bird-crossword.bbc .bbc-controls{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;width:100%!important}
+#bolt-bird-crossword.bbc .bbc-controls button{min-height:44px!important}
+#bolt-bird-crossword.bbc #bbc-check{grid-column:1/-1!important}
+}
+</style>
 
 <script>
 (function(){
