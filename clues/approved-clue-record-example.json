@@ -1,0 +1,13 @@
+{
+  "id": "EDITORIAL-EXAMPLE-001",
+  "answer": "TERN",
+  "display_answer": "Tern",
+  "clue": "A seabird in the family Laridae, often seen hovering before diving for fish.",
+  "category": "bird-identification",
+  "difficulty": "easy",
+  "source_urls": [
+    "https://example.org/source"
+  ],
+  "verified": false,
+  "editorial_status": "draft"
+}

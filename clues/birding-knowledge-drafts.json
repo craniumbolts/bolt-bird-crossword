@@ -1,0 +1,1042 @@
+[
+  {
+    "id": "KNW001",
+    "answer": "ORNITHOLOGY",
+    "clue": "The scientific study of birds.",
+    "category": "birding-knowledge",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW002",
+    "answer": "MIGRATION",
+    "clue": "Seasonal movement between breeding and non-breeding areas.",
+    "category": "migration",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW003",
+    "answer": "MOLT",
+    "clue": "The process of replacing feathers.",
+    "category": "bird-biology",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW004",
+    "answer": "ROOST",
+    "clue": "A place where birds rest, often overnight.",
+    "category": "behaviour",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW005",
+    "answer": "CLUTCH",
+    "clue": "The group of eggs laid in one nesting attempt.",
+    "category": "breeding",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW006",
+    "answer": "FLEDGLING",
+    "clue": "A young bird that has recently left the nest.",
+    "category": "life-stages",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW007",
+    "answer": "NESTLING",
+    "clue": "A young bird still in the nest.",
+    "category": "life-stages",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW008",
+    "answer": "INCUBATION",
+    "clue": "The process of keeping eggs warm during development.",
+    "category": "breeding",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW009",
+    "answer": "BROOD",
+    "clue": "The young birds produced in one nesting attempt.",
+    "category": "breeding",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW010",
+    "answer": "TERRITORY",
+    "clue": "An area defended by a bird or pair.",
+    "category": "behaviour",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW011",
+    "answer": "DISPLAY",
+    "clue": "A behaviour used to communicate, often during courtship.",
+    "category": "behaviour",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW012",
+    "answer": "COURTSHIP",
+    "clue": "Behaviour associated with attracting or selecting a mate.",
+    "category": "breeding",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW013",
+    "answer": "PREENING",
+    "clue": "Cleaning and arranging feathers with the bill.",
+    "category": "behaviour",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW014",
+    "answer": "PLUMAGE",
+    "clue": "A bird's collective covering of feathers.",
+    "category": "anatomy",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW015",
+    "answer": "WINGSPAN",
+    "clue": "The distance from one wingtip to the other when extended.",
+    "category": "anatomy",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW016",
+    "answer": "MANTLE",
+    "clue": "The upper back area of a bird between the shoulders.",
+    "category": "anatomy",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW017",
+    "answer": "CROWN",
+    "clue": "The top of a bird's head.",
+    "category": "anatomy",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW018",
+    "answer": "LORES",
+    "clue": "The area between the eye and the base of the bill.",
+    "category": "anatomy",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW019",
+    "answer": "RUMP",
+    "clue": "The lower back area just above the tail.",
+    "category": "anatomy",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW020",
+    "answer": "VENT",
+    "clue": "The external opening of the digestive and reproductive tracts.",
+    "category": "anatomy",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW021",
+    "answer": "NAPE",
+    "clue": "The back of a bird's neck.",
+    "category": "anatomy",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW022",
+    "answer": "BREAST",
+    "clue": "The front area of a bird's body below the throat.",
+    "category": "anatomy",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW023",
+    "answer": "BARB",
+    "clue": "One of the branches extending from a feather's central shaft.",
+    "category": "feathers",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW024",
+    "answer": "VANE",
+    "clue": "The flat surface of a feather formed by interlocking barbs.",
+    "category": "feathers",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW025",
+    "answer": "DOWN",
+    "clue": "Soft insulating feathers found beneath outer feathers.",
+    "category": "feathers",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW026",
+    "answer": "PRIMARY",
+    "clue": "A flight feather attached to the bird's hand or outer wing.",
+    "category": "feathers",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW027",
+    "answer": "SECONDARY",
+    "clue": "A flight feather attached along the ulna of the wing.",
+    "category": "feathers",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW028",
+    "answer": "COVERTS",
+    "clue": "Small feathers that cover the bases of larger wing feathers.",
+    "category": "feathers",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW029",
+    "answer": "MIMICRY",
+    "clue": "Imitation of another sound, appearance, or signal.",
+    "category": "behaviour",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW030",
+    "answer": "VOCALISATION",
+    "clue": "A sound produced by a bird, including calls and songs.",
+    "category": "sounds",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW031",
+    "answer": "SONOGRAM",
+    "clue": "A visual representation of sound frequency over time.",
+    "category": "sounds",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW032",
+    "answer": "CALL",
+    "clue": "A bird sound often used for contact, alarm, or other communication.",
+    "category": "sounds",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW033",
+    "answer": "SONG",
+    "clue": "A vocalisation often associated with territory or mate attraction.",
+    "category": "sounds",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW034",
+    "answer": "ALTRICIAL",
+    "clue": "Describing young that hatch helpless and poorly developed.",
+    "category": "life-stages",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW035",
+    "answer": "PRECOCIAL",
+    "clue": "Describing young that hatch relatively well-developed and mobile.",
+    "category": "life-stages",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW036",
+    "answer": "DIMORPHISM",
+    "clue": "A difference in appearance between sexes of a species.",
+    "category": "identification",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW037",
+    "answer": "CAMOUFLAGE",
+    "clue": "Colouring or pattern that helps an animal blend with its surroundings.",
+    "category": "adaptation",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW038",
+    "answer": "MIGRANT",
+    "clue": "A bird that moves seasonally between geographic areas.",
+    "category": "migration",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW039",
+    "answer": "RESIDENT",
+    "clue": "A bird that remains in a region throughout the year.",
+    "category": "migration",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW040",
+    "answer": "VAGRANT",
+    "clue": "A bird recorded outside its usual range, often far from it.",
+    "category": "distribution",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW041",
+    "answer": "ENDEMIC",
+    "clue": "Native to and restricted to a particular geographic area.",
+    "category": "distribution",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW042",
+    "answer": "INTRODUCED",
+    "clue": "Brought by people, deliberately or accidentally, beyond its native range.",
+    "category": "distribution",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW043",
+    "answer": "PELAGIC",
+    "clue": "Relating to the open sea, away from the coast.",
+    "category": "habitat",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW044",
+    "answer": "RIPARIAN",
+    "clue": "Relating to the banks of rivers or streams.",
+    "category": "habitat",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW045",
+    "answer": "ESTUARY",
+    "clue": "A coastal area where freshwater mixes with seawater.",
+    "category": "habitat",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW046",
+    "answer": "MUDFLAT",
+    "clue": "A coastal wetland exposed at low tide.",
+    "category": "habitat",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW047",
+    "answer": "CANOPY",
+    "clue": "The upper layer of branches and foliage in a forest.",
+    "category": "habitat",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW048",
+    "answer": "UNDERSTORY",
+    "clue": "The vegetation layer beneath a forest canopy.",
+    "category": "habitat",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW049",
+    "answer": "WETLAND",
+    "clue": "Land saturated or covered with water for at least part of the year.",
+    "category": "habitat",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW050",
+    "answer": "ROOSTING",
+    "clue": "The act of settling to rest, often communally.",
+    "category": "behaviour",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW051",
+    "answer": "FORAGING",
+    "clue": "Searching for and obtaining food.",
+    "category": "feeding",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW052",
+    "answer": "GLEANING",
+    "clue": "Picking food items from foliage, bark, or other surfaces.",
+    "category": "feeding",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW053",
+    "answer": "HOVERING",
+    "clue": "Remaining in the air in one place by rapid wingbeats.",
+    "category": "flight",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW054",
+    "answer": "SOARING",
+    "clue": "Staying aloft using rising air with little or no flapping.",
+    "category": "flight",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW055",
+    "answer": "THERMAL",
+    "clue": "A rising column of warm air that can help birds gain height.",
+    "category": "flight",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW056",
+    "answer": "MURMURATION",
+    "clue": "A coordinated flocking display often made by starlings.",
+    "category": "behaviour",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW057",
+    "answer": "FLOCK",
+    "clue": "A group of birds gathered together.",
+    "category": "behaviour",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW058",
+    "answer": "COLONY",
+    "clue": "A group of birds nesting close together.",
+    "category": "breeding",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW059",
+    "answer": "LEK",
+    "clue": "A gathering area where males display to attract females.",
+    "category": "breeding",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW060",
+    "answer": "BANDING",
+    "clue": "Attaching an identification ring or band to a bird for research.",
+    "category": "research",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW061",
+    "answer": "RINGING",
+    "clue": "The practice of marking birds with numbered rings for study.",
+    "category": "research",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW062",
+    "answer": "TRANSECT",
+    "clue": "A fixed line or route along which wildlife is surveyed.",
+    "category": "research",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW063",
+    "answer": "POINTCOUNT",
+    "clue": "A bird survey method in which an observer records birds from a fixed point.",
+    "category": "research",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW064",
+    "answer": "CHECKLIST",
+    "clue": "A list recording bird species observed during a visit or survey.",
+    "category": "birding-practice",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW065",
+    "answer": "FIELDGUIDE",
+    "clue": "A reference used to identify birds in the field.",
+    "category": "birding-equipment",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW066",
+    "answer": "BINOCULARS",
+    "clue": "An optical instrument with two barrels used for distant viewing.",
+    "category": "birding-equipment",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW067",
+    "answer": "SPOTTINGSCOPE",
+    "clue": "A high-magnification optical instrument used to view distant subjects.",
+    "category": "birding-equipment",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW068",
+    "answer": "ETHOGRAM",
+    "clue": "A catalogue of defined behaviours used in animal observation.",
+    "category": "research",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW069",
+    "answer": "SUBSPECIES",
+    "clue": "A geographically distinct population within a species, recognised taxonomically.",
+    "category": "taxonomy",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW070",
+    "answer": "TAXONOMY",
+    "clue": "The science of naming and classifying organisms.",
+    "category": "taxonomy",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW071",
+    "answer": "GENUS",
+    "clue": "A taxonomic rank above species and below family.",
+    "category": "taxonomy",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW072",
+    "answer": "FAMILY",
+    "clue": "A taxonomic rank above genus and below order.",
+    "category": "taxonomy",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW073",
+    "answer": "SPECIES",
+    "clue": "A basic unit of biological classification.",
+    "category": "taxonomy",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW074",
+    "answer": "HYBRID",
+    "clue": "An offspring resulting from parents of different species or taxa.",
+    "category": "taxonomy",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW075",
+    "answer": "MORPH",
+    "clue": "A distinct form or appearance within a species.",
+    "category": "identification",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW076",
+    "answer": "IRIDESCENCE",
+    "clue": "A colour effect that changes with viewing angle due to light reflection.",
+    "category": "plumage",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW077",
+    "answer": "ECLIPSEPLUMAGE",
+    "clue": "A temporary, often less-bright plumage worn by some birds outside breeding season.",
+    "category": "plumage",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW078",
+    "answer": "BROODPARASITISM",
+    "clue": "A reproductive strategy in which a bird lays eggs in another bird's nest.",
+    "category": "breeding",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW079",
+    "answer": "MIMETIC",
+    "clue": "Resembling another organism or object in appearance or sound.",
+    "category": "adaptation",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW080",
+    "answer": "GAPE",
+    "clue": "The fleshy edges or opening at the sides of a bird's bill.",
+    "category": "anatomy",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW081",
+    "answer": "CULMEN",
+    "clue": "The upper ridge of a bird's bill.",
+    "category": "anatomy",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW082",
+    "answer": "TARSUS",
+    "clue": "The lower leg segment between the ankle and toes in birds.",
+    "category": "anatomy",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW083",
+    "answer": "WEBBING",
+    "clue": "Skin joining the toes, aiding swimming in many waterbirds.",
+    "category": "anatomy",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW084",
+    "answer": "PELLAGE",
+    "clue": "A covering of hair or fur; not the correct term for bird feathers.",
+    "category": "terminology-trap",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW085",
+    "answer": "KEEL",
+    "clue": "A ridge on the sternum where major flight muscles attach.",
+    "category": "anatomy",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW086",
+    "answer": "CROP",
+    "clue": "An expandable part of the oesophagus used to store food temporarily.",
+    "category": "anatomy",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW087",
+    "answer": "GIZZARD",
+    "clue": "A muscular part of the stomach that grinds food.",
+    "category": "anatomy",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW088",
+    "answer": "REGURGITATION",
+    "clue": "Bringing swallowed food back up from the digestive tract.",
+    "category": "feeding",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW089",
+    "answer": "PELLET",
+    "clue": "A compact mass of indigestible material regurgitated by some birds.",
+    "category": "feeding",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW090",
+    "answer": "RAPTOR",
+    "clue": "A bird of prey, typically with hooked bill and strong feet.",
+    "category": "bird-groups",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW091",
+    "answer": "WADER",
+    "clue": "A bird adapted to feeding in shallow water or on wet shorelines.",
+    "category": "bird-groups",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW092",
+    "answer": "PASSERINE",
+    "clue": "A perching bird belonging to the order Passeriformes.",
+    "category": "bird-groups",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW093",
+    "answer": "WATERFOWL",
+    "clue": "A broad group of water-associated birds, including ducks, geese, and swans.",
+    "category": "bird-groups",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW094",
+    "answer": "SEABIRD",
+    "clue": "A bird ecologically associated with the marine environment.",
+    "category": "bird-groups",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW095",
+    "answer": "SCAVENGER",
+    "clue": "An animal that feeds on dead organisms.",
+    "category": "feeding",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW096",
+    "answer": "NECTARIVORE",
+    "clue": "An animal that feeds primarily on nectar.",
+    "category": "feeding",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW097",
+    "answer": "INSECTIVORE",
+    "clue": "An animal that feeds primarily on insects.",
+    "category": "feeding",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW098",
+    "answer": "FRUGIVORE",
+    "clue": "An animal that feeds primarily on fruit.",
+    "category": "feeding",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW099",
+    "answer": "GRANIVORE",
+    "clue": "An animal that feeds primarily on seeds or grains.",
+    "category": "feeding",
+    "difficulty": "medium",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW100",
+    "answer": "CARNIVORE",
+    "clue": "An animal that feeds primarily on other animals.",
+    "category": "feeding",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW101",
+    "answer": "OMNIVORE",
+    "clue": "An animal that eats both plant and animal matter.",
+    "category": "feeding",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW102",
+    "answer": "BILL",
+    "clue": "The hard projecting mouthpart of a bird; also called the beak.",
+    "category": "anatomy",
+    "difficulty": "easy",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW103",
+    "answer": "FURCULA",
+    "clue": "The fused collarbones, commonly called the wishbone.",
+    "category": "anatomy",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "KNW104",
+    "answer": "SYRINX",
+    "clue": "The vocal organ of birds, located near the base of the trachea.",
+    "category": "anatomy",
+    "difficulty": "hard",
+    "source_urls": [],
+    "verified": false,
+    "editorial_status": "draft"
+  }
+]

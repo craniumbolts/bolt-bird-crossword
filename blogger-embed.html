@@ -1,0 +1,119 @@
+<!-- Bolt Bird Crossword — Blogger embed
+     Replace RAW_BASE_URL with your GitHub Pages base URL.
+     Example: https://YOURNAME.github.io/YOURREPO
+-->
+<div id="bolt-bird-crossword" class="bbc">
+  <header class="bbc-head">
+    <div>
+      <div class="bbc-kicker">CRANIUM BOLTS GAMES</div>
+      <h2>Bolt Bird Crossword</h2>
+      <p class="bbc-sub">Mini Edition · Daily birding challenge</p>
+    </div>
+    <div class="bbc-date" id="bbc-date"></div>
+  </header>
+  <div class="bbc-stats">
+    <div><small>TIME</small><strong id="bbc-time">00:00</strong></div>
+    <div><small>HINTS</small><strong id="bbc-hints">0</strong></div>
+    <div><small>STREAK</small><strong id="bbc-streak">0 days</strong></div>
+  </div>
+  <div class="bbc-layout">
+    <section class="bbc-board-wrap">
+      <div id="bbc-status" class="bbc-status" role="status">Loading today's puzzle…</div>
+      <div id="bbc-grid" class="bbc-grid" aria-label="Crossword grid"></div>
+      <div class="bbc-controls">
+        <button type="button" id="bbc-prev">◀ Previous</button>
+        <button type="button" id="bbc-next">Next ▶</button>
+        <button type="button" id="bbc-reveal-letter">Reveal letter</button>
+        <button type="button" id="bbc-reveal-word">Reveal word</button>
+        <button type="button" id="bbc-check">Check</button>
+      </div>
+    </section>
+    <aside class="bbc-clues">
+      <div class="bbc-tabs">
+        <button type="button" class="active" data-tab="across">Across</button>
+        <button type="button" data-tab="down">Down</button>
+      </div>
+      <div id="bbc-across" class="bbc-clue-list"></div>
+      <div id="bbc-down" class="bbc-clue-list" hidden></div>
+    </aside>
+  </div>
+  <div id="bbc-finish" class="bbc-finish" hidden>
+    <h3>Birding brilliance!</h3>
+    <p id="bbc-finish-text"></p>
+    <button type="button" id="bbc-share">Share result</button>
+  </div>
+  <footer class="bbc-foot">A new mini crossword every day. Happy birding!</footer>
+</div>
+
+<style>
+.bbc{--ink:#20352d;--green:#246b50;--pale:#edf4ee;--line:#b9c9bd;max-width:900px;margin:18px auto;padding:18px;border:1px solid #d8e2da;border-radius:18px;background:#fbfdfb;color:var(--ink);font-family:Arial,sans-serif;box-sizing:border-box}
+.bbc *{box-sizing:border-box}.bbc-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.bbc-kicker{font-size:10px;letter-spacing:2px;font-weight:700;color:var(--green)}.bbc h2{margin:5px 0;font-size:clamp(23px,4vw,32px)}.bbc-sub{margin:0;color:#607269;font-size:14px}.bbc-date{font-size:12px;color:#607269;text-align:right;padding-top:6px}
+.bbc-stats{display:flex;gap:10px;margin:18px 0}.bbc-stats>div{background:var(--pale);border-radius:10px;padding:9px 14px;min-width:85px}.bbc-stats small{display:block;font-size:9px;letter-spacing:1px;color:#607269}.bbc-stats strong{font-size:18px}
+.bbc-layout{display:grid;grid-template-columns:minmax(250px,1.1fr) minmax(220px,.9fr);gap:20px}.bbc-status{font-size:13px;color:#607269;min-height:24px;margin-bottom:8px}.bbc-grid{display:grid;gap:3px;width:min(100%,430px);margin:auto;touch-action:manipulation}.bbc-cell{position:relative;aspect-ratio:1;background:#fff;border:1px solid var(--line);min-width:0}.bbc-cell.block{background:#20352d;border-color:#20352d}.bbc-cell input{width:100%;height:100%;border:0;background:transparent;text-align:center;text-transform:uppercase;font-size:clamp(15px,3vw,23px);font-weight:700;color:var(--ink);padding:0;outline:none}.bbc-cell.selected{background:#dceee1}.bbc-cell.active-word{background:#edf5ee}.bbc-cell input:focus{background:#dceee1}.bbc-number{position:absolute;top:2px;left:3px;font-size:8px;line-height:1;pointer-events:none;color:#50645a}
+.bbc-controls{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.bbc button{border:1px solid #b9c9bd;background:white;color:var(--ink);border-radius:8px;padding:9px 11px;font-weight:600;cursor:pointer}.bbc button:hover{background:var(--pale)}.bbc button:disabled{opacity:.45;cursor:not-allowed}
+.bbc-tabs{display:flex;gap:6px;border-bottom:1px solid #d8e2da;margin-bottom:10px}.bbc-tabs button{border:0;border-radius:8px 8px 0 0}.bbc-tabs button.active{background:var(--green);color:white}.bbc-clue-list{max-height:410px;overflow:auto}.bbc-clue{display:block;width:100%;text-align:left;margin:0 0 5px;border:0!important;background:transparent!important;font-weight:400!important;line-height:1.35}.bbc-clue b{display:inline-block;min-width:25px;color:var(--green)}.bbc-clue.active{background:var(--pale)!important;font-weight:700!important}
+.bbc-finish{margin-top:18px;padding:16px;background:var(--pale);border-radius:12px}.bbc-finish h3{margin:0 0 5px}.bbc-foot{text-align:center;margin-top:18px;color:#708078;font-size:11px}
+@media(max-width:650px){.bbc{padding:12px}.bbc-layout{grid-template-columns:1fr}.bbc-clue-list{max-height:230px}.bbc-date{font-size:10px}.bbc-stats{gap:6px}.bbc-stats>div{flex:1;min-width:0;padding:8px}.bbc-controls button{flex:1 1 42%}}
+</style>
+
+<script>
+(function(){
+  const ROOT=document.getElementById('bolt-bird-crossword');
+  if(!ROOT || ROOT.dataset.started) return; ROOT.dataset.started='1';
+  const BASE='RAW_BASE_URL'; // Replace with your GitHub Pages base URL.
+  const $=id=>ROOT.querySelector('#bbc-'+id);
+  const today=new Date(), dateKey=[today.getFullYear(),String(today.getMonth()+1).padStart(2,'0'),String(today.getDate()).padStart(2,'0')].join('-');
+  $('date').textContent=today.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
+  let puzzle=null, entries=[], cells=[], current=null, direction='across', started=Date.now(), seconds=0, hints=0, timer=null;
+  const key='boltBirdCrossword.v1';
+  function readStore(){try{return JSON.parse(localStorage.getItem(key)||'{}')}catch(e){return {}}}
+  function saveStore(v){try{localStorage.setItem(key,JSON.stringify(v))}catch(e){}}
+  function streak(){const s=readStore(),last=s.lastDate;let n=s.streak||0;if(last===dateKey)return n;return n}
+  $('streak').textContent=streak()+' days';
+  function say(msg){$('status').textContent=msg}
+  function coords(e){let out=[];let dr=e.direction==='across'?0:1,dc=e.direction==='across'?1:0;for(let i=0;i<e.answer.length;i++)out.push([e.row+dr*i,e.col+dc*i]);return out}
+  function entryAt(r,c,dir){return entries.find(e=>e.direction===dir&&coords(e).some(([a,b])=>a===r&&b===c))}
+  function render(){
+    const g=puzzle.grid,rows=g.rows,cols=g.cols;cells=Array.from({length:rows},()=>Array(cols).fill(null));
+    const starts={};entries.forEach(e=>starts[e.row+','+e.col]=e.number);
+    const grid=$('grid');grid.innerHTML='';grid.style.gridTemplateColumns=`repeat(${cols},1fr)`;
+    for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+      const wrap=document.createElement('div'),blocked=g.cells[r][c]===null;
+      wrap.className='bbc-cell'+(blocked?' block':'');wrap.dataset.r=r;wrap.dataset.c=c;
+      if(!blocked){const input=document.createElement('input');input.maxLength=1;input.autocomplete='off';input.autocapitalize='characters';input.setAttribute('aria-label',`Row ${r+1}, column ${c+1}`);
+        input.addEventListener('focus',()=>selectCell(r,c));input.addEventListener('click',()=>{if(current&&coords(current).some(([a,b])=>a===r&&b===c)){const other=entryAt(r,c,direction==='across'?'down':'across');if(other){direction=other.direction;selectCell(r,c)}}});
+        input.addEventListener('input',()=>{input.value=input.value.replace(/[^a-z]/ig,'').slice(-1).toUpperCase();if(input.value)move(1);checkComplete()});
+        input.addEventListener('keydown',ev=>{if(ev.key==='Backspace'&&!input.value){move(-1);ev.preventDefault()}else if(ev.key==='ArrowRight'){direction='across';move(1);ev.preventDefault()}else if(ev.key==='ArrowDown'){direction='down';move(1);ev.preventDefault()}else if(ev.key==='ArrowLeft'){direction='across';move(-1);ev.preventDefault()}else if(ev.key==='ArrowUp'){direction='down';move(-1);ev.preventDefault()}else if(ev.key===' '){direction=direction==='across'?'down':'across';selectCell(r,c);ev.preventDefault()}});
+        wrap.appendChild(input);cells[r][c]=input;if(starts[r+','+c]){const num=document.createElement('span');num.className='bbc-number';num.textContent=starts[r+','+c];wrap.appendChild(num)}
+      }
+      grid.appendChild(wrap);
+    }
+    ['across','down'].forEach(d=>{const box=$(''+d);box.innerHTML='';entries.filter(e=>e.direction===d).sort((a,b)=>a.number-b.number).forEach(e=>{const b=document.createElement('button');b.className='bbc-clue';b.innerHTML='<b>'+e.number+'</b>'+escapeHtml(e.clue);b.addEventListener('click',()=>{direction=d;selectCell(e.row,e.col)});b.dataset.number=e.number;box.appendChild(b)})});
+    const first=entries.find(e=>e.direction==='across')||entries[0];direction=first.direction;selectCell(first.row,first.col);
+  }
+  function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+  function selectCell(r,c){if(!cells[r]||!cells[r][c])return;let e=entryAt(r,c,direction);if(!e){e=entryAt(r,c,direction==='across'?'down':'across');if(e)direction=e.direction}if(!e)return;current=e;
+    ROOT.querySelectorAll('.bbc-cell').forEach(x=>x.classList.remove('selected','active-word'));
+    coords(e).forEach(([a,b])=>{const el=cells[a][b];if(el)el.parentElement.classList.add('active-word')});
+    cells[r][c].parentElement.classList.add('selected');
+    ROOT.querySelectorAll('.bbc-clue').forEach(x=>x.classList.toggle('active',Number(x.dataset.number)===e.number&&x.parentElement.id==='bbc-'+direction));
+    $('across').hidden=direction!=='across';$('down').hidden=direction!=='down';
+    const active=ROOT.querySelector('.bbc-clue.active');if(active)active.scrollIntoView({block:'nearest'});
+    cells[r][c].focus({preventScroll:true});
+  }
+  function move(step){if(!current)return;let path=coords(current),idx=path.findIndex(([r,c])=>cells[r][c]===document.activeElement);if(idx<0)idx=0;for(let i=idx+step;i>=0&&i<path.length;i+=step){let [r,c]=path[i];if(cells[r][c]){cells[r][c].focus();return}}}
+  function wordCells(e){return coords(e).map(([r,c])=>cells[r][c])}
+  function revealWord(){if(!current)return;wordCells(current).forEach((el,i)=>el.value=current.answer[i]);hints++;updateHints();checkComplete()}
+  function revealLetter(){if(!current)return;const path=wordCells(current);let i=path.findIndex((el,i)=>el.value!==current.answer[i]);if(i<0)i=0;path[i].value=current.answer[i];hints++;updateHints();checkComplete()}
+  function updateHints(){$('hints').textContent=hints}
+  function check(){let wrong=0,blank=0;entries.forEach(e=>wordCells(e).forEach((el,i)=>{if(!el.value)blank++;else if(el.value!==e.answer[i])wrong++}));say(blank?'There are '+blank+' empty squares.' : wrong?'Some letters need another look.':'All filled letters are correct!');checkComplete()}
+  function checkComplete(){if(!entries.length)return;const done=entries.every(e=>wordCells(e).every((el,i)=>el&&el.value===e.answer[i]));if(done)finish()}
+  function finish(){if(!$('finish').hidden)return;clearInterval(timer);const s=readStore(),yesterday=new Date(today);yesterday.setDate(today.getDate()-1);const y=[yesterday.getFullYear(),String(yesterday.getMonth()+1).padStart(2,'0'),String(yesterday.getDate()).padStart(2,'0')].join('-');s.streak=s.lastDate===y?(s.streak||0)+1:s.lastDate===dateKey?(s.streak||1):1;s.lastDate=dateKey;saveStore(s);$('streak').textContent=s.streak+' days';$('finish-text').textContent='Completed in '+$('time').textContent+' with '+hints+' hint(s).';$('finish').hidden=false;say('Puzzle complete — well done!')}
+  $('prev').onclick=()=>{if(!current)return;let list=entries.filter(e=>e.direction===direction).sort((a,b)=>a.number-b.number),i=list.indexOf(current);selectCell(list[(i-1+list.length)%list.length].row,list[(i-1+list.length)%list.length].col)};
+  $('next').onclick=()=>{if(!current)return;let list=entries.filter(e=>e.direction===direction).sort((a,b)=>a.number-b.number),i=list.indexOf(current);selectCell(list[(i+1)%list.length].row,list[(i+1)%list.length].col)};
+  $('reveal-letter').onclick=revealLetter;$('reveal-word').onclick=revealWord;$('check').onclick=check;
+  ROOT.querySelectorAll('.bbc-tabs button').forEach(b=>b.onclick=()=>{ROOT.querySelectorAll('.bbc-tabs button').forEach(x=>x.classList.toggle('active',x===b));direction=b.dataset.tab;$('across').hidden=direction!=='across';$('down').hidden=direction!=='down';if(current){const p=coords(current)[0],e=entryAt(p[0],p[1],direction);if(e)selectCell(e.row,e.col)}});
+  $('share').onclick=async()=>{const text='I completed Bolt Bird Crossword in '+$('time').textContent+' with '+hints+' hint(s)! 🐦';try{if(navigator.share)await navigator.share({text});else{await navigator.clipboard.writeText(text);say('Result copied to clipboard.')}}catch(e){}};
+  async function start(){try{if(BASE==='RAW_BASE_URL')throw new Error('Set RAW_BASE_URL in the embed code first.');const res=await fetch(BASE.replace(/\/$/,'')+'/puzzles/daily/'+dateKey+'.json');if(!res.ok)throw new Error('No puzzle published for '+dateKey+'.');puzzle=await res.json();entries=puzzle.entries||[];if(!entries.length)throw new Error('Puzzle file has no entries.');render();say('Select a clue or square to begin.');timer=setInterval(()=>{seconds++;$('time').textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')},1000)}catch(e){say(e.message+' Check back when today’s puzzle is published.')}}start();
+})();
+</script>
