@@ -1,0 +1,80 @@
+[
+  {
+    "id": "BB001",
+    "answer": "HERON",
+    "display_answer": "Heron",
+    "clue": "A long-legged water-edge bird that often waits still before striking at prey.",
+    "category": "bird-identification",
+    "difficulty": "easy",
+    "source_urls": [
+      "https://www.bbcearth.com/factfiles/animals/birds/heron"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BB002",
+    "answer": "IBIS",
+    "display_answer": "Ibis",
+    "clue": "A wading bird; members of this group have curved bills, often used to probe mud.",
+    "category": "bird-identification",
+    "difficulty": "easy",
+    "source_urls": [
+      "https://www.audubon.org/magazine/ask-kenn-egret-ibis-flamingo-heron-stork-whats-difference"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BB003",
+    "answer": "TERN",
+    "display_answer": "Tern",
+    "clue": "A graceful open-water bird that dives to catch fish near the surface.",
+    "category": "bird-identification",
+    "difficulty": "easy",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Common_Tern"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BB004",
+    "answer": "CRANE",
+    "display_answer": "Crane",
+    "clue": "A member of the Gruidae family; the Whooping Crane is one example.",
+    "category": "bird-identification",
+    "difficulty": "easy",
+    "source_urls": [
+      "https://www.allaboutbirds.org/guide/Whooping_Crane"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BB005",
+    "answer": "OWL",
+    "display_answer": "Owl",
+    "clue": "A bird group commonly associated with nighttime activity and hunting.",
+    "category": "bird-identification",
+    "difficulty": "easy",
+    "source_urls": [
+      "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/birdsunit1.pdf"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BB006",
+    "answer": "SWAN",
+    "display_answer": "Swan",
+    "clue": "A type of waterfowl, grouped with ducks and geese in this bird guide.",
+    "category": "bird-identification",
+    "difficulty": "easy",
+    "source_urls": [
+      "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/birdsunit1.pdf"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
