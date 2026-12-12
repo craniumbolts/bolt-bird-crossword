@@ -149,6 +149,61 @@
 #bolt-bird-crossword.bbc .bbc-controls button{min-height:44px!important}
 #bolt-bird-crossword.bbc #bbc-check{grid-column:1/-1!important}
 }
+
+/* Final mobile sizing override: let the game use the Blogger content width.
+   Avoid viewport breakout/centering transforms that can shrink or clip it. */
+@media screen and (max-width:760px){
+  #bolt-bird-crossword.bbc{
+    display:block!important;
+    position:static!important;
+    left:auto!important;
+    transform:none!important;
+    width:100%!important;
+    max-width:100%!important;
+    min-width:0!important;
+    margin:12px 0!important;
+    padding:12px!important;
+  }
+  #bolt-bird-crossword.bbc .bbc-layout{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    width:100%!important;
+    gap:14px!important;
+  }
+  #bolt-bird-crossword.bbc .bbc-board-wrap,
+  #bolt-bird-crossword.bbc .bbc-clues{
+    width:100%!important;
+    min-width:0!important;
+    max-width:100%!important;
+  }
+  #bolt-bird-crossword.bbc .bbc-grid{
+    width:min(100%,430px)!important;
+    max-width:430px!important;
+    margin:0 auto!important;
+  }
+  #bolt-bird-crossword.bbc .bbc-cell{
+    min-width:0!important;
+  }
+  #bolt-bird-crossword.bbc .bbc-cell input{
+    font-size:clamp(18px,5vw,25px)!important;
+  }
+  #bolt-bird-crossword.bbc .bbc-clue-list{
+    max-height:300px!important;
+    width:100%!important;
+  }
+  #bolt-bird-crossword.bbc .bbc-controls{
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    width:100%!important;
+  }
+  #bolt-bird-crossword.bbc .bbc-controls button{
+    min-height:44px!important;
+  }
+  #bolt-bird-crossword.bbc #bbc-check{
+    grid-column:1/-1!important;
+  }
+}
+
 </style>
 
 <script>
