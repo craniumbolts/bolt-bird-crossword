@@ -81,8 +81,8 @@
   .bbc-controls button{font-size:12px}
 }
 
-/* Standalone Blogger page: break the game out of the narrow post column
-   and reclaim the sidebar space, without changing other Blogger pages. */
+/* Standalone Blogger page: expand the game beyond Blogger's narrow
+   post column on this page only. Keep the theme header/banner intact. */
 @supports selector(body:has(#bolt-bird-crossword)){
   body:has(#bolt-bird-crossword) .sidebar-container,
   body:has(#bolt-bird-crossword) #sidebar,
@@ -91,39 +91,52 @@
   body:has(#bolt-bird-crossword) .blog-pager{
     display:none!important;
   }
-  body:has(#bolt-bird-crossword) .main-outer,
-  body:has(#bolt-bird-crossword) .main-inner,
   body:has(#bolt-bird-crossword) .content-outer,
   body:has(#bolt-bird-crossword) .content-inner,
+  body:has(#bolt-bird-crossword) .main-outer,
+  body:has(#bolt-bird-crossword) .main-inner,
   body:has(#bolt-bird-crossword) .column-center-outer,
   body:has(#bolt-bird-crossword) .column-center-inner,
+  body:has(#bolt-bird-crossword) #main,
   body:has(#bolt-bird-crossword) .main,
   body:has(#bolt-bird-crossword) .post-outer,
-  body:has(#bolt-bird-crossword) .post-body{
+  body:has(#bolt-bird-crossword) .post,
+  body:has(#bolt-bird-crossword) .post-body,
+  body:has(#bolt-bird-crossword) .post-body-container{
+    box-sizing:border-box!important;
     width:100%!important;
     max-width:none!important;
     min-width:0!important;
     margin-left:0!important;
     margin-right:0!important;
+    float:none!important;
+  }
+  body:has(#bolt-bird-crossword) .post-body:has(#bolt-bird-crossword),
+  body:has(#bolt-bird-crossword) .post:has(#bolt-bird-crossword),
+  body:has(#bolt-bird-crossword) .post-outer:has(#bolt-bird-crossword){
+    overflow:visible!important;
   }
 }
 @media(max-width:760px){
   #bolt-bird-crossword.bbc{
-    width:100vw!important;
-    max-width:100vw!important;
-    position:relative;
-    left:50%;
-    transform:translateX(-50%);
-    margin:10px 0!important;
-    border-left:0;
-    border-right:0;
-    border-radius:0;
-    padding:14px max(12px,env(safe-area-inset-left))!important;
+    display:block!important;
+    box-sizing:border-box!important;
+    width:calc(100vw - 20px)!important;
+    max-width:calc(100vw - 20px)!important;
+    position:relative!important;
+    left:50%!important;
+    transform:translateX(-50%)!important;
+    margin:12px 0!important;
+    padding:14px 12px!important;
+    border-left:1px solid #d8e2da!important;
+    border-right:1px solid #d8e2da!important;
+    border-radius:12px!important;
   }
   #bolt-bird-crossword .bbc-layout{grid-template-columns:minmax(0,1fr)}
+  #bolt-bird-crossword .bbc-board-wrap,
+  #bolt-bird-crossword .bbc-clues{min-width:0;width:100%}
   #bolt-bird-crossword .bbc-grid{width:min(100%,430px)}
-}
-</style>
+}</style>
 
 <script>
 (function(){
