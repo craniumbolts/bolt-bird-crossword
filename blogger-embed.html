@@ -103,26 +103,8 @@
   body:has(#bolt-bird-crossword) .blog-pager{
     display:none!important;
   }
-  body:has(#bolt-bird-crossword) .content-outer,
-  body:has(#bolt-bird-crossword) .content-inner,
-  body:has(#bolt-bird-crossword) .main-outer,
-  body:has(#bolt-bird-crossword) .main-inner,
-  body:has(#bolt-bird-crossword) .column-center-outer,
-  body:has(#bolt-bird-crossword) .column-center-inner,
-  body:has(#bolt-bird-crossword) #main,
-  body:has(#bolt-bird-crossword) .main,
-  body:has(#bolt-bird-crossword) .post-outer,
-  body:has(#bolt-bird-crossword) .post,
-  body:has(#bolt-bird-crossword) .post-body,
-  body:has(#bolt-bird-crossword) .post-body-container{
-    box-sizing:border-box!important;
-    width:100%!important;
-    max-width:none!important;
-    min-width:0!important;
-    margin-left:0!important;
-    margin-right:0!important;
-    float:none!important;
-  }
+  /* Let Blogger's theme manage the desktop main-column/sidebar layout.
+     The game itself retains its own max-width and responsive sizing. */
   body:has(#bolt-bird-crossword) .post-body:has(#bolt-bird-crossword),
   body:has(#bolt-bird-crossword) .post:has(#bolt-bird-crossword),
   body:has(#bolt-bird-crossword) .post-outer:has(#bolt-bird-crossword){
