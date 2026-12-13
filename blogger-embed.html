@@ -11,6 +11,12 @@
     </div>
     <div class="bbc-head-actions"><div class="bbc-date" id="bbc-date"></div><button type="button" class="bbc-exit-mobile" id="bbc-exit-mobile" aria-label="Exit fullscreen">✕ Exit</button></div>
   </header>
+  <nav class="bbc-levels" aria-label="Choose crossword difficulty">
+    <span class="bbc-level-label">DIFFICULTY</span>
+    <button type="button" class="bbc-level active" data-level="easy" aria-pressed="true">🟢 Easy</button>
+    <button type="button" class="bbc-level" data-level="medium" aria-pressed="false">🟡 Medium</button>
+    <button type="button" class="bbc-level" data-level="expert" aria-pressed="false">🔴 Expert</button>
+  </nav>
   <div class="bbc-stats">
     <div><small>TIME</small><strong id="bbc-time">00:00</strong></div>
     <div><small>HINTS</small><strong id="bbc-hints">0</strong></div>
@@ -48,6 +54,7 @@
 <style>
 .bbc{--ink:#20352d;--green:#246b50;--pale:#edf4ee;--line:#b9c9bd;max-width:900px;margin:18px auto;padding:18px;border:1px solid #d8e2da;border-radius:18px;background:#fbfdfb;color:var(--ink);font-family:Arial,sans-serif;box-sizing:border-box}
 .bbc *{box-sizing:border-box}.bbc-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}.bbc-kicker{font-size:10px;letter-spacing:2px;font-weight:700;color:var(--green)}.bbc h2{margin:5px 0;font-size:clamp(23px,4vw,32px)}.bbc-sub{margin:0;color:#607269;font-size:14px}.bbc-date{font-size:12px;color:#607269;text-align:right;padding-top:6px}
+.bbc-levels{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:16px 0 10px}.bbc-level-label{font-size:10px;letter-spacing:1px;font-weight:700;color:#607269;margin-right:3px}.bbc button.bbc-level{border:1px solid #b9c9bd;border-radius:999px;padding:9px 15px;background:#fff;font-size:13px}.bbc button.bbc-level.active{background:var(--green);border-color:var(--green);color:#fff}.bbc button.bbc-level:focus-visible{outline:3px solid #9bc7aa;outline-offset:2px}
 .bbc-stats{display:flex;gap:10px;margin:18px 0}.bbc-stats>div{background:var(--pale);border-radius:10px;padding:9px 14px;min-width:85px}.bbc-stats small{display:block;font-size:9px;letter-spacing:1px;color:#607269}.bbc-stats strong{font-size:18px}
 .bbc-layout{display:grid;grid-template-columns:minmax(250px,1.1fr) minmax(220px,.9fr);gap:20px}.bbc-status{font-size:13px;color:#607269;min-height:24px;margin-bottom:8px}.bbc-grid{display:grid;gap:3px;width:min(100%,430px);margin:auto;touch-action:manipulation}.bbc-cell{position:relative;aspect-ratio:1;background:#fff;border:1px solid var(--line);min-width:0}.bbc-cell.block{background:#20352d;border-color:#20352d}.bbc-cell input{width:100%;height:100%;border:0;background:transparent;text-align:center;text-transform:uppercase;font-size:clamp(15px,3vw,23px);font-weight:700;color:var(--ink);padding:0;outline:none}.bbc-cell.selected{background:#dceee1}.bbc-cell.active-word{background:#edf5ee}.bbc-cell input:focus{background:#dceee1}.bbc-number{position:absolute;top:2px;left:3px;font-size:8px;line-height:1;pointer-events:none;color:#50645a}
 .bbc-controls{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.bbc button{border:1px solid #b9c9bd;background:white;color:var(--ink);border-radius:8px;padding:9px 11px;font-weight:600;cursor:pointer}.bbc button:hover{background:var(--pale)}.bbc button:disabled{opacity:.45;cursor:not-allowed}
@@ -294,6 +301,22 @@
   $('reveal-letter').onclick=revealLetter;$('reveal-word').onclick=revealWord;$('check').onclick=check;
   ROOT.querySelectorAll('.bbc-tabs button').forEach(b=>b.onclick=()=>{ROOT.querySelectorAll('.bbc-tabs button').forEach(x=>x.classList.toggle('active',x===b));direction=b.dataset.tab;$('across').hidden=direction!=='across';$('down').hidden=direction!=='down';if(current){const p=coords(current)[0],e=entryAt(p[0],p[1],direction);if(e)selectCell(e.row,e.col)}});
   $('share').onclick=async()=>{const text='I completed Bolt Bird Crossword in '+$('time').textContent+' with '+hints+' hint(s)! 🐦';try{if(navigator.share)await navigator.share({text});else{await navigator.clipboard.writeText(text);say('Result copied to clipboard.')}}catch(e){}};
-  async function start(){try{if(BASE==='RAW_BASE_URL')throw new Error('Set RAW_BASE_URL in the embed code first.');const res=await fetch(BASE.replace(/\/$/,'')+'/puzzles/daily/'+dateKey+'.json');if(!res.ok)throw new Error('No puzzle published for '+dateKey+'.');puzzle=await res.json();entries=puzzle.entries||[];if(!entries.length)throw new Error('Puzzle file has no entries.');render();say('Select a clue or square to begin.');timer=setInterval(()=>{seconds++;$('time').textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')},1000)}catch(e){say(e.message+' Check back when today’s puzzle is published.')}}start();
+  let activeLevel='easy';
+  function setLevelButtons(level){ROOT.querySelectorAll('.bbc-level').forEach(b=>{const active=b.dataset.level===level;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))})}
+  async function loadLevel(level){
+    if(BASE==='RAW_BASE_URL'){say('Puzzle hosting URL is not configured.');return}
+    const file=level==='easy'?dateKey+'.json':dateKey+'-'+level+'.json';
+    say('Loading '+level+' puzzle…');
+    try{
+      const res=await fetch(BASE.replace(/\/$/,'')+'/puzzles/daily/'+file,{cache:'no-store'});
+      if(!res.ok)throw new Error(level==='easy'?'No Easy puzzle is published for today.':level[0].toUpperCase()+level.slice(1)+' puzzle is not available yet. Your current puzzle is unchanged.');
+      const next=await res.json();
+      if(!Array.isArray(next.entries)||!next.entries.length||!next.grid||!Array.isArray(next.grid.cells))throw new Error('This puzzle file is incomplete. Your current puzzle is unchanged.');
+      puzzle=next;entries=next.entries;activeLevel=level;setLevelButtons(level);$('finish').hidden=true;render();say(level[0].toUpperCase()+level.slice(1)+' level · Select a clue or square to begin.');
+    }catch(e){say(e.message)}
+  }
+  ROOT.querySelectorAll('.bbc-level').forEach(b=>b.addEventListener('click',()=>loadLevel(b.dataset.level)));
+  async function start(){await loadLevel('easy');timer=setInterval(()=>{seconds++;$('time').textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')},1000)}
+  start();
 })();
 </script>
