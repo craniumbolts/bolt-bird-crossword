@@ -1,0 +1,158 @@
+[
+  {
+    "id": "BBMED001",
+    "answer": "CALAMUS",
+    "display_answer": "Calamus",
+    "clue": "The hollow lower part of a feather shaft, which lacks vanes.",
+    "difficulty": "medium",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://www.fws.gov/lab/featheratlas/glossary.html"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBMED002",
+    "answer": "REMIGES",
+    "display_answer": "Remiges",
+    "clue": "The flight feathers of a bird's wing, including primaries and secondaries.",
+    "difficulty": "medium",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://www.fws.gov/lab/featheratlas/glossary.html"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBMED003",
+    "answer": "RECTRICES",
+    "display_answer": "Rectrices",
+    "clue": "The flight feathers of a bird's tail.",
+    "difficulty": "medium",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://www.fws.gov/lab/featheratlas/glossary.html"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBMED004",
+    "answer": "TERTIALS",
+    "display_answer": "Tertials",
+    "clue": "The innermost flight feathers of the wing, attached to the upper arm bone.",
+    "difficulty": "medium",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://www.fws.gov/lab/featheratlas/glossary.html"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBMED005",
+    "answer": "BARBULES",
+    "display_answer": "Barbules",
+    "clue": "Small branches extending from the barbs of a feather.",
+    "difficulty": "medium",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBMED006",
+    "answer": "PTERYLAE",
+    "display_answer": "Pterylae",
+    "clue": "Areas of a bird's skin where feathers are attached; also called feather tracts.",
+    "difficulty": "medium",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEXP001",
+    "answer": "SYRINX",
+    "display_answer": "Syrinx",
+    "clue": "The vocal organ of a bird, located near the base of the trachea.",
+    "difficulty": "expert",
+    "category": "bird-anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEXP002",
+    "answer": "FURCULA",
+    "display_answer": "Furcula",
+    "clue": "The fused collarbones of a bird, commonly called the wishbone.",
+    "difficulty": "expert",
+    "category": "bird-anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEXP003",
+    "answer": "CULMEN",
+    "display_answer": "Culmen",
+    "clue": "The upper ridge of a bird's bill.",
+    "difficulty": "expert",
+    "category": "bird-anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEXP004",
+    "answer": "TARSUS",
+    "display_answer": "Tarsus",
+    "clue": "The lower leg segment between a bird's ankle and toes.",
+    "difficulty": "expert",
+    "category": "bird-anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEXP005",
+    "answer": "RACHIS",
+    "display_answer": "Rachis",
+    "clue": "The upper portion of a feather shaft, to which the barbs are attached.",
+    "difficulty": "expert",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://www.fws.gov/lab/featheratlas/glossary.html"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEXP006",
+    "answer": "GAPE",
+    "display_answer": "Gape",
+    "clue": "The fleshy edges or opening at the sides of a bird's bill.",
+    "difficulty": "expert",
+    "category": "bird-anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
