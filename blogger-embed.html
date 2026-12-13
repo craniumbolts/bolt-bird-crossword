@@ -91,10 +91,15 @@
 /* Standalone Blogger page: expand the game beyond Blogger's narrow
    post column on this page only. Keep the theme header/banner intact. */
 @supports selector(body:has(#bolt-bird-crossword)){
-  body:has(#bolt-bird-crossword) .sidebar-container,
-  body:has(#bolt-bird-crossword) #sidebar,
-  body:has(#bolt-bird-crossword) .column-right-outer,
-  body:has(#bolt-bird-crossword) .sidebar,
+  /* Keep the Blogger sidebar on desktop; hide it only on mobile. */
+  @media screen and (max-width:760px){
+    body:has(#bolt-bird-crossword) .sidebar-container,
+    body:has(#bolt-bird-crossword) #sidebar,
+    body:has(#bolt-bird-crossword) .column-right-outer,
+    body:has(#bolt-bird-crossword) .sidebar{
+      display:none!important;
+    }
+  }
   body:has(#bolt-bird-crossword) .blog-pager{
     display:none!important;
   }
