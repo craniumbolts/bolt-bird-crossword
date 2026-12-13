@@ -9,7 +9,7 @@
       <h2>Bolt Bird Crossword</h2>
       <p class="bbc-sub">Mini Edition · Daily birding challenge</p>
     </div>
-    <div class="bbc-date" id="bbc-date"></div>
+    <div class="bbc-head-actions"><div class="bbc-date" id="bbc-date"></div><button type="button" class="bbc-exit-mobile" id="bbc-exit-mobile" aria-label="Exit fullscreen">✕ Exit</button></div>
   </header>
   <div class="bbc-stats">
     <div><small>TIME</small><strong id="bbc-time">00:00</strong></div>
@@ -204,13 +204,42 @@
   }
 }
 
+
+/* Mobile fullscreen mode: fills the phone viewport by default. */
+.bbc-head-actions{display:flex;flex-direction:column;align-items:flex-end;gap:8px}
+.bbc-exit-mobile{display:none}
+@media screen and (max-width:760px){
+  body:has(#bolt-bird-crossword.bbc:not(.bbc-mobile-exited)){overflow:hidden!important}
+  #bolt-bird-crossword.bbc:not(.bbc-mobile-exited){
+    position:fixed!important;inset:0!important;z-index:2147483000!important;
+    width:100vw!important;max-width:none!important;height:100vh!important;height:100dvh!important;
+    overflow-y:auto!important;overflow-x:hidden!important;box-sizing:border-box!important;
+    margin:0!important;padding: max(12px,env(safe-area-inset-top)) 12px max(16px,env(safe-area-inset-bottom))!important;
+    border:0!important;border-radius:0!important;transform:none!important;left:0!important;
+    background:#fbfdfb!important;
+  }
+  #bolt-bird-crossword.bbc:not(.bbc-mobile-exited) .bbc-grid{width:min(100%,430px)!important;margin:0 auto!important}
+  #bolt-bird-crossword.bbc:not(.bbc-mobile-exited) .bbc-layout{display:grid!important;grid-template-columns:minmax(0,1fr)!important;width:100%!important}
+  #bolt-bird-crossword.bbc:not(.bbc-mobile-exited) .bbc-board-wrap,
+  #bolt-bird-crossword.bbc:not(.bbc-mobile-exited) .bbc-clues{width:100%!important;min-width:0!important}
+  #bolt-bird-crossword.bbc:not(.bbc-mobile-exited) .bbc-exit-mobile{display:inline-block!important;min-height:38px;padding:8px 12px!important;background:#edf4ee!important}
+  #bolt-bird-crossword.bbc.bbc-mobile-exited{
+    position:static!important;inset:auto!important;z-index:auto!important;
+    width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important;
+    overflow:visible!important;margin:12px 0!important;transform:none!important;left:auto!important;
+  }
+}
+
 </style>
 
 <script>
 (function(){
   const ROOT=document.getElementById('bolt-bird-crossword');
   if(!ROOT || ROOT.dataset.started) return; ROOT.dataset.started='1';
-  const BASE='https://craniumbolts.github.io/bolt-bird-crossword'; // Replace with your GitHub Pages base URL.
+  const BASE='https://craniumbolts.github.io/bolt-bird-crossword';
+  const exitMobile=ROOT.querySelector('#bbc-exit-mobile');
+  if(exitMobile) exitMobile.addEventListener('click',()=>ROOT.classList.add('bbc-mobile-exited'));
+ // Replace with your GitHub Pages base URL.
   const $=id=>ROOT.querySelector('#bbc-'+id);
   const today=new Date(), dateKey=[today.getFullYear(),String(today.getMonth()+1).padStart(2,'0'),String(today.getDate()).padStart(2,'0')].join('-');
   $('date').textContent=today.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'});
@@ -268,29 +297,3 @@
   async function start(){try{if(BASE==='RAW_BASE_URL')throw new Error('Set RAW_BASE_URL in the embed code first.');const res=await fetch(BASE.replace(/\/$/,'')+'/puzzles/daily/'+dateKey+'.json');if(!res.ok)throw new Error('No puzzle published for '+dateKey+'.');puzzle=await res.json();entries=puzzle.entries||[];if(!entries.length)throw new Error('Puzzle file has no entries.');render();say('Select a clue or square to begin.');timer=setInterval(()=>{seconds++;$('time').textContent=String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')},1000)}catch(e){say(e.message+' Check back when today’s puzzle is published.')}}start();
 })();
 </script>
-
-/* Mobile width correction: use the phone viewport instead of the narrow
-   Blogger post column, while keeping the desktop layout unchanged. */
-@media screen and (max-width:760px){
-  #bolt-bird-crossword.bbc{
-    box-sizing:border-box!important;
-    width:calc(100vw - 24px)!important;
-    max-width:700px!important;
-    position:relative!important;
-    left:50%!important;
-    transform:translateX(-50%)!important;
-    margin:12px 0!important;
-  }
-  #bolt-bird-crossword.bbc .bbc-layout{
-    width:100%!important;
-    grid-template-columns:minmax(0,1fr)!important;
-  }
-  #bolt-bird-crossword.bbc .bbc-grid{
-    width:min(100%,430px)!important;
-    max-width:430px!important;
-    margin:0 auto!important;
-  }
-  #bolt-bird-crossword.bbc .bbc-cell input{
-    font-size:clamp(19px,5.5vw,27px)!important;
-  }
-}
