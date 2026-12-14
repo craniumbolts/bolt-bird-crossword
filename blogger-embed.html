@@ -207,7 +207,7 @@
   #bolt-bird-crossword.bbc:not(.bbc-mobile-exited){
     position:fixed!important;inset:0!important;z-index:2147483000!important;
     width:100vw!important;max-width:none!important;height:100vh!important;height:100dvh!important;
-    overflow-y:auto!important;overflow-x:hidden!important;box-sizing:border-box!important;
+    overflow-y:auto!important;overflow-x:hidden!important;overscroll-behavior:contain!important;box-sizing:border-box!important;
     margin:0!important;padding: max(12px,env(safe-area-inset-top)) 12px max(16px,env(safe-area-inset-bottom))!important;
     border:0!important;border-radius:0!important;transform:none!important;left:0!important;
     background:#fbfdfb!important;
@@ -272,10 +272,10 @@
     ROOT.querySelectorAll('.bbc-clue').forEach(x=>x.classList.toggle('active',Number(x.dataset.number)===e.number&&x.parentElement.id==='bbc-'+direction));
     $('across').hidden=direction!=='across';$('down').hidden=direction!=='down';
     ROOT.querySelectorAll('.bbc-tabs button').forEach(b=>b.classList.toggle('active',b.dataset.tab===direction));
-    const active=ROOT.querySelector('.bbc-clue.active');if(active)active.scrollIntoView({block:'nearest'});
+    
     cells[r][c].focus({preventScroll:true});
   }
-  function move(step){if(!current)return;let path=coords(current),idx=path.findIndex(([r,c])=>cells[r][c]===document.activeElement);if(idx<0)idx=0;for(let i=idx+step;i>=0&&i<path.length;i+=step){let [r,c]=path[i];if(cells[r][c]){cells[r][c].focus();return}}}
+  function move(step){if(!current)return;let path=coords(current),idx=path.findIndex(([r,c])=>cells[r][c]===document.activeElement);if(idx<0)idx=0;for(let i=idx+step;i>=0&&i<path.length;i+=step){let [r,c]=path[i];if(cells[r][c]){cells[r][c].focus({preventScroll:true});return}}}
   function wordCells(e){return coords(e).map(([r,c])=>cells[r][c])}
   function revealWord(){if(!current)return;wordCells(current).forEach((el,i)=>el.value=current.answer[i]);hints++;updateHints();checkComplete()}
   function revealLetter(){if(!current)return;const path=wordCells(current);let i=path.findIndex((el,i)=>el.value!==current.answer[i]);if(i<0)i=0;path[i].value=current.answer[i];hints++;updateHints();checkComplete()}
