@@ -154,5 +154,239 @@
     ],
     "verified": true,
     "editorial_status": "approved"
+  },
+  {
+    "id": "BBEASY001",
+    "answer": "BEAK",
+    "display_answer": "Beak",
+    "clue": "A bird’s upper and lower jaws, including their external covering; also called the bill.",
+    "difficulty": "easy",
+    "category": "anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEASY002",
+    "answer": "ALULA",
+    "display_answer": "Alula",
+    "clue": "A small group of feathers at the bend of the wing that helps control airflow.",
+    "difficulty": "easy",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEASY003",
+    "answer": "NAPE",
+    "display_answer": "Nape",
+    "clue": "The back of a bird’s neck.",
+    "difficulty": "easy",
+    "category": "field-marks",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEASY004",
+    "answer": "BROOD",
+    "display_answer": "Brood",
+    "clue": "The young birds produced or cared for in one nesting attempt.",
+    "difficulty": "easy",
+    "category": "breeding",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEASY005",
+    "answer": "MOLT",
+    "display_answer": "Molt",
+    "clue": "The process in which a bird sheds feathers and grows replacements.",
+    "difficulty": "easy",
+    "category": "feather-biology",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEASY006",
+    "answer": "ROOST",
+    "display_answer": "Roost",
+    "clue": "A place or site where a bird rests, especially overnight.",
+    "difficulty": "easy",
+    "category": "behaviour",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEASY007",
+    "answer": "CROWN",
+    "display_answer": "Crown",
+    "clue": "The top of a bird’s head.",
+    "difficulty": "easy",
+    "category": "field-marks",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEASY008",
+    "answer": "BARBS",
+    "display_answer": "Barbs",
+    "clue": "The parallel branches extending from a feather’s central shaft.",
+    "difficulty": "easy",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBMED007",
+    "answer": "ALTRICIAL",
+    "display_answer": "Altricial",
+    "clue": "Describes young that hatch relatively undeveloped and depend on parental care.",
+    "difficulty": "medium",
+    "category": "life-stages",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBMED008",
+    "answer": "PRECOCIAL",
+    "display_answer": "Precocial",
+    "clue": "Describes young that hatch relatively developed and can move about soon afterward.",
+    "difficulty": "medium",
+    "category": "life-stages",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBMED009",
+    "answer": "CLUTCH",
+    "display_answer": "Clutch",
+    "clue": "The complete set of eggs laid by a female for a single nesting attempt.",
+    "difficulty": "medium",
+    "category": "breeding",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBMED010",
+    "answer": "NESTLING",
+    "display_answer": "Nestling",
+    "clue": "A young bird that is still living in the nest.",
+    "difficulty": "medium",
+    "category": "life-stages",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBMED011",
+    "answer": "FLEDGLING",
+    "display_answer": "Fledgling",
+    "clue": "A young bird that has recently left the nest.",
+    "difficulty": "medium",
+    "category": "life-stages",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBMED012",
+    "answer": "PREENING",
+    "display_answer": "Preening",
+    "clue": "Feather maintenance in which a bird uses its bill to clean and arrange its feathers.",
+    "difficulty": "medium",
+    "category": "behaviour",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBMED013",
+    "answer": "COVERTS",
+    "display_answer": "Coverts",
+    "clue": "Contour feathers that cover the bases of a bird’s flight feathers.",
+    "difficulty": "medium",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://www.fws.gov/lab/featheratlas/glossary.html"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEXP007",
+    "answer": "APTERIA",
+    "display_answer": "Apteria",
+    "clue": "Regions of a bird’s skin that are bare or less densely feathered between feather tracts.",
+    "difficulty": "expert",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEXP008",
+    "answer": "AXILLARIES",
+    "display_answer": "Axillaries",
+    "clue": "A cluster of feathers in the bird’s underwing area, corresponding to the armpit.",
+    "difficulty": "expert",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://www.fws.gov/lab/featheratlas/glossary.html"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "BBEXP009",
+    "answer": "BARBICELS",
+    "display_answer": "Barbicels",
+    "clue": "Tiny hooks on feather barbules that attach neighbouring barbules to form a vane.",
+    "difficulty": "expert",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": true,
+    "editorial_status": "approved"
   }
 ]
