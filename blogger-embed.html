@@ -273,7 +273,9 @@
     $('across').hidden=direction!=='across';$('down').hidden=direction!=='down';
     ROOT.querySelectorAll('.bbc-tabs button').forEach(b=>b.classList.toggle('active',b.dataset.tab===direction));
     
+    const pageY=window.scrollY,rootY=ROOT.scrollTop;
     cells[r][c].focus({preventScroll:true});
+    requestAnimationFrame(()=>{if(window.scrollY!==pageY)window.scrollTo(0,pageY);if(ROOT.scrollTop!==rootY)ROOT.scrollTop=rootY});
   }
   function move(step){if(!current)return;let path=coords(current),idx=path.findIndex(([r,c])=>cells[r][c]===document.activeElement);if(idx<0)idx=0;for(let i=idx+step;i>=0&&i<path.length;i+=step){let [r,c]=path[i];if(cells[r][c]){cells[r][c].focus({preventScroll:true});return}}}
   function wordCells(e){return coords(e).map(([r,c])=>cells[r][c])}
