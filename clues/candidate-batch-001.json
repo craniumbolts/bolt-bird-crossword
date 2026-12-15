@@ -1,0 +1,770 @@
+[
+  {
+    "id": "BBCAND001",
+    "answer": "AIR SACS",
+    "clue": "Thin-walled sacs connected to the lungs that help move air through a bird's respiratory system.",
+    "difficulty": "expert",
+    "category": "respiration",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND002",
+    "answer": "AIRFOIL",
+    "clue": "A shape, such as a wing, designed to generate lift or control movement through air.",
+    "difficulty": "medium",
+    "category": "flight",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND003",
+    "answer": "ALBUMEN",
+    "clue": "The protein-rich white surrounding the yolk inside an egg.",
+    "difficulty": "easy",
+    "category": "eggs",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND004",
+    "answer": "ALLANTOIS",
+    "clue": "An extra-embryonic membrane in a bird's egg that collects metabolic waste.",
+    "difficulty": "expert",
+    "category": "reproduction",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND005",
+    "answer": "ALLOPREENING",
+    "clue": "Mutual feather grooming between two birds, often reinforcing a social bond.",
+    "difficulty": "expert",
+    "category": "behaviour",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND006",
+    "answer": "ALPINE TUNDRA",
+    "clue": "High-mountain ecosystem above the tree line, with low vegetation and few breeding birds.",
+    "difficulty": "medium",
+    "category": "habitat",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND007",
+    "answer": "ALTERNATE PLUMAGE",
+    "clue": "Adult breeding-season plumage in the Humphrey-Parkes naming system.",
+    "difficulty": "expert",
+    "category": "plumage",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND008",
+    "answer": "ALTITUDINAL MIGRATION",
+    "clue": "Seasonal movement of birds up or down mountain slopes.",
+    "difficulty": "expert",
+    "category": "migration",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND009",
+    "answer": "AMNION",
+    "clue": "The fluid-filled membrane surrounding a developing embryo inside an egg.",
+    "difficulty": "expert",
+    "category": "reproduction",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND010",
+    "answer": "ANGLE OF ATTACK",
+    "clue": "The angle between a flying bird's wing surface and the oncoming airflow.",
+    "difficulty": "medium",
+    "category": "flight",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND011",
+    "answer": "ANISODACTYL",
+    "clue": "Foot arrangement with three toes pointing forward and the hallux pointing backward.",
+    "difficulty": "expert",
+    "category": "anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND012",
+    "answer": "ANTING",
+    "clue": "Behaviour in which a bird rubs ants or similar substances into its feathers.",
+    "difficulty": "medium",
+    "category": "behaviour",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND013",
+    "answer": "ANTIPHONAL",
+    "clue": "A singing exchange in which two birds alternate their vocal contributions.",
+    "difficulty": "expert",
+    "category": "vocalisation",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND014",
+    "answer": "APOSEMATISM",
+    "clue": "Use of conspicuous warning colours to signal that an organism may be harmful or unpalatable.",
+    "difficulty": "expert",
+    "category": "ecology",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND015",
+    "answer": "ARBOREAL",
+    "clue": "Living primarily in trees.",
+    "difficulty": "easy",
+    "category": "ecology",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND016",
+    "answer": "AVIFAUNA",
+    "clue": "The bird species occurring in a particular region.",
+    "difficulty": "medium",
+    "category": "ecology",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND017",
+    "answer": "BASIC PLUMAGE",
+    "clue": "Adult plumage worn for the longest part of the year in the Humphrey-Parkes system.",
+    "difficulty": "expert",
+    "category": "plumage",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND018",
+    "answer": "BINOCULAR VISION",
+    "clue": "Vision that combines input from both eyes to provide depth perception.",
+    "difficulty": "medium",
+    "category": "senses",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND019",
+    "answer": "BINOMIAL",
+    "clue": "A two-part scientific species name made from genus and specific epithet.",
+    "difficulty": "medium",
+    "category": "taxonomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND020",
+    "answer": "BIODIVERSITY",
+    "clue": "The variety of living organisms in a place or across the planet.",
+    "difficulty": "easy",
+    "category": "ecology",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND021",
+    "answer": "BIOME",
+    "clue": "A broad ecological community associated with a region's climate and natural history.",
+    "difficulty": "medium",
+    "category": "ecology",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND022",
+    "answer": "BROOD PARASITE",
+    "clue": "A bird that lays its eggs in another bird's nest and leaves the host to rear the young.",
+    "difficulty": "medium",
+    "category": "breeding",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND023",
+    "answer": "BROOD PATCH",
+    "clue": "A featherless, well-supplied area of skin that transfers warmth to incubated eggs.",
+    "difficulty": "expert",
+    "category": "breeding",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND024",
+    "answer": "BRISTLES",
+    "clue": "Specialized stiff feathers with a firm shaft and few or no barbs along much of their length.",
+    "difficulty": "expert",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND025",
+    "answer": "CARNIVORE",
+    "clue": "An animal whose diet consists primarily of other animals.",
+    "difficulty": "easy",
+    "category": "feeding",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND026",
+    "answer": "CAROTENOIDS",
+    "clue": "Diet-derived pigments responsible for many yellow, orange and red colours in birds.",
+    "difficulty": "expert",
+    "category": "plumage",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND027",
+    "answer": "CLOACA",
+    "clue": "A shared external chamber and opening for a bird's digestive, urinary and reproductive systems.",
+    "difficulty": "expert",
+    "category": "anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND028",
+    "answer": "COEVOLUTION",
+    "clue": "Evolutionary change in two or more species that influence one another.",
+    "difficulty": "expert",
+    "category": "evolution",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND029",
+    "answer": "CREPUSCULAR",
+    "clue": "Active mainly around dawn and dusk.",
+    "difficulty": "medium",
+    "category": "behaviour",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND030",
+    "answer": "CROP",
+    "clue": "An expanded part of the oesophagus that temporarily stores food in some birds.",
+    "difficulty": "easy",
+    "category": "digestion",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND031",
+    "answer": "CROP MILK",
+    "clue": "A nutrient-rich secretion produced by the crop lining of pigeons and some other birds to feed chicks.",
+    "difficulty": "expert",
+    "category": "feeding",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND032",
+    "answer": "DISPERSAL",
+    "clue": "Movement of young birds away from their birthplace, or of adults between breeding attempts.",
+    "difficulty": "medium",
+    "category": "movement",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND033",
+    "answer": "DOWNSTROKE",
+    "clue": "The downward sweep of a wing during flapping flight.",
+    "difficulty": "easy",
+    "category": "flight",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND034",
+    "answer": "DRUMMING",
+    "clue": "A courtship sound made by some snipe through rapid vibration of their outer tail feathers in flight.",
+    "difficulty": "expert",
+    "category": "courtship",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND035",
+    "answer": "ENDOTHERMY",
+    "clue": "Maintaining a relatively stable body temperature using internally generated heat.",
+    "difficulty": "medium",
+    "category": "physiology",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND036",
+    "answer": "FLOCKING",
+    "clue": "The formation of groups of birds that interact socially.",
+    "difficulty": "easy",
+    "category": "behaviour",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND037",
+    "answer": "FLYWAY",
+    "clue": "A major migration route used by birds travelling between breeding and nonbreeding areas.",
+    "difficulty": "medium",
+    "category": "migration",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND038",
+    "answer": "FOLIVORE",
+    "clue": "An animal that feeds mainly on leaves and grasses.",
+    "difficulty": "medium",
+    "category": "feeding",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND039",
+    "answer": "FRUGIVORE",
+    "clue": "An animal whose diet consists mainly of fruit.",
+    "difficulty": "medium",
+    "category": "feeding",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND040",
+    "answer": "GENUS",
+    "clue": "A taxonomic rank above species and below family.",
+    "difficulty": "easy",
+    "category": "taxonomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND041",
+    "answer": "HABITAT",
+    "clue": "The natural environment that provides an organism with food, water, shelter and space.",
+    "difficulty": "easy",
+    "category": "ecology",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND042",
+    "answer": "HALLUX",
+    "clue": "The first toe of a bird, usually directed backward in perching species.",
+    "difficulty": "medium",
+    "category": "anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND043",
+    "answer": "INCUBATION",
+    "clue": "The process of keeping eggs warm so embryos can develop and hatch.",
+    "difficulty": "easy",
+    "category": "breeding",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND044",
+    "answer": "MIGRATORY RESTLESSNESS",
+    "clue": "Increased nocturnal activity in captive birds during the season when their species normally migrates.",
+    "difficulty": "expert",
+    "category": "migration",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND045",
+    "answer": "MONOGAMY",
+    "clue": "A mating system in which one male and one female pair, at least for a breeding season.",
+    "difficulty": "medium",
+    "category": "breeding",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND046",
+    "answer": "MONOMORPHIC",
+    "clue": "Describes a species in which males and females look similar.",
+    "difficulty": "medium",
+    "category": "plumage",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND047",
+    "answer": "MORPH",
+    "clue": "A distinct form within a species that differs in a genetically influenced physical trait.",
+    "difficulty": "medium",
+    "category": "variation",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND048",
+    "answer": "NARES",
+    "clue": "The paired openings of a bird's nasal cavity, usually located near the base of the bill.",
+    "difficulty": "medium",
+    "category": "anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND049",
+    "answer": "NATAL DOWN",
+    "clue": "The soft down covering a young bird before it develops its juvenile plumage.",
+    "difficulty": "medium",
+    "category": "life-stages",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND050",
+    "answer": "NIDICOLOUS",
+    "clue": "Describes young birds that remain in the nest after hatching.",
+    "difficulty": "expert",
+    "category": "life-stages",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND051",
+    "answer": "NIDIFUGOUS",
+    "clue": "Describes young birds that leave the nest soon after hatching.",
+    "difficulty": "expert",
+    "category": "life-stages",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND052",
+    "answer": "NOCTURNAL",
+    "clue": "Active mainly at night.",
+    "difficulty": "easy",
+    "category": "behaviour",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND053",
+    "answer": "NOMADIC",
+    "clue": "Describes movement without a regular tendency to return to previously occupied places.",
+    "difficulty": "medium",
+    "category": "movement",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND054",
+    "answer": "NECTAR",
+    "clue": "The sweet liquid produced by flowers and eaten by some birds.",
+    "difficulty": "easy",
+    "category": "feeding",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND055",
+    "answer": "ORNITHOLOGY",
+    "clue": "The scientific study of birds.",
+    "difficulty": "easy",
+    "category": "bird-study",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND056",
+    "answer": "PASSERINE",
+    "clue": "A member of the large order of perching birds, which includes most songbirds.",
+    "difficulty": "medium",
+    "category": "taxonomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND057",
+    "answer": "PHENOLOGY",
+    "clue": "The study of seasonal timing in recurring natural events, such as migration and breeding.",
+    "difficulty": "expert",
+    "category": "ecology",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND058",
+    "answer": "PHILOPATRY",
+    "clue": "The tendency of an animal to remain in or return to its birthplace or familiar area.",
+    "difficulty": "expert",
+    "category": "movement",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND059",
+    "answer": "PLUMAGE",
+    "clue": "The complete covering of feathers on a bird.",
+    "difficulty": "easy",
+    "category": "feather-anatomy",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND060",
+    "answer": "PREDATION",
+    "clue": "An ecological interaction in which one animal captures and eats another.",
+    "difficulty": "easy",
+    "category": "ecology",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND061",
+    "answer": "ROOSTING",
+    "clue": "The act of settling in a resting place, often overnight.",
+    "difficulty": "easy",
+    "category": "behaviour",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND062",
+    "answer": "TERRITORY",
+    "clue": "An area defended by a bird or pair against others, often for feeding or breeding.",
+    "difficulty": "easy",
+    "category": "behaviour",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND063",
+    "answer": "TUNDRA",
+    "clue": "A cold, largely treeless ecosystem with low-growing vegetation.",
+    "difficulty": "easy",
+    "category": "habitat",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  },
+  {
+    "id": "BBCAND064",
+    "answer": "VECTOR NAVIGATION",
+    "clue": "A navigation method based on an internally guided direction and distance of travel.",
+    "difficulty": "expert",
+    "category": "migration",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ],
+    "verified": false,
+    "editorial_status": "draft"
+  }
+]
