@@ -1,0 +1,952 @@
+[
+  {
+    "id": "BBEBIRDGEN207",
+    "answer": "CINNYRIS",
+    "display_answer": "Cinnyris",
+    "clue": "The Purple Sunbird has the scientific name Cinnyris asiaticus. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Purple Sunbird",
+    "scientific_name": "Cinnyris asiaticus",
+    "family": "Nectariniidae",
+    "species_code": "pursun4",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN208",
+    "answer": "LONCHURA",
+    "display_answer": "Lonchura",
+    "clue": "The Chestnut Munia has the scientific name Lonchura atricapilla. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Chestnut Munia",
+    "scientific_name": "Lonchura atricapilla",
+    "family": "Estrildidae",
+    "species_code": "chemun",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN209",
+    "answer": "PRUNELLA",
+    "display_answer": "Prunella",
+    "clue": "The Altai Accentor has the scientific name Prunella himalayana. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Altai Accentor",
+    "scientific_name": "Prunella himalayana",
+    "family": "Prunellidae",
+    "species_code": "himacc1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN210",
+    "answer": "SCHOENICLUS",
+    "display_answer": "Schoeniclus",
+    "clue": "The Little Bunting has the scientific name Schoeniclus pusillus. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Little Bunting",
+    "scientific_name": "Schoeniclus pusillus",
+    "family": "Emberizidae",
+    "species_code": "litbun",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN211",
+    "answer": "LOPHOPHORUS",
+    "display_answer": "Lophophorus",
+    "clue": "The Himalayan Monal has the scientific name Lophophorus impejanus. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Himalayan Monal",
+    "scientific_name": "Lophophorus impejanus",
+    "family": "Phasianidae",
+    "species_code": "himmon1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN212",
+    "answer": "FRANCOLINUS",
+    "display_answer": "Francolinus",
+    "clue": "The Black Francolin has the scientific name Francolinus francolinus. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Black Francolin",
+    "scientific_name": "Francolinus francolinus",
+    "family": "Phasianidae",
+    "species_code": "blkfra",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN213",
+    "answer": "HOUBAROPSIS",
+    "display_answer": "Houbaropsis",
+    "clue": "The Bengal Florican has the scientific name Houbaropsis bengalensis. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Bengal Florican",
+    "scientific_name": "Houbaropsis bengalensis",
+    "family": "Otididae",
+    "species_code": "benflo2",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN214",
+    "answer": "SYPHEOTIDES",
+    "display_answer": "Sypheotides",
+    "clue": "The Lesser Florican has the scientific name Sypheotides indicus. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Lesser Florican",
+    "scientific_name": "Sypheotides indicus",
+    "family": "Otididae",
+    "species_code": "lesflo2",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN215",
+    "answer": "TACCOCUA",
+    "display_answer": "Taccocua",
+    "clue": "The Sirkeer Malkoha has the scientific name Taccocua leschenaultii. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Sirkeer Malkoha",
+    "scientific_name": "Taccocua leschenaultii",
+    "family": "Cuculidae",
+    "species_code": "sirmal1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN216",
+    "answer": "AERODRAMUS",
+    "display_answer": "Aerodramus",
+    "clue": "The Indian Swiftlet has the scientific name Aerodramus unicolor. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Indian Swiftlet",
+    "scientific_name": "Aerodramus unicolor",
+    "family": "Apodidae",
+    "species_code": "indswi1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN217",
+    "answer": "NUMENIUS",
+    "display_answer": "Numenius",
+    "clue": "The Eurasian Curlew has the scientific name Numenius arquata. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Eurasian Curlew",
+    "scientific_name": "Numenius arquata",
+    "family": "Scolopacidae",
+    "species_code": "eurcur",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN218",
+    "answer": "TRINGA",
+    "display_answer": "Tringa",
+    "clue": "The Common Redshank has the scientific name Tringa totanus. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Common Redshank",
+    "scientific_name": "Tringa totanus",
+    "family": "Scolopacidae",
+    "species_code": "comred1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN219",
+    "answer": "PHOEBETRIA",
+    "display_answer": "Phoebetria",
+    "clue": "The Sooty Albatross has the scientific name Phoebetria fusca. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Sooty Albatross",
+    "scientific_name": "Phoebetria fusca",
+    "family": "Diomedeidae",
+    "species_code": "sooalb1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN220",
+    "answer": "BULWERIA",
+    "display_answer": "Bulweria",
+    "clue": "The Bulwer's Petrel has the scientific name Bulweria bulwerii. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Bulwer's Petrel",
+    "scientific_name": "Bulweria bulwerii",
+    "family": "Procellariidae",
+    "species_code": "bulpet",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN221",
+    "answer": "LEPTOPTILOS",
+    "display_answer": "Leptoptilos",
+    "clue": "The Lesser Adjutant has the scientific name Leptoptilos javanicus. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Lesser Adjutant",
+    "scientific_name": "Leptoptilos javanicus",
+    "family": "Ciconiidae",
+    "species_code": "lesadj1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN222",
+    "answer": "GYPAETUS",
+    "display_answer": "Gypaetus",
+    "clue": "The Bearded Vulture has the scientific name Gypaetus barbatus. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Bearded Vulture",
+    "scientific_name": "Gypaetus barbatus",
+    "family": "Accipitridae",
+    "species_code": "lammer1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN223",
+    "answer": "LOPHOSPIZA",
+    "display_answer": "Lophospiza",
+    "clue": "The Crested Goshawk has the scientific name Lophospiza trivirgata. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Crested Goshawk",
+    "scientific_name": "Lophospiza trivirgata",
+    "family": "Accipitridae",
+    "species_code": "cregos1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN224",
+    "answer": "BUTEO",
+    "display_answer": "Buteo",
+    "clue": "The Eastern Buzzard has the scientific name Buteo japonicus. What is the genus in this binomial?",
+    "difficulty": "easy",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Eastern Buzzard",
+    "scientific_name": "Buteo japonicus",
+    "family": "Accipitridae",
+    "species_code": "combuz6",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN225",
+    "answer": "ASIO",
+    "display_answer": "Asio",
+    "clue": "The Short-eared Owl has the scientific name Asio flammeus. What is the genus in this binomial?",
+    "difficulty": "easy",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Short-eared Owl",
+    "scientific_name": "Asio flammeus",
+    "family": "Strigidae",
+    "species_code": "sheowl",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN226",
+    "answer": "CERYLE",
+    "display_answer": "Ceryle",
+    "clue": "The Pied Kingfisher has the scientific name Ceryle rudis. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Pied Kingfisher",
+    "scientific_name": "Ceryle rudis",
+    "family": "Alcedinidae",
+    "species_code": "piekin1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN227",
+    "answer": "PLOCEALAUDA",
+    "display_answer": "Plocealauda",
+    "clue": "The Indian Bushlark has the scientific name Plocealauda erythroptera. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Indian Bushlark",
+    "scientific_name": "Plocealauda erythroptera",
+    "family": "Alaudidae",
+    "species_code": "indbus2",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN228",
+    "answer": "ALCURUS",
+    "display_answer": "Alcurus",
+    "clue": "The Striated Bulbul has the scientific name Alcurus striatus. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Striated Bulbul",
+    "scientific_name": "Alcurus striatus",
+    "family": "Pycnonotidae",
+    "species_code": "strbul2",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN229",
+    "answer": "IXOS",
+    "display_answer": "Ixos",
+    "clue": "The Mountain Bulbul has the scientific name Ixos mcclellandii. What is the genus in this binomial?",
+    "difficulty": "easy",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Mountain Bulbul",
+    "scientific_name": "Ixos mcclellandii",
+    "family": "Pycnonotidae",
+    "species_code": "moubul2",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN230",
+    "answer": "CETTIA",
+    "display_answer": "Cettia",
+    "clue": "The Cetti's Warbler has the scientific name Cettia cetti. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Cetti's Warbler",
+    "scientific_name": "Cettia cetti",
+    "family": "Cettiidae",
+    "species_code": "cetwar1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN231",
+    "answer": "STAPHIDA",
+    "display_answer": "Staphida",
+    "clue": "The Striated Yuhina has the scientific name Staphida castaniceps. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Striated Yuhina",
+    "scientific_name": "Staphida castaniceps",
+    "family": "Zosteropidae",
+    "species_code": "stryuh1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN232",
+    "answer": "CUTIA",
+    "display_answer": "Cutia",
+    "clue": "The Himalayan Cutia has the scientific name Cutia nipalensis. What is the genus in this binomial?",
+    "difficulty": "easy",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Himalayan Cutia",
+    "scientific_name": "Cutia nipalensis",
+    "family": "Leiothrichidae",
+    "species_code": "cutia1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN233",
+    "answer": "LIOCICHLA",
+    "display_answer": "Liocichla",
+    "clue": "The Bugun Liocichla has the scientific name Liocichla bugunorum. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Bugun Liocichla",
+    "scientific_name": "Liocichla bugunorum",
+    "family": "Leiothrichidae",
+    "species_code": "buglio1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN234",
+    "answer": "SITTA",
+    "display_answer": "Sitta",
+    "clue": "The Indian Nuthatch has the scientific name Sitta castanea. What is the genus in this binomial?",
+    "difficulty": "easy",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Indian Nuthatch",
+    "scientific_name": "Sitta castanea",
+    "family": "Sittidae",
+    "species_code": "chbnut2",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN235",
+    "answer": "ENICURUS",
+    "display_answer": "Enicurus",
+    "clue": "The Little Forktail has the scientific name Enicurus scouleri. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Little Forktail",
+    "scientific_name": "Enicurus scouleri",
+    "family": "Muscicapidae",
+    "species_code": "litfor1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN236",
+    "answer": "OENANTHE",
+    "display_answer": "Oenanthe",
+    "clue": "The Desert Wheatear has the scientific name Oenanthe deserti. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Desert Wheatear",
+    "scientific_name": "Oenanthe deserti",
+    "family": "Muscicapidae",
+    "species_code": "deswhe1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN237",
+    "answer": "AETHOPYGA",
+    "display_answer": "Aethopyga",
+    "clue": "The Crimson Sunbird has the scientific name Aethopyga siparaja. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Crimson Sunbird",
+    "scientific_name": "Aethopyga siparaja",
+    "family": "Nectariniidae",
+    "species_code": "eacsun1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN238",
+    "answer": "PYRRHULA",
+    "display_answer": "Pyrrhula",
+    "clue": "The Brown Bullfinch has the scientific name Pyrrhula nipalensis. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Brown Bullfinch",
+    "scientific_name": "Pyrrhula nipalensis",
+    "family": "Fringillidae",
+    "species_code": "brobul1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN239",
+    "answer": "ANSER",
+    "display_answer": "Anser",
+    "clue": "The Bar-headed Goose has the scientific name Anser indicus. What is the genus in this binomial?",
+    "difficulty": "easy",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Bar-headed Goose",
+    "scientific_name": "Anser indicus",
+    "family": "Anatidae",
+    "species_code": "bahgoo",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN240",
+    "answer": "MEGAPODIUS",
+    "display_answer": "Megapodius",
+    "clue": "The Nicobar Megapode has the scientific name Megapodius nicobariensis. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Nicobar Megapode",
+    "scientific_name": "Megapodius nicobariensis",
+    "family": "Megapodiidae",
+    "species_code": "nicscr1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN241",
+    "answer": "PUCRASIA",
+    "display_answer": "Pucrasia",
+    "clue": "The Koklass Pheasant has the scientific name Pucrasia macrolopha. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Koklass Pheasant",
+    "scientific_name": "Pucrasia macrolopha",
+    "family": "Phasianidae",
+    "species_code": "kokphe1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN242",
+    "answer": "CYPSIURUS",
+    "display_answer": "Cypsiurus",
+    "clue": "The Asian Palm Swift has the scientific name Cypsiurus balasiensis. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Asian Palm Swift",
+    "scientific_name": "Cypsiurus balasiensis",
+    "family": "Apodidae",
+    "species_code": "aspswi1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN243",
+    "answer": "ESACUS",
+    "display_answer": "Esacus",
+    "clue": "The Great Thick-knee has the scientific name Esacus recurvirostris. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Great Thick-knee",
+    "scientific_name": "Esacus recurvirostris",
+    "family": "Burhinidae",
+    "species_code": "grtkne1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN244",
+    "answer": "ACTITIS",
+    "display_answer": "Actitis",
+    "clue": "The Common Sandpiper has the scientific name Actitis hypoleucos. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Common Sandpiper",
+    "scientific_name": "Actitis hypoleucos",
+    "family": "Scolopacidae",
+    "species_code": "comsan",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN245",
+    "answer": "RHINOPTILUS",
+    "display_answer": "Rhinoptilus",
+    "clue": "The Jerdon's Courser has the scientific name Rhinoptilus bitorquatus. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Jerdon's Courser",
+    "scientific_name": "Rhinoptilus bitorquatus",
+    "family": "Glareolidae",
+    "species_code": "jercou1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN246",
+    "answer": "GLAREOLA",
+    "display_answer": "Glareola",
+    "clue": "The Small Pratincole has the scientific name Glareola lactea. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Small Pratincole",
+    "scientific_name": "Glareola lactea",
+    "family": "Glareolidae",
+    "species_code": "smapra1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN247",
+    "answer": "EUDYPTES",
+    "display_answer": "Eudyptes",
+    "clue": "The Macaroni Penguin has the scientific name Eudyptes chrysolophus. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Macaroni Penguin",
+    "scientific_name": "Eudyptes chrysolophus",
+    "family": "Spheniscidae",
+    "species_code": "macpen1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN248",
+    "answer": "MICROCARBO",
+    "display_answer": "Microcarbo",
+    "clue": "The Little Cormorant has the scientific name Microcarbo niger. What is the genus in this binomial?",
+    "difficulty": "expert",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Little Cormorant",
+    "scientific_name": "Microcarbo niger",
+    "family": "Phalacrocoracidae",
+    "species_code": "litcor1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN249",
+    "answer": "NEOPHRON",
+    "display_answer": "Neophron",
+    "clue": "The Egyptian Vulture has the scientific name Neophron percnopterus. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Egyptian Vulture",
+    "scientific_name": "Neophron percnopterus",
+    "family": "Accipitridae",
+    "species_code": "egyvul1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN250",
+    "answer": "ASTUR",
+    "display_answer": "Astur",
+    "clue": "The Eurasian Goshawk has the scientific name Astur gentilis. What is the genus in this binomial?",
+    "difficulty": "easy",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Eurasian Goshawk",
+    "scientific_name": "Astur gentilis",
+    "family": "Accipitridae",
+    "species_code": "norgos1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN251",
+    "answer": "TYTO",
+    "display_answer": "Tyto",
+    "clue": "The Eastern Barn Owl has the scientific name Tyto javanica. What is the genus in this binomial?",
+    "difficulty": "easy",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Eastern Barn Owl",
+    "scientific_name": "Tyto javanica",
+    "family": "Tytonidae",
+    "species_code": "eabowl1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN252",
+    "answer": "PHODILUS",
+    "display_answer": "Phodilus",
+    "clue": "The Oriental Bay-Owl has the scientific name Phodilus badius. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Oriental Bay-Owl",
+    "scientific_name": "Phodilus badius",
+    "family": "Tytonidae",
+    "species_code": "orbowl1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN253",
+    "answer": "OTUS",
+    "display_answer": "Otus",
+    "clue": "The Indian Scops-Owl has the scientific name Otus bakkamoena. What is the genus in this binomial?",
+    "difficulty": "easy",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Indian Scops-Owl",
+    "scientific_name": "Otus bakkamoena",
+    "family": "Strigidae",
+    "species_code": "insowl1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN254",
+    "answer": "HALCYON",
+    "display_answer": "Halcyon",
+    "clue": "The Ruddy Kingfisher has the scientific name Halcyon coromanda. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Ruddy Kingfisher",
+    "scientific_name": "Halcyon coromanda",
+    "family": "Alcedinidae",
+    "species_code": "rudkin1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN255",
+    "answer": "JYNX",
+    "display_answer": "Jynx",
+    "clue": "The Eurasian Wryneck has the scientific name Jynx torquilla. What is the genus in this binomial?",
+    "difficulty": "easy",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Eurasian Wryneck",
+    "scientific_name": "Jynx torquilla",
+    "family": "Picidae",
+    "species_code": "eurwry",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  },
+  {
+    "id": "BBEBIRDGEN256",
+    "answer": "PICUMNUS",
+    "display_answer": "Picumnus",
+    "clue": "The Speckled Piculet has the scientific name Picumnus innominatus. What is the genus in this binomial?",
+    "difficulty": "medium",
+    "category": "ebird-taxonomy-genus",
+    "species_common_name": "Speckled Piculet",
+    "scientific_name": "Picumnus innominatus",
+    "family": "Picidae",
+    "species_code": "spepic1",
+    "source_urls": [
+      "https://support.ebird.org/en/support/solutions/articles/48000837816-the-ebird-taxonomy",
+      "https://www.birds.cornell.edu/clementschecklist/download/"
+    ],
+    "verified": false,
+    "editorial_status": "draft",
+    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+  }
+]
