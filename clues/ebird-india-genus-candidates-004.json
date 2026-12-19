@@ -243,8 +243,8 @@
       "https://www.birds.cornell.edu/clementschecklist/download/"
     ],
     "verified": false,
-    "editorial_status": "draft",
-    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+    "editorial_status": "excluded",
+    "editorial_note": "Excluded in geographic source audit: the Clements v2026 range description supports an Indian Ocean/oceanic or non-India distribution, but does not establish occurrence in the India-region scope used for this clue bank. Do not approve or publish as an India-region candidate."
   },
   {
     "id": "BBEBIRDGEN220",
@@ -262,8 +262,8 @@
       "https://www.birds.cornell.edu/clementschecklist/download/"
     ],
     "verified": false,
-    "editorial_status": "draft",
-    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+    "editorial_status": "excluded",
+    "editorial_note": "Excluded in geographic source audit: the Clements v2026 range description supports an Indian Ocean/oceanic or non-India distribution, but does not establish occurrence in the India-region scope used for this clue bank. Do not approve or publish as an India-region candidate."
   },
   {
     "id": "BBEBIRDGEN221",
@@ -775,8 +775,8 @@
       "https://www.birds.cornell.edu/clementschecklist/download/"
     ],
     "verified": false,
-    "editorial_status": "draft",
-    "editorial_note": "Species code matched between uploaded eBird Taxonomy v2026 and Clements v2026 files; Clements range text includes India/Indian subcontinent/South Asia/Andaman/Nicobar. Difficulty is provisional by answer length; editorial and crossword uniqueness review required."
+    "editorial_status": "excluded",
+    "editorial_note": "Excluded in geographic source audit: the Clements v2026 range description supports an Indian Ocean/oceanic or non-India distribution, but does not establish occurrence in the India-region scope used for this clue bank. Do not approve or publish as an India-region candidate."
   },
   {
     "id": "BBEBIRDGEN248",
