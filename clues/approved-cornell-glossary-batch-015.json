@@ -4,10 +4,10 @@
   "records": [
     {
       "id": "CCG127",
-      "answer": "HATCHERY",
-      "display_answer": "Hatchery",
-      "clue": "A facility where eggs are incubated and young birds are hatched, often as part of captive breeding or conservation programs.",
-      "category": "reproduction",
+      "answer": "HORMONE",
+      "display_answer": "Hormone",
+      "clue": "A chemical substance secreted into the blood and carried to other parts of the body, where it may stimulate or regulate the activities of glands or organs.",
+      "category": "physiology",
       "difficulty": "easy",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
@@ -17,10 +17,10 @@
     },
     {
       "id": "CCG128",
-      "answer": "HINDLIMB",
-      "display_answer": "Hind limb",
-      "clue": "A bird's rear limb, used for standing, walking, perching, and other movements.",
-      "category": "anatomy",
+      "answer": "HORNBILLS",
+      "display_answer": "Hornbills",
+      "clue": "A family of large, toucan-like birds of the Oriental and Afrotropical regions, known for their long tails and large bills.",
+      "category": "bird-groups",
       "difficulty": "easy",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
@@ -56,10 +56,10 @@
     },
     {
       "id": "CCG131",
-      "answer": "HOMERANGE",
-      "display_answer": "Home range",
-      "clue": "The area in which an animal normally travels while carrying out its daily activities.",
-      "category": "ecology",
+      "answer": "HOMEOTHERM",
+      "display_answer": "Homeotherm",
+      "clue": "An organism that maintains its internal body temperature at a constant or nearly constant level regardless of environmental conditions.",
+      "category": "physiology",
       "difficulty": "medium",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
@@ -69,10 +69,10 @@
     },
     {
       "id": "CCG132",
-      "answer": "HYPOTHALAMUS",
-      "display_answer": "Hypothalamus",
-      "clue": "A region of the brain involved in regulating many basic functions, including temperature, hunger, and hormone release.",
-      "category": "neurobiology",
+      "answer": "HYDROLOGY",
+      "display_answer": "Hydrology",
+      "clue": "The study of water.",
+      "category": "ecology",
       "difficulty": "medium",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
@@ -82,10 +82,10 @@
     },
     {
       "id": "CCG133",
-      "answer": "HETEROGAMETIC",
-      "display_answer": "Heterogametic",
-      "clue": "Describes the sex that produces two kinds of gametes with respect to sex chromosomes.",
-      "category": "genetics",
+      "answer": "HOMEOSTATIC",
+      "display_answer": "Homeostatic",
+      "clue": "Relating to mechanisms that preserve a relatively stable internal balance in an organism.",
+      "category": "physiology",
       "difficulty": "expert",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
@@ -95,10 +95,10 @@
     },
     {
       "id": "CCG134",
-      "answer": "HISTOCHEMISTRY",
-      "display_answer": "Histochemistry",
-      "clue": "The study of the chemical composition of cells and tissues using staining and related techniques.",
-      "category": "biology",
+      "answer": "HYPOTHERMIA",
+      "display_answer": "Hypothermia",
+      "clue": "A condition in which body temperature falls below normal.",
+      "category": "physiology",
       "difficulty": "expert",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
