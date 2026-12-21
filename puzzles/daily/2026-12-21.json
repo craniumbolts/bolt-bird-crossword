@@ -1,0 +1,140 @@
+{
+  "id": "bolt-2026-12-21-easy",
+  "date": "2026-12-21",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "answer": "HERON",
+      "clue": "A long-legged water-edge bird that often waits still before striking at prey.",
+      "display_answer": "Heron",
+      "source_urls": [
+        "https://www.bbcearth.com/factfiles/animals/birds/heron"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "ROOST",
+      "clue": "A place or site where a bird rests, especially overnight.",
+      "display_answer": "Roost",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 0,
+      "answer": "IBIS",
+      "clue": "A wading bird; members of this group have curved bills, often used to probe mud.",
+      "display_answer": "Ibis",
+      "source_urls": [
+        "https://www.audubon.org/magazine/ask-kenn-egret-ibis-flamingo-heron-stork-whats-difference"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "SWAN",
+      "clue": "A type of waterfowl, grouped with ducks and geese in this bird guide.",
+      "display_answer": "Swan",
+      "source_urls": [
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/birdsunit1.pdf"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "BROOD",
+      "clue": "The young birds produced or cared for in one nesting attempt.",
+      "display_answer": "Brood",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "TERN",
+      "clue": "A graceful open-water bird that dives to catch fish near the surface.",
+      "display_answer": "Tern",
+      "source_urls": [
+        "https://www.allaboutbirds.org/guide/Common_Tern"
+      ]
+    }
+  ],
+  "solution": [
+    "#HERON#",
+    "I##O##S",
+    "BROOD#W",
+    "I##S##A",
+    "S##TERN"
+  ],
+  "status": "generated_review_required"
+}
