@@ -1,0 +1,123 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG118",
+      "answer": "HEADING",
+      "display_answer": "Heading",
+      "clue": "The compass direction in which a bird is pointing its beak and propelling itself through the air; crosswinds may make this differ from its direction of travel over the ground.",
+      "category": "flight",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG119",
+      "answer": "HOATZIN",
+      "display_answer": "Hoatzin",
+      "clue": "A leaf-eating Neotropical bird that nests over water; its nestlings can temporarily leave the nest and climb among branches using small wing claws.",
+      "category": "bird-groups",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG120",
+      "answer": "HONEYGUIDES",
+      "display_answer": "Honeyguides",
+      "clue": "A family of birds whose members can digest wax, especially beeswax; some lead mammals to bee nests and then feed on the exposed wax.",
+      "category": "bird-groups",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG121",
+      "answer": "HYBRIDZONE",
+      "display_answer": "Hybrid zone",
+      "clue": "A geographic area where two species or distinct populations come into contact and hybridize.",
+      "category": "evolution",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG122",
+      "answer": "HONEYEATERS",
+      "display_answer": "Honeyeaters",
+      "clue": "A diverse Australasian family of arboreal songbirds with brush-tipped tongues used to gather nectar; they also eat insects and fruits.",
+      "category": "bird-groups",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG123",
+      "answer": "KIDNEYS",
+      "display_answer": "Kidneys",
+      "clue": "Paired organs of the excretory system that remove waste products from the blood and help maintain the balance of salt ions.",
+      "category": "anatomy",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG124",
+      "answer": "HINGEPOST",
+      "display_answer": "Hinge post",
+      "clue": "The central rod of binoculars, around which the two barrels pivot.",
+      "category": "birding-equipment",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG125",
+      "answer": "HOLARCTIC",
+      "display_answer": "Holarctic",
+      "clue": "A zoogeographic region combining the Nearctic and Palearctic regions and encompassing the Northern Hemisphere north of the tropics.",
+      "category": "biogeography",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG126",
+      "answer": "HYBRIDINDEX",
+      "display_answer": "Hybrid index",
+      "clue": "A value derived from measuring a series of traits or genes that describes the proportion of an individual's ancestors belonging to each of two parental species.",
+      "category": "evolution",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
