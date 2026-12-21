@@ -1,0 +1,123 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG091",
+      "answer": "FECALSAC",
+      "display_answer": "Fecal sac",
+      "clue": "A tough, flexible bag enclosing the feces of most passerine nestlings, making it easier for parents to remove them from the nest.",
+      "category": "nestling-care",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG092",
+      "answer": "FEMUR",
+      "display_answer": "Femur",
+      "clue": "The bone that supports the upper hind limb, or thigh.",
+      "category": "bird-anatomy",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG093",
+      "answer": "GULARREGION",
+      "display_answer": "Gular region",
+      "clue": "The upper part of a bird's throat, just below the chin.",
+      "category": "bird-anatomy",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG094",
+      "answer": "GALLBLADDER",
+      "display_answer": "Gall bladder",
+      "clue": "A small organ beneath the liver that stores bile; it is absent in some bird species.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG095",
+      "answer": "GASEXCHANGE",
+      "display_answer": "Gas exchange",
+      "clue": "The movement of gases between an organism and its environment, such as oxygen entering blood and carbon dioxide leaving it in the lungs.",
+      "category": "physiology",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG096",
+      "answer": "GROUNDSPEED",
+      "display_answer": "Ground speed",
+      "clue": "The speed of a flying bird relative to the ground, combining its air speed with the effect of wind.",
+      "category": "flight",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG097",
+      "answer": "GAPANALYSIS",
+      "display_answer": "Gap analysis",
+      "clue": "In conservation, comparing species-distribution maps with protected-area maps to identify important habitat that remains unprotected.",
+      "category": "conservation",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG098",
+      "answer": "GENEFLOW",
+      "display_answer": "Gene flow",
+      "clue": "The movement of genetic material between populations, often when individuals move between populations and reproduce.",
+      "category": "evolution",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG099",
+      "answer": "GAMETES",
+      "display_answer": "Gametes",
+      "clue": "The reproductive cells: ova (egg cells) and sperm cells.",
+      "category": "reproduction",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
