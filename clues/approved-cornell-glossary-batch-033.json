@@ -1,0 +1,110 @@
+[
+  {
+    "id": "CCG278",
+    "answer": "AFTERFEATHER",
+    "difficulty": "easy",
+    "clue": "A small feather growing from the lower shaft of a contour feather, resembling the main feather in miniature.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG279",
+    "answer": "BIPEDAL",
+    "difficulty": "easy",
+    "clue": "Describes walking or running on two legs.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG280",
+    "answer": "CARRION",
+    "difficulty": "easy",
+    "clue": "The flesh of dead animals.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG281",
+    "answer": "CARPALS",
+    "difficulty": "medium",
+    "clue": "The bones of the wrist; in birds they are fused and reduced to the radiale and ulnare.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG282",
+    "answer": "COVERTS",
+    "difficulty": "medium",
+    "clue": "The smaller feathers that partly overlie the flight feathers of the wing and tail at their bases.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG283",
+    "answer": "FURCULA",
+    "difficulty": "medium",
+    "clue": "The V-shaped bone of a bird's pectoral girdle, formed by the fused clavicles; also called the wishbone.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG284",
+    "answer": "GEOPHAGY",
+    "difficulty": "expert",
+    "clue": "The consumption of soil, clay, or sand.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG285",
+    "answer": "PECTEN",
+    "difficulty": "expert",
+    "clue": "A highly vascularized structure projecting from the choroid layer into the vitreous body of a bird's eye.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG286",
+    "answer": "PREMAXILLA",
+    "difficulty": "expert",
+    "clue": "The main bone forming each side of a bird's upper beak; the two halves together are the premaxillary bones.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  }
+]
