@@ -77,6 +77,10 @@ def fill(count):
 def select(date):
     daily = ROOT / "puzzles" / "daily"
     daily.mkdir(parents=True, exist_ok=True)
+
+    # Preflight every output and every pool before writing anything. This keeps
+    # a failed selection from leaving a partial date that blocks the next run.
+    selections = []
     for level in LEVELS:
         output = daily / (f"{date}.json" if level == "easy" else f"{date}-{level}.json")
         if output.exists():
@@ -93,13 +97,15 @@ def select(date):
         for path in (ROOT / "puzzles" / "bank" / level).glob("*.json"):
             item = json.loads(path.read_text(encoding="utf-8"))
             if item.get("bank_id") not in used:
-                available.append((path, item))
+                available.append(item)
         if not available:
             raise SystemExit(f"{level} puzzle bank is empty; run fill first.")
-        source, puzzle = random.SystemRandom().choice(available)
+        puzzle = random.SystemRandom().choice(available)
+        selections.append((level, output, puzzle))
+
+    for level, output, puzzle in selections:
         puzzle["id"] = f"bolt-{date}-{level}"
         puzzle["date"] = date
-        puzzle["bank_id"] = puzzle["bank_id"]
         puzzle["status"] = "generated_review_required"
         puzzle["editorial_review"] = {
             "status": "review_required",
