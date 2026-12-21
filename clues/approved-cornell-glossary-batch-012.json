@@ -1,0 +1,123 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG100",
+      "answer": "HALLUX",
+      "display_answer": "Hallux",
+      "clue": "The first toe of a bird, usually pointing backward; it is well developed in perching birds and reduced or absent in many running birds.",
+      "category": "bird-anatomy",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG101",
+      "answer": "HATCHLING",
+      "display_answer": "Hatchling",
+      "clue": "A newly hatched animal.",
+      "category": "reproduction",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG102",
+      "answer": "HAWKING",
+      "display_answer": "Hawking",
+      "clue": "A foraging technique in which a bird flies from a perch to catch an insect in midair, then returns to a perch.",
+      "category": "feeding-behaviour",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG103",
+      "answer": "HABITUATION",
+      "display_answer": "Habituation",
+      "clue": "The permanent loss of a response after repeated stimulation without reward or punishment; learning to ignore unimportant stimuli.",
+      "category": "behaviour",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG104",
+      "answer": "HUMERUS",
+      "display_answer": "Humerus",
+      "clue": "The bone that supports the brachium, or upper arm of a bird's wing.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG105",
+      "answer": "HOMOZYGOUS",
+      "display_answer": "Homozygous",
+      "clue": "Possessing two identical alleles for a given gene.",
+      "category": "genetics",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG106",
+      "answer": "HOMOGAMETIC",
+      "display_answer": "Homogametic",
+      "clue": "Describes individuals whose sex chromosomes are alike and that produce only one type of sex chromosome in their gametes.",
+      "category": "genetics",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG107",
+      "answer": "HINDBRAIN",
+      "display_answer": "Hindbrain",
+      "clue": "The posterior portion of the brain, including the cerebellum and medulla oblongata.",
+      "category": "neurobiology",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG108",
+      "answer": "HUMERAL",
+      "display_answer": "Humeral",
+      "clue": "Relating to the humerus, the bone supporting the upper arm or wing.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
