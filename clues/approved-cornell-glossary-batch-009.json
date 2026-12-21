@@ -1,0 +1,123 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG073",
+      "answer": "DAWN",
+      "display_answer": "Dawn",
+      "clue": "The time of day around sunrise.",
+      "category": "birding",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG074",
+      "answer": "DIALECT",
+      "display_answer": "Dialect",
+      "clue": "A geographic cluster of similar vocalizations that results from vocalizations being learned.",
+      "category": "bird-vocalization",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG075",
+      "answer": "DIURNAL",
+      "display_answer": "Diurnal",
+      "clue": "Active during daylight.",
+      "category": "behaviour",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG076",
+      "answer": "DENTARY",
+      "display_answer": "Dentary",
+      "clue": "In birds, the bone forming each side of the lower beak.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG077",
+      "answer": "DERMIS",
+      "display_answer": "Dermis",
+      "clue": "The inner layer of the skin, just beneath the epidermis, containing blood vessels, muscles, and nerves.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG078",
+      "answer": "DISTAL",
+      "display_answer": "Distal",
+      "clue": "Positioned away from the center of the body or from the origin of a structure.",
+      "category": "anatomy",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG079",
+      "answer": "DENDRITES",
+      "display_answer": "Dendrites",
+      "clue": "Rootlet-like extensions from a neuron's cell body that usually receive nerve impulses from other nerve cells, but may transmit them as well.",
+      "category": "neurobiology",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG080",
+      "answer": "DURA",
+      "display_answer": "Dura",
+      "clue": "The outermost, toughest, most fibrous vascularized membrane surrounding the brain and spinal cord.",
+      "category": "neurobiology",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG081",
+      "answer": "EMARGINATE",
+      "display_answer": "Emarginate",
+      "clue": "Describes a tail shape in which the rectrices become slightly longer from the inside out; also called notched.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
