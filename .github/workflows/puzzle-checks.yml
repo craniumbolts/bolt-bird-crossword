@@ -17,7 +17,7 @@ jobs:
         with:
           python-version: "3.x"
       - name: Compile Python tools
-        run: python -m py_compile tools/generate_daily.py tools/validate_puzzle.py
+        run: python -m py_compile tools/generate_daily.py tools/validate_puzzle.py tools/manage_puzzle_bank.py
       - name: Generate and validate one puzzle per difficulty
         run: |
           set -e
