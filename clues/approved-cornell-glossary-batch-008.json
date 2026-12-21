@@ -1,0 +1,123 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG064",
+      "answer": "ALBINO",
+      "display_answer": "Albino",
+      "clue": "An individual that lacks the pigment melanin throughout its body.",
+      "category": "plumage",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG065",
+      "answer": "ALBUMEN",
+      "display_answer": "Albumen",
+      "clue": "The egg white, composed primarily of water and protein.",
+      "category": "reproduction",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG066",
+      "answer": "BIOME",
+      "display_answer": "Biome",
+      "clue": "An ecological community of organisms found across a broad geographic region defined by location, history, and climate.",
+      "category": "ecology",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG067",
+      "answer": "CARINATES",
+      "display_answer": "Carinates",
+      "clue": "Birds that have a keel, or carina, on the sternum; this group includes all flying birds and some flightless birds.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG068",
+      "answer": "CARTILAGE",
+      "display_answer": "Cartilage",
+      "clue": "A flexible tissue with living cells in a nonmineralized matrix, found in joints and capable of growth or resorption.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG069",
+      "answer": "CHALAZAE",
+      "display_answer": "Chalazae",
+      "clue": "The twisted, string-like coils of egg white that surround and suspend the yolk during development.",
+      "category": "reproduction",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG070",
+      "answer": "CIRCANNUAL",
+      "display_answer": "Circannual",
+      "clue": "Describes cycles of behaviour, growth, or physiology that occur on an approximately yearly basis and are regulated by an internal biological clock.",
+      "category": "biology",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG071",
+      "answer": "CIRCUMPOLAR",
+      "display_answer": "Circumpolar",
+      "clue": "Describes the stars near to and surrounding the North Star, Polaris.",
+      "category": "astronomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG072",
+      "answer": "CYTOPLASM",
+      "display_answer": "Cytoplasm",
+      "clue": "The contents of a cell outside the nucleus but within the cell membrane.",
+      "category": "biology",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
