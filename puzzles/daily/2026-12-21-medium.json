@@ -1,0 +1,244 @@
+{
+  "id": "bolt-2026-12-21-medium",
+  "date": "2026-12-21",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "BARBULES",
+      "clue": "Small branches extending from the barbs of a feather.",
+      "display_answer": "Barbules",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "RECTRICES",
+      "clue": "The flight feathers of a bird's tail.",
+      "display_answer": "Rectrices",
+      "source_urls": [
+        "https://www.fws.gov/lab/featheratlas/glossary.html"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "REMIGES",
+      "clue": "The flight feathers of a bird's wing, including primaries and secondaries.",
+      "display_answer": "Remiges",
+      "source_urls": [
+        "https://www.fws.gov/lab/featheratlas/glossary.html"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 4,
+      "col": 9,
+      "answer": "CLUTCH",
+      "clue": "The complete set of eggs laid by a female for a single nesting attempt.",
+      "display_answer": "Clutch",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ALTRICIAL",
+      "clue": "Describes young that hatch relatively undeveloped and depend on parental care.",
+      "display_answer": "Altricial",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "COVERTS",
+      "clue": "Contour feathers that cover the bases of a bird’s flight feathers.",
+      "display_answer": "Coverts",
+      "source_urls": [
+        "https://www.fws.gov/lab/featheratlas/glossary.html"
+      ]
+    }
+  ],
+  "solution": [
+    "##B########",
+    "##A#R######",
+    "##R#E##R###",
+    "##B#C##E###",
+    "##U#T##M#C#",
+    "#ALTRICIAL#",
+    "##E#I##G#U#",
+    "##S#COVERTS",
+    "####E##S#C#",
+    "####S####H#",
+    "###########"
+  ],
+  "status": "generated_review_required"
+}
