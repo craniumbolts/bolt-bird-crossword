@@ -111,3 +111,15 @@ not an acceptable substitute.
 - Added the 22 December files to the puzzle-checks workflow so CI validates
   their dimensions and structure on future puzzle-file changes.
 - Source checking is not a substitute for specialist peer review or playtesting.
+
+
+## 22 December puzzle playtest pass
+
+- Checked the stored answer placements against the solution grids for Easy,
+  Medium and Expert; crossings are consistent with the stored solutions.
+- Identified the related Medium answers FLEDGLING and FLEDGING as a possible
+  player-confusion point. Sharpened the clues to distinguish the young bird
+  from the process of leaving the nest.
+- Structural CI passed after the 22 December files were added to validation.
+- This is a focused editorial/playability pass, not a full human playtest
+  with independent solvers.
