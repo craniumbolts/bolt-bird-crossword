@@ -1,0 +1,105 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG037",
+      "answer": "COMB",
+      "display_answer": "Comb",
+      "clue": "A fleshy, often serrated structure running along the top of a bird's head, as in domestic chickens.",
+      "category": "bird-anatomy",
+      "difficulty": "easy",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG038",
+      "answer": "CORNEA",
+      "display_answer": "Cornea",
+      "clue": "The transparent front surface of the eye that allows light to enter.",
+      "category": "bird-anatomy",
+      "difficulty": "easy",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG039",
+      "answer": "GUANO",
+      "display_answer": "Guano",
+      "clue": "The accumulation of seabird droppings, especially at a breeding colony.",
+      "category": "ecology",
+      "difficulty": "easy",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG040",
+      "answer": "CAECA",
+      "display_answer": "Caeca",
+      "clue": "In birds, side-pouches opening into the large intestine or rectum.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG041",
+      "answer": "CORACOIDS",
+      "display_answer": "Coracoids",
+      "clue": "Strong paired bones of a bird's pectoral girdle that brace the shoulder during flight.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG042",
+      "answer": "COURTSHIP",
+      "display_answer": "Courtship",
+      "clue": "Behaviour involving displays that help birds acquire mates, maintain pair bonds, or coordinate breeding.",
+      "category": "breeding-behaviour",
+      "difficulty": "medium",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG043",
+      "answer": "COLUMELLA",
+      "display_answer": "Columella",
+      "clue": "A small bone in a bird's middle ear that transmits sound vibrations to the inner ear.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG044",
+      "answer": "JEJUNUM",
+      "display_answer": "Jejunum",
+      "clue": "The long middle section of the small intestine, between the duodenum and ileum.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG045",
+      "answer": "ZYGODACTYL",
+      "display_answer": "Zygodactyl",
+      "clue": "Describes a foot arrangement with two toes forward and two toes backward.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
