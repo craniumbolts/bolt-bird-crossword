@@ -1,0 +1,26 @@
+name: Puzzle generator checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "tools/generate_daily.py"
+      - "tools/validate_puzzle.py"
+      - "clues/approved-*.json"
+      - ".github/workflows/puzzle-checks.yml"
+jobs:
+  validate-generators:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compile Python tools
+        run: python -m py_compile tools/generate_daily.py tools/validate_puzzle.py
+      - name: Generate and validate one puzzle per difficulty
+        run: |
+          set -e
+          for level in easy medium expert; do
+            python tools/generate_daily.py --date 2099-01-01 --difficulty "$level" --out "/tmp/bolt-$level.json"
+            python tools/validate_puzzle.py "/tmp/bolt-$level.json" --expect "$level"
+          done
