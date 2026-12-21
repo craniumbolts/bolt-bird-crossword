@@ -28,6 +28,17 @@ def fill(count):
         folder = ROOT / "puzzles" / "bank" / level
         folder.mkdir(parents=True, exist_ok=True)
         existing = list(folder.glob("*.json"))
+        used = set()
+        daily = ROOT / "puzzles" / "daily"
+        for daily_path in daily.glob("*.json"):
+            try:
+                record = json.loads(daily_path.read_text(encoding="utf-8"))
+                if record.get("difficulty") == level and record.get("bank_id"):
+                    used.add(record["bank_id"])
+            except (ValueError, OSError):
+                continue
+        available_count = sum(1 for path in existing if path.stem not in used)
+        needed = max(0, count - available_count)
         seen = set()
         for path in existing:
             try:
@@ -40,7 +51,7 @@ def fill(count):
         items = approved(level)
         if len(items) < 6:
             raise SystemExit(f"Only {len(items)} approved {level} clues; need at least 6.")
-        while added < count and attempts < count * 40:
+        while added < needed and attempts < max(needed, 1) * 40:
             attempts += 1
             seed = rng.randrange(1, 2**31 - 1)
             try:
@@ -59,9 +70,9 @@ def fill(count):
             target = folder / f"{bank_id}.json"
             target.write_text(json.dumps(puzzle, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
             added += 1
-        print(f"{level}: added {added} bank puzzles (requested {count}).")
-        if added < count:
-            raise SystemExit(f"Could not fill {level} bank to requested size; expand the approved clue bank.")
+        print(f"{level}: added {added} bank puzzles; {available_count + added} unused puzzles now available.")
+        if added < needed:
+            raise SystemExit(f"Could not replenish {level} bank to {count} unused puzzles; expand the approved clue bank.")
 
 def select(date):
     daily = ROOT / "puzzles" / "daily"
