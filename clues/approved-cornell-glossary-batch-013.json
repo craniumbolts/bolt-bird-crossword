@@ -1,0 +1,123 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG109",
+      "answer": "HABITAT",
+      "display_answer": "Habitat",
+      "clue": "The physical surroundings in which an organism lives, including physical factors and living organisms.",
+      "category": "ecology",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG110",
+      "answer": "HACKING",
+      "display_answer": "Hacking",
+      "clue": "The technique of introducing young, captive-raised birds of prey to suitable habitat by releasing them from an artificial nest enclosure while food is provided until they learn to hunt.",
+      "category": "conservation",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG111",
+      "answer": "HATCHING",
+      "display_answer": "Hatching",
+      "clue": "The process of emerging from an egg.",
+      "category": "reproduction",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG112",
+      "answer": "HABITATCORRIDOR",
+      "display_answer": "Habitat corridor",
+      "clue": "An area of habitat that connects larger patches and allows species dependent on that habitat to move between them.",
+      "category": "conservation",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG113",
+      "answer": "HERBIVORES",
+      "display_answer": "Herbivores",
+      "clue": "Organisms that eat primarily plants.",
+      "category": "ecology",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG114",
+      "answer": "HERITABILITY",
+      "display_answer": "Heritability",
+      "clue": "The proportion of variation in a trait that is due to underlying genetic variation.",
+      "category": "genetics",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG115",
+      "answer": "HETERODACTYL",
+      "display_answer": "Heterodactyl foot",
+      "clue": "A foot arrangement in which the third and fourth toes point forward while the hallux and second toe point backward; found in trogons.",
+      "category": "anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG116",
+      "answer": "HETEROCUELOUS",
+      "display_answer": "Heterocoelous centrum ends",
+      "clue": "Saddle-shaped, interlocking ends of avian cervical vertebrae that allow considerable neck flexibility.",
+      "category": "anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG117",
+      "answer": "HUMPHREYPARKES",
+      "display_answer": "Humphrey-Parkes Nomenclature",
+      "clue": "A system of naming bird plumages and molts based on the basic, alternate, and supplemental plumages.",
+      "category": "ornithology",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
