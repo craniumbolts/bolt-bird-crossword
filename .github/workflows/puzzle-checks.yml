@@ -35,8 +35,20 @@ jobs:
       - name: Exercise random bank fill and selection
         run: |
           set -euo pipefail
-          python tools/manage_puzzle_bank.py fill --count 1
+          python tools/manage_puzzle_bank.py fill --count 2
           python tools/manage_puzzle_bank.py select --date 2099-01-02
           python tools/validate_puzzle.py puzzles/daily/2099-01-02.json --expect easy
           python tools/validate_puzzle.py puzzles/daily/2099-01-02-medium.json --expect medium
           python tools/validate_puzzle.py puzzles/daily/2099-01-02-expert.json --expect expert
+          python tools/manage_puzzle_bank.py select --date 2099-01-03
+          python tools/validate_puzzle.py puzzles/daily/2099-01-03.json --expect easy
+          python tools/validate_puzzle.py puzzles/daily/2099-01-03-medium.json --expect medium
+          python tools/validate_puzzle.py puzzles/daily/2099-01-03-expert.json --expect expert
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for level, suffix in (("easy", ""), ("medium", "-medium"), ("expert", "-expert")):
+              first = json.loads(Path(f"puzzles/daily/2099-01-02{suffix}.json").read_text())
+              second = json.loads(Path(f"puzzles/daily/2099-01-03{suffix}.json").read_text())
+              assert first["bank_id"] != second["bank_id"], f"{level} bank reused a puzzle"
+          PY
