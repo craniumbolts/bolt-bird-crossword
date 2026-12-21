@@ -1,0 +1,92 @@
+[
+  {
+    "id": "CCG254",
+    "answer": "WATTLES",
+    "difficulty": "easy",
+    "clue": "Ornamental folds of skin that hang from the head or neck of some birds.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG255",
+    "answer": "WICK",
+    "difficulty": "easy",
+    "clue": "A beakful of vegetation dipped in mud and carried to a nest under construction.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG256",
+    "answer": "WAXBILLS",
+    "difficulty": "easy",
+    "clue": "Colorful Old World seed-eaters in the family Estrildidae, together with whydahs and related birds.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG257",
+    "answer": "WATERFOWL",
+    "difficulty": "medium",
+    "clue": "Ducks, geese, and swans, belonging to the family Anatidae.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG258",
+    "answer": "WATTLEBIRDS",
+    "difficulty": "medium",
+    "clue": "New Zealand forest songbirds in the family Callaeidae, named for fleshy mouth-corner wattles.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG259",
+    "answer": "WINGPOUCH",
+    "difficulty": "medium",
+    "clue": "A skin pocket under each wing of male Sungrebes, used to carry their young.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG260",
+    "answer": "WHITEMATTER",
+    "difficulty": "expert",
+    "clue": "Lighter-colored nervous tissue made largely of axon bundles and their myelin sheaths.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG261",
+    "answer": "WINGLOADING",
+    "difficulty": "expert",
+    "clue": "The ratio of a bird’s body weight to its wing area.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG262",
+    "answer": "WINGSPURS",
+    "difficulty": "expert",
+    "clue": "Bony outgrowths of the carpometacarpus, found in several groups of birds.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
