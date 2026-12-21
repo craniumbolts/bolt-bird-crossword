@@ -1,0 +1,110 @@
+[
+  {
+    "id": "CCG287",
+    "answer": "ABIOTIC",
+    "difficulty": "easy",
+    "clue": "Nonliving; includes things that are dead, such as leaves, and things that have never been alive, such as rocks.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG288",
+    "answer": "ALBUMEN",
+    "difficulty": "easy",
+    "clue": "Egg white, composed primarily of water and protein.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG289",
+    "answer": "ARBOREAL",
+    "difficulty": "easy",
+    "clue": "Living in trees.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG290",
+    "answer": "ALLOPREENING",
+    "difficulty": "medium",
+    "clue": "Mutual preening in which two birds preen each other, usually around the head and neck.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG291",
+    "answer": "BROODPATCH",
+    "difficulty": "medium",
+    "clue": "A featherless, swollen patch of skin on an incubating bird's breast or belly that improves heat transfer to the eggs.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG292",
+    "answer": "CREPUSCULAR",
+    "difficulty": "medium",
+    "clue": "Active at dawn and dusk.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG293",
+    "answer": "AERODYNAMIC",
+    "difficulty": "expert",
+    "clue": "Relating to the forces and movement of air around an object, especially a bird in flight.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG294",
+    "answer": "ALLOPATRIC",
+    "difficulty": "expert",
+    "clue": "Describes populations that occur in separate geographic regions with no overlap.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG295",
+    "answer": "ALLOMETRIC",
+    "difficulty": "expert",
+    "clue": "Describes changes in the magnitude of a trait that are related to, but not directly proportional to, changes in another trait.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  }
+]
