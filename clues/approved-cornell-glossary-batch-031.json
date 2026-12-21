@@ -5,9 +5,11 @@
     "difficulty": "easy",
     "clue": "Microscopic animals and protozoa that float freely in aquatic environments; the animal portion of plankton.",
     "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
-    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
     "verified": true,
-    "editorial_status": "approved"
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
   },
   {
     "id": "CCG267",
@@ -15,9 +17,11 @@
     "difficulty": "medium",
     "clue": "Nocturnal restlessness shown by caged migratory birds when they are ready to migrate; also called migratory restlessness.",
     "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
-    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
     "verified": true,
-    "editorial_status": "approved"
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
   },
   {
     "id": "CCG268",
@@ -25,8 +29,10 @@
     "difficulty": "expert",
     "clue": "The fertilized egg: the single-celled product of the union of the male sperm-cell nucleus and the female ovum nucleus.",
     "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
-    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
     "verified": true,
-    "editorial_status": "approved"
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
   }
 ]
