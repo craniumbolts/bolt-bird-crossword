@@ -5,9 +5,11 @@
     "difficulty": "easy",
     "clue": "Ornamental folds of skin that hang from the head or neck of some birds.",
     "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
-    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
     "verified": true,
-    "editorial_status": "approved"
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
   },
   {
     "id": "CCG255",
@@ -15,9 +17,11 @@
     "difficulty": "easy",
     "clue": "A beakful of vegetation dipped in mud and carried to a nest under construction.",
     "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
-    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
     "verified": true,
-    "editorial_status": "approved"
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
   },
   {
     "id": "CCG256",
@@ -25,9 +29,11 @@
     "difficulty": "easy",
     "clue": "Colorful Old World seed-eaters in the family Estrildidae, together with whydahs and related birds.",
     "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
-    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
     "verified": true,
-    "editorial_status": "approved"
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
   },
   {
     "id": "CCG257",
@@ -35,9 +41,11 @@
     "difficulty": "medium",
     "clue": "Ducks, geese, and swans, belonging to the family Anatidae.",
     "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
-    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
     "verified": true,
-    "editorial_status": "approved"
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
   },
   {
     "id": "CCG258",
@@ -45,9 +53,11 @@
     "difficulty": "medium",
     "clue": "New Zealand forest songbirds in the family Callaeidae, named for fleshy mouth-corner wattles.",
     "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
-    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
     "verified": true,
-    "editorial_status": "approved"
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
   },
   {
     "id": "CCG259",
@@ -55,9 +65,11 @@
     "difficulty": "medium",
     "clue": "A skin pocket under each wing of male Sungrebes, used to carry their young.",
     "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
-    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
     "verified": true,
-    "editorial_status": "approved"
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
   },
   {
     "id": "CCG260",
@@ -65,9 +77,11 @@
     "difficulty": "expert",
     "clue": "Lighter-colored nervous tissue made largely of axon bundles and their myelin sheaths.",
     "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
-    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
     "verified": true,
-    "editorial_status": "approved"
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
   },
   {
     "id": "CCG261",
@@ -75,9 +89,11 @@
     "difficulty": "expert",
     "clue": "The ratio of a bird’s body weight to its wing area.",
     "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
-    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
     "verified": true,
-    "editorial_status": "approved"
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
   },
   {
     "id": "CCG262",
@@ -85,8 +101,10 @@
     "difficulty": "expert",
     "clue": "Bony outgrowths of the carpometacarpus, found in several groups of birds.",
     "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
-    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
     "verified": true,
-    "editorial_status": "approved"
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
   }
 ]
