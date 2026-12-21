@@ -1,0 +1,123 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG145",
+      "answer": "LORE",
+      "display_answer": "Lore",
+      "clue": "The small area between a bird's eye and the base of its upper beak.",
+      "category": "anatomy",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG146",
+      "answer": "LENS",
+      "display_answer": "Lens",
+      "clue": "The structure near the front of the eye that changes curvature to focus images at different distances on the retina.",
+      "category": "anatomy",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG147",
+      "answer": "LIFT",
+      "display_answer": "Lift",
+      "clue": "The force acting on a moving airfoil perpendicular to the airflow; in level flight or gliding, it acts upward against gravity.",
+      "category": "flight",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG148",
+      "answer": "LAMINARFLOW",
+      "display_answer": "Laminar flow",
+      "clue": "A smooth flow of air over an airfoil.",
+      "category": "flight",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG149",
+      "answer": "LEAFBIRDS",
+      "display_answer": "Leafbirds",
+      "clue": "A group of eight species of oriole-sized arboreal songbirds, mostly green and yellow, that feed mainly on insects and fruit.",
+      "category": "bird-groups",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG150",
+      "answer": "LEAPFROG",
+      "display_answer": "Leapfrog migration",
+      "clue": "A migration pattern in which birds from the extreme of the breeding range travel past birds breeding and wintering in intermediate locations.",
+      "category": "migration",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG151",
+      "answer": "LIFETABLE",
+      "display_answer": "Life table",
+      "clue": "An actuarial table describing the probability of death at each age, sometimes including expected reproductive output at each age.",
+      "category": "ecology",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG152",
+      "answer": "LIFEZONE",
+      "display_answer": "Life zone",
+      "clue": "A geographic region, or an elevational band on mountains, characterized by a distinct group of animal and plant species.",
+      "category": "ecology",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG153",
+      "answer": "LUMPING",
+      "display_answer": "Lumping",
+      "clue": "An informal term for classification changes that merge two or more taxa previously considered separate species into one species.",
+      "category": "taxonomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
