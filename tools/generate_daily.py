@@ -109,10 +109,10 @@ def serialize(g,chosen,date,level):
  sol=["".join(ch or "#" for ch in row) for row in g]
  return {"id":f"bolt-{date}-{level}","date":date,"title":"Bolt Bird Crossword","edition":"Mini","difficulty":level,"grid":{"rows":len(g),"cols":len(g[0]),"cells":[["" if ch else None for ch in row] for row in g]},"entries":sorted(entries,key=lambda e:(e["number"],e["direction"])),"solution":sol,"status":"generated_review_required"}
 def main():
- p=argparse.ArgumentParser(); p.add_argument("--date",required=True); p.add_argument("--difficulty",choices=SIZES,required=True); p.add_argument("--approved-easy",default="clues/approved-first-puzzle.json"); p.add_argument("--approved-levels",default="clues/approved-medium-expert-clues.json"); p.add_argument("--bird-clues",default="clues/species-clue-drafts.json"); p.add_argument("--knowledge-clues",default="clues/birding-knowledge-drafts.json"); p.add_argument("--rows",type=int); p.add_argument("--cols",type=int); p.add_argument("--words",type=int,default=9); p.add_argument("--out")
+ p=argparse.ArgumentParser(); p.add_argument("--date",required=True); p.add_argument("--difficulty",choices=SIZES,required=True); p.add_argument("--approved-easy",default="clues/approved-first-puzzle.json"); p.add_argument("--approved-levels",default="clues/approved-medium-expert-clues.json"); p.add_argument("--approved-cornell",default="clues/approved-cornell-glossary-batch-001.json"); p.add_argument("--bird-clues",default="clues/species-clue-drafts.json"); p.add_argument("--knowledge-clues",default="clues/birding-knowledge-drafts.json"); p.add_argument("--rows",type=int); p.add_argument("--cols",type=int); p.add_argument("--words",type=int,default=9); p.add_argument("--out")
  a=p.parse_args(); rr,cc=SIZES[a.difficulty]; R=a.rows or rr; C=a.cols or cc
  if not(3<=R<=21 and 3<=C<=21):p.error("Grid dimensions must be between 3 and 21")
- items=load([a.approved_easy,a.approved_levels,a.bird_clues,a.knowledge_clues],a.difficulty)
+ items=load([a.approved_easy,a.approved_levels,a.approved_cornell,a.bird_clues,a.knowledge_clues],a.difficulty)
  if len(items)<6:raise SystemExit(f"Only {len(items)} approved {a.difficulty} clues found; at least 6 required.")
  seed=int(a.date.replace("-",""))+{"easy":101,"medium":202,"expert":303}[a.difficulty]
  g,chosen=build(items,R,C,a.words,seed); puzzle=serialize(g,chosen,a.date,a.difficulty)
