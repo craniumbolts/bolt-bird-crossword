@@ -1,0 +1,123 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG082",
+      "answer": "EARDRUM",
+      "display_answer": "Eardrum",
+      "clue": "The tympanic membrane that separates the outer ear from the middle ear.",
+      "category": "bird-anatomy",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG083",
+      "answer": "EGG",
+      "display_answer": "Egg",
+      "clue": "The ovum, or female reproductive cell, before and just after fertilization by a sperm cell.",
+      "category": "reproduction",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG084",
+      "answer": "EYERING",
+      "display_answer": "Eye ring",
+      "clue": "A circle of distinctively colored feathers or skin surrounding a bird's eye.",
+      "category": "bird-anatomy",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG085",
+      "answer": "ECLIPSE",
+      "display_answer": "Eclipse",
+      "clue": "A brief period of dull-colored plumage worn by some adult birds, such as ducks, after the breeding season.",
+      "category": "plumage",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG086",
+      "answer": "EGGTOOTH",
+      "display_answer": "Egg tooth",
+      "clue": "A short, pointed structure on a developing chick's bill used to break open the eggshell during hatching.",
+      "category": "reproduction",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG087",
+      "answer": "ESOPHAGUS",
+      "display_answer": "Esophagus",
+      "clue": "A thin, muscular tube that carries food from the pharynx to the stomach.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG088",
+      "answer": "ELECTROLYTES",
+      "display_answer": "Electrolytes",
+      "clue": "Dissolved inorganic salts that carry either positive or negative electrical charges.",
+      "category": "biology",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG089",
+      "answer": "ETHOLOGY",
+      "display_answer": "Ethology",
+      "clue": "The study of animal behavior, including how behaviors develop, function, and evolve.",
+      "category": "biology",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG090",
+      "answer": "FIBULA",
+      "display_answer": "Fibula",
+      "clue": "The thinner of the two lower hind-limb bones; in birds it is reduced to a slender bone alongside the tibiotarsus.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
