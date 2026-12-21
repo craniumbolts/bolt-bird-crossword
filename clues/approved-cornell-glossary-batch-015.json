@@ -1,0 +1,123 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG127",
+      "answer": "HATCHERY",
+      "display_answer": "Hatchery",
+      "clue": "A facility where eggs are incubated and young birds are hatched, often as part of captive breeding or conservation programs.",
+      "category": "reproduction",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG128",
+      "answer": "HINDLIMB",
+      "display_answer": "Hind limb",
+      "clue": "A bird's rear limb, used for standing, walking, perching, and other movements.",
+      "category": "anatomy",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG129",
+      "answer": "HOVERING",
+      "display_answer": "Hovering",
+      "clue": "Remaining nearly stationary in the air by rapidly beating the wings.",
+      "category": "flight",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG130",
+      "answer": "HETEROSIS",
+      "display_answer": "Heterosis",
+      "clue": "The increased vigor or performance of hybrid offspring compared with their parents.",
+      "category": "genetics",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG131",
+      "answer": "HOMERANGE",
+      "display_answer": "Home range",
+      "clue": "The area in which an animal normally travels while carrying out its daily activities.",
+      "category": "ecology",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG132",
+      "answer": "HYPOTHALAMUS",
+      "display_answer": "Hypothalamus",
+      "clue": "A region of the brain involved in regulating many basic functions, including temperature, hunger, and hormone release.",
+      "category": "neurobiology",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG133",
+      "answer": "HETEROGAMETIC",
+      "display_answer": "Heterogametic",
+      "clue": "Describes the sex that produces two kinds of gametes with respect to sex chromosomes.",
+      "category": "genetics",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG134",
+      "answer": "HISTOCHEMISTRY",
+      "display_answer": "Histochemistry",
+      "clue": "The study of the chemical composition of cells and tissues using staining and related techniques.",
+      "category": "biology",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG135",
+      "answer": "HYPERPHAGIA",
+      "display_answer": "Hyperphagia",
+      "clue": "Excessive eating or an unusually high rate of food consumption.",
+      "category": "physiology",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
