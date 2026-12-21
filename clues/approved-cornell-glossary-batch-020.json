@@ -1,0 +1,83 @@
+[
+  {
+    "id": "CCG172",
+    "answer": "OSCINES",
+    "clue": "Members of the suborder Passeri, also known as songbirds or true songbirds.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG173",
+    "answer": "OSTRICH",
+    "clue": "The largest living bird and the only member of its order and family, Struthionidae.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG174",
+    "answer": "OVARY",
+    "clue": "The female gonad that matures and releases egg cells and produces sex hormones.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG175",
+    "answer": "OSMOSIS",
+    "clue": "Movement of water or another solvent through a semipermeable membrane toward a region of higher solute concentration.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG176",
+    "answer": "OVIDUCT",
+    "clue": "The tube that transports the egg from the ovary to the cloaca.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG177",
+    "answer": "OUTERVANE",
+    "clue": "The vane on the side of a wing or tail feather away from the bird’s midline.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG178",
+    "answer": "OSSICLES",
+    "clue": "Tiny bones of the middle ear that transmit sound vibrations.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG179",
+    "answer": "OTIC",
+    "clue": "Of or relating to the ear.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG180",
+    "answer": "OXIDATION",
+    "clue": "The process by which a substance is chemically combined with oxygen.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
