@@ -1,15 +1,15 @@
 # 365 × 3 Puzzle Production Tracker
 
-Last updated: 2026-12-21 (after twenty-ninth Cornell glossary batch)
+Last updated: 2026-12-21 (after thirtieth Cornell glossary batch)
 
 ## Target
 
 | Difficulty | Target puzzles | Default grid | Approved clues currently available | Clue target |
 |---|---:|---:|---:|---:|
-| Easy | 365 | 5 rows × 7 columns | 99 | 500 |
-| Medium | 365 | 11 × 11 | 97 | 500 |
-| Expert | 365 | 11 × 11 | 93 | 500 |
-| **Total** | **1,095** | — | **289** | **1,500** |
+| Easy | 365 | 5 rows × 7 columns | 100 | 500 |
+| Medium | 365 | 11 × 11 | 98 | 500 |
+| Expert | 365 | 11 × 11 | 94 | 500 |
+| **Total** | **1,095** | — | **292** | **1,500** |
 
 Counts include the six approved Easy records in `approved-first-puzzle.json`
 and the 30 approved records in `approved-medium-expert-clues.json`, plus two hundred fifty-three
@@ -73,11 +73,11 @@ not an acceptable substitute.
 ## Clue-bank expansion
 
 - Added two hundred eight reviewed glossary clues from Cornell Lab of Ornithology
-  Bird Academy's A-to-Z glossary across twenty-nine batches: eighty-five Easy, eighty-four
-  Medium and eighty-four Expert.
-- New approved clue totals: Easy 99, Medium 97, Expert 93 (289 total).
+  Bird Academy's A-to-Z glossary across thirty batches: eighty-six Easy, eighty-five
+  Medium and eighty-five Expert.
+- New approved clue totals: Easy 100, Medium 98, Expert 94 (292 total).
 - The generator loads approved clue-bank files matching `approved-*.json` by
-  default, including all twenty-nine Cornell batches.
-- The remaining gap is 401 Easy, 403 Medium and 407 Expert clues to reach
+  default, including all thirty Cornell batches.
+- The remaining gap is 400 Easy, 402 Medium and 406 Expert clues to reach
   500 in each category. The bank still needs substantial expansion before
   producing a full year of varied puzzles.
