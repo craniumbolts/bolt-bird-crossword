@@ -1,19 +1,19 @@
 # 365 × 3 Puzzle Production Tracker
 
-Last updated: 2026-12-21 (after sixteenth Cornell glossary batch)
+Last updated: 2026-12-21 (after seventeenth Cornell glossary batch)
 
 ## Target
 
 | Difficulty | Target puzzles | Default grid | Approved clues currently available | Clue target |
 |---|---:|---:|---:|---:|
-| Easy | 365 | 5 rows × 7 columns | 62 | 500 |
-| Medium | 365 | 11 × 11 | 61 | 500 |
-| Expert | 365 | 11 × 11 | 57 | 500 |
-| **Total** | **1,095** | — | **180** | **1,500** |
+| Easy | 365 | 5 rows × 7 columns | 65 | 500 |
+| Medium | 365 | 11 × 11 | 64 | 500 |
+| Expert | 365 | 11 × 11 | 60 | 500 |
+| **Total** | **1,095** | — | **189** | **1,500** |
 
 Counts include the six approved Easy records in `approved-first-puzzle.json`
-and the 30 approved records in `approved-medium-expert-clues.json`, plus one hundred forty-four
-source-checked records in the sixteen Cornell glossary batches. Draft
+and the 30 approved records in `approved-medium-expert-clues.json`, plus one hundred fifty-three
+source-checked records in the seventeen Cornell glossary batches. Draft
 candidate records are not included.
 
 ## Puzzle inventory
@@ -72,12 +72,12 @@ not an acceptable substitute.
 
 ## Clue-bank expansion
 
-- Added one hundred forty-four reviewed glossary clues from Cornell Lab of Ornithology
-  Bird Academy's A-to-Z glossary across sixteen batches: forty-eight Easy, forty-eight
-  Medium and forty-eight Expert.
-- New approved clue totals: Easy 62, Medium 61, Expert 57 (180 total).
+- Added one hundred fifty-three reviewed glossary clues from Cornell Lab of Ornithology
+  Bird Academy's A-to-Z glossary across seventeen batches: fifty-one Easy, fifty-one
+  Medium and fifty-one Expert.
+- New approved clue totals: Easy 65, Medium 64, Expert 60 (189 total).
 - The generator loads approved clue-bank files matching `approved-*.json` by
-  default, including all sixteen Cornell batches.
-- The remaining gap is 438 Easy, 439 Medium and 443 Expert clues to reach
+  default, including all seventeen Cornell batches.
+- The remaining gap is 435 Easy, 436 Medium and 440 Expert clues to reach
   500 in each category. The bank still needs substantial expansion before
   producing a full year of varied puzzles.
