@@ -1,0 +1,105 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG010",
+      "answer": "CERE",
+      "display_answer": "Cere",
+      "clue": "A leathery band of skin covering the base of a bird's bill, where the nostrils open.",
+      "category": "bird-anatomy",
+      "difficulty": "easy",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG011",
+      "answer": "CALL",
+      "display_answer": "Call",
+      "clue": "A bird vocalization that is usually shorter and simpler than a typical song.",
+      "category": "vocalisation",
+      "difficulty": "easy",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG012",
+      "answer": "CANOPY",
+      "display_answer": "Canopy",
+      "clue": "The upper, continuous layer of vegetation in a forest.",
+      "category": "habitat",
+      "difficulty": "easy",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG013",
+      "answer": "ALLOPREENING",
+      "display_answer": "Allopreening",
+      "clue": "Mutual preening in which two birds groom each other, often strengthening social bonds.",
+      "category": "bird-behaviour",
+      "difficulty": "medium",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG014",
+      "answer": "ANISODACTYL",
+      "display_answer": "Anisodactyl",
+      "clue": "Describes a foot arrangement with three toes forward and the hallux pointing backward.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG015",
+      "answer": "ALTITUDINAL",
+      "display_answer": "Altitudinal",
+      "clue": "Describes seasonal migration up or down mountain slopes.",
+      "category": "migration",
+      "difficulty": "medium",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG016",
+      "answer": "ACETABULUM",
+      "display_answer": "Acetabulum",
+      "clue": "The hollow in the pelvic girdle that receives the head of the femur at the hip joint.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG017",
+      "answer": "ALLOMETRIC",
+      "display_answer": "Allometric",
+      "clue": "Describes changes in a trait's magnitude related to, but not directly proportional to, changes in another measure.",
+      "category": "biology",
+      "difficulty": "expert",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG018",
+      "answer": "CEREBELLUM",
+      "display_answer": "Cerebellum",
+      "clue": "A folded hindbrain structure important in muscular coordination and balance.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
