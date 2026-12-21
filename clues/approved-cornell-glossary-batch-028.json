@@ -1,0 +1,92 @@
+[
+  {
+    "id": "CCG245",
+    "answer": "VAGRANTS",
+    "difficulty": "easy",
+    "clue": "Birds that occur far beyond the normal geographic range of their species.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG246",
+    "answer": "VANGAS",
+    "difficulty": "easy",
+    "clue": "A diverse family of shrike-like songbirds found in Madagascar.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG247",
+    "answer": "VENTRAL",
+    "difficulty": "easy",
+    "clue": "Describes a position or direction toward an organism’s belly.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG248",
+    "answer": "VAGUSNERVE",
+    "difficulty": "medium",
+    "clue": "The tenth cranial nerve, carrying sensory and motor information between the brain and several organs.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG249",
+    "answer": "VENULES",
+    "difficulty": "medium",
+    "clue": "Small blood vessels that carry blood from capillaries into larger veins.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG250",
+    "answer": "VESTIBULE",
+    "difficulty": "medium",
+    "clue": "The bony inner-ear structure containing chambers involved in sensing head position and balance.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG251",
+    "answer": "VITREOUS",
+    "difficulty": "expert",
+    "clue": "Relating to the clear, gelatinous material that fills the large chamber behind the lens of the eye.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG252",
+    "answer": "VESTIGIAL",
+    "difficulty": "expert",
+    "clue": "Describes an inherited structure that has little apparent current function compared with its ancestral form.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG253",
+    "answer": "VITELLINE",
+    "difficulty": "expert",
+    "clue": "Relating to the yolk of an egg; used in the glossary for membranes and embryonic structures.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
