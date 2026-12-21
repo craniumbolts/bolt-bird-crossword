@@ -1,19 +1,19 @@
 # 365 × 3 Puzzle Production Tracker
 
-Last updated: 2026-12-21 (after twenty-second Cornell glossary batch)
+Last updated: 2026-12-21 (after twenty-third Cornell glossary batch)
 
 ## Target
 
 | Difficulty | Target puzzles | Default grid | Approved clues currently available | Clue target |
 |---|---:|---:|---:|---:|
-| Easy | 365 | 5 rows × 7 columns | 78 | 500 |
-| Medium | 365 | 11 × 11 | 76 | 500 |
-| Expert | 365 | 11 × 11 | 72 | 500 |
-| **Total** | **1,095** | — | **226** | **1,500** |
+| Easy | 365 | 5 rows × 7 columns | 81 | 500 |
+| Medium | 365 | 11 × 11 | 79 | 500 |
+| Expert | 365 | 11 × 11 | 75 | 500 |
+| **Total** | **1,095** | — | **235** | **1,500** |
 
 Counts include the six approved Easy records in `approved-first-puzzle.json`
-and the 30 approved records in `approved-medium-expert-clues.json`, plus one hundred ninety
-source-checked records in the twenty-two Cornell glossary batches. Draft
+and the 30 approved records in `approved-medium-expert-clues.json`, plus one hundred ninety-nine
+source-checked records in the twenty-three Cornell glossary batches. Draft
 candidate records are not included.
 
 ## Puzzle inventory
@@ -72,12 +72,12 @@ not an acceptable substitute.
 
 ## Clue-bank expansion
 
-- Added one hundred ninety reviewed glossary clues from Cornell Lab of Ornithology
+- Added one hundred ninety-nine reviewed glossary clues from Cornell Lab of Ornithology
   Bird Academy's A-to-Z glossary across seventeen batches: fifty-one Easy, fifty-one
   Medium and fifty-one Expert.
-- New approved clue totals: Easy 78, Medium 76, Expert 72 (226 total).
+- New approved clue totals: Easy 81, Medium 79, Expert 75 (235 total).
 - The generator loads approved clue-bank files matching `approved-*.json` by
-  default, including all twenty-two Cornell batches.
-- The remaining gap is 422 Easy, 424 Medium and 428 Expert clues to reach
+  default, including all twenty-three Cornell batches.
+- The remaining gap is 419 Easy, 421 Medium and 425 Expert clues to reach
   500 in each category. The bank still needs substantial expansion before
   producing a full year of varied puzzles.
