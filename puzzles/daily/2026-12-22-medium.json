@@ -199,7 +199,7 @@
       "row": 1,
       "col": 5,
       "answer": "FLEDGLING",
-      "clue": "A young bird that has recently left the nest.",
+      "clue": "A young bird that has recently left the nest and is learning to fly.",
       "display_answer": "Fledgling",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
@@ -238,7 +238,7 @@
       "row": 9,
       "col": 1,
       "answer": "FLEDGING",
-      "clue": "The stage or process when a nest-raised young bird leaves the nest.",
+      "clue": "The process of a young bird leaving the nest and developing the ability to fly.",
       "display_answer": "Fledging",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
@@ -263,6 +263,10 @@
   "editorial_review": {
     "status": "source_checked",
     "reviewed_on": "2026-12-21",
-    "note": "Clue wording and answer definitions checked against the cited primary sources. Structural validation also passed. This is a source-level review, not a claim of independent ornithological peer review."
+    "note": "Clue wording and answer definitions checked against the cited primary sources. Structural validation also passed. This is a source-level review, not a claim of independent ornithological peer review.",
+    "playtest_notes": [
+      "Grid crossings agree with the stored solution.",
+      "FLEDGLING and FLEDGING are related terms; their clue wording has been sharpened to distinguish the bird from the process."
+    ]
   }
 }
