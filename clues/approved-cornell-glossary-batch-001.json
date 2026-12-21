@@ -1,0 +1,123 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG001",
+      "answer": "FLANK",
+      "display_answer": "Flank",
+      "clue": "The side of a bird's body behind and above the leg.",
+      "category": "bird-anatomy",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG002",
+      "answer": "ANTING",
+      "display_answer": "Anting",
+      "clue": "A behaviour in which a bird rubs ants or other potent insects into its feathers.",
+      "category": "bird-behaviour",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG003",
+      "answer": "AIRFOIL",
+      "display_answer": "Airfoil",
+      "clue": "A wing-shaped structure that produces lift as it moves through air.",
+      "category": "flight",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG004",
+      "answer": "FLEDGING",
+      "display_answer": "Fledging",
+      "clue": "The stage or process when a nest-raised young bird leaves the nest.",
+      "category": "life-stages",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG005",
+      "answer": "BROODPATCH",
+      "display_answer": "Brood patch",
+      "clue": "A featherless, well-supplied skin area that helps an incubating bird transfer warmth to its eggs.",
+      "category": "breeding",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG006",
+      "answer": "ANTIPHONAL",
+      "display_answer": "Antiphonal",
+      "clue": "Describes a vocal exchange in which two birds alternate their contributions.",
+      "category": "vocalisation",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG007",
+      "answer": "PENNACEOUS",
+      "display_answer": "Pennaceous",
+      "clue": "Describes a feather structure with a flat surface and distinct vanes.",
+      "category": "feather-anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG008",
+      "answer": "FILOPLUME",
+      "display_answer": "Filoplume",
+      "clue": "A hairlike feather with few or no barbs and sensory receptors near its base.",
+      "category": "feather-anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG009",
+      "answer": "PESSULUS",
+      "display_answer": "Pessulus",
+      "clue": "A cartilaginous support found in the syrinx at the division of the bronchi in songbirds.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
