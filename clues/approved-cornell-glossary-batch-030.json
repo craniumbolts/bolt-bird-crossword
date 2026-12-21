@@ -1,0 +1,32 @@
+[
+  {
+    "id": "CCG263",
+    "answer": "YOLK",
+    "difficulty": "easy",
+    "clue": "The yellow portion of an egg that contains much of the fat and protein needed by a developing embryo.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG264",
+    "answer": "YOLKSAC",
+    "difficulty": "medium",
+    "clue": "The extra-embryonic membrane inside a bird's egg that surrounds the developing embryo's yolk.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG265",
+    "answer": "YOLKINGUP",
+    "difficulty": "expert",
+    "clue": "The deposition of yolk in alternating bands of darker and lighter material within the vitelline membrane.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
