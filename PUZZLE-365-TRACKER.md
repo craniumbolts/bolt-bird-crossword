@@ -20,11 +20,13 @@ candidate records are not included.
 
 The daily folder contains the historical Easy files for 12, 13 and 14 December
 2026; 14 December is a temporary copy of 13 December and does not count as a
-unique puzzle. It also contains the first generated set for 21 December 2026:
-`2026-12-21.json` (Easy), `2026-12-21-medium.json` (Medium), and
-`2026-12-21-expert.json` (Expert). These three files passed the repository's
-structural validation workflow. They remain `generated_review_required` and
-do not count as editorially complete.
+unique puzzle. It also contains generated sets for 21 and 22 December 2026. The 21 December
+files are `2026-12-21.json` (Easy), `2026-12-21-medium.json` (Medium), and
+`2026-12-21-expert.json` (Expert). The 22 December files are
+`2026-12-22.json` (Easy), `2026-12-22-medium.json` (Medium), and
+`2026-12-22-expert.json` (Expert). Both sets passed structural validation.
+All six files remain `generated_review_required` and do not count as
+editorially complete.
 
 ## Generator work completed
 
@@ -81,3 +83,17 @@ not an acceptable substitute.
 - The remaining gap is 399 Easy, 401 Medium and 405 Expert clues to reach
   500 in each category. The bank still needs substantial expansion before
   producing a full year of varied puzzles.
+
+
+## Daily generation automation
+
+- Added `.github/workflows/generate-daily-puzzles.yml`.
+- The workflow generates Easy, Medium and Expert files for one date, validates
+  all three, refuses to overwrite existing files, and commits the set only
+  after all validations pass.
+- The first automated run, GitHub Actions run `50749503502`, completed
+  successfully for 22 December 2026. All three puzzle files were committed.
+- The workflow is scheduled daily at 06:00 India time. Scheduled runs use the
+  current India calendar date; manual runs accept an optional date.
+- Generation and structural validation do not replace source-level clue checks
+  or editorial approval.
