@@ -1,0 +1,123 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG046",
+      "answer": "BILL",
+      "display_answer": "Bill",
+      "clue": "A bird's upper and lower jaws, including their external covering; also called the beak.",
+      "category": "bird-anatomy",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG047",
+      "answer": "BROOD",
+      "display_answer": "Brood",
+      "clue": "A group of young birds produced or cared for in one breeding attempt.",
+      "category": "breeding",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG048",
+      "answer": "DABBLING",
+      "display_answer": "Dabbling",
+      "clue": "A feeding technique in which a bird moves its bill rapidly at the surface of shallow water to collect food.",
+      "category": "feeding-behaviour",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG049",
+      "answer": "ADOPTION",
+      "display_answer": "Adoption",
+      "clue": "In avian biology, the peaceful acquisition of a lone chick or chicks by adults other than their biological parents.",
+      "category": "breeding-behaviour",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG050",
+      "answer": "ALLOPATRIC",
+      "display_answer": "Allopatric",
+      "clue": "Describes populations that occur in separate geographic regions with no overlap.",
+      "category": "ecology",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG051",
+      "answer": "CAMOUFLAGE",
+      "display_answer": "Camouflage",
+      "clue": "Coloration of an organism or structure that helps conceal it from predators, other enemies, or prey.",
+      "category": "ecology",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG052",
+      "answer": "ABDUCENT",
+      "display_answer": "Abducent",
+      "clue": "Relating to the sixth cranial nerve, which stimulates an eye muscle and muscles that move the nictitating membrane.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG053",
+      "answer": "DUODENUM",
+      "display_answer": "Duodenum",
+      "clue": "The U-shaped first loop of the small intestine, running from the stomach to the jejunum.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG054",
+      "answer": "PECTEN",
+      "display_answer": "Pecten",
+      "clue": "A highly vascularized structure projecting from the choroid layer into the vitreous body of a bird's eye.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
