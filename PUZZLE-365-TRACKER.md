@@ -152,7 +152,7 @@ Added nine entries checked against the Cornell Lab glossary page:
 - Medium: ALLOPREENING, BROODPATCH, CREPUSCULAR
 - Expert: AERODYNAMIC, ALLOPATRIC, ALLOMETRIC
 
-All answers fit the 3–11 letter limit and each record includes the glossary source URL.
+The original batch included ALLOPREENING, which exceeds the 11-letter generator limit. It has been replaced with ALTRICIAL, whose clue wording follows the Cornell glossary entry. All nine current answers fit the generator's 3–11 letter limit.
 
 
 ## Random daily puzzle bank
@@ -163,3 +163,11 @@ All answers fit the 3–11 letter limit and each record includes the glossary so
 - Every selected daily puzzle is structurally validated before the workflow commits it.
 - Bank generation and random selection are automated in GitHub Actions; the revised workflow has been committed but still needs its first successful run to verify the end-to-end process.
 - Bank puzzles and daily selections remain `generated_review_required` until source-level editorial review is completed.
+
+
+## Clue-bank eligibility corrections — 21 December 2026
+
+- Replaced the overlength answers ALLOPREENING (Batch 034) and AFTERFEATHER (Batch 033) with eligible glossary terms ALTRICIAL and ALIMENTARY.
+- Moved ELECTROLYTES (Batch 010) and HERITABILITY (Batch 013) out of the approved pool because their normalized answers exceed the generator's 11-letter maximum.
+- The headline clue totals above predate a full repository-wide eligibility and duplicate-answer audit. Treat those totals as provisional until that audit is completed; the generator independently filters ineligible records and duplicate normalized answers.
+- Hardened random daily selection so it checks all three target dates and all three available pools before writing any daily files. A failed preflight will no longer leave a partial set of dated files.
