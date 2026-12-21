@@ -76,7 +76,7 @@ def build(items,R,C,limit,seed):
                  [z for z in left if z["answer"]!=x["answer"]])
    if result and len(result[1])>=min(6,limit):
     return result
-  return None
+  return (g,chosen) if len(chosen)>=min(6,limit) else None
 
  for first in starters:
   w=first["answer"]
