@@ -1,6 +1,6 @@
 # 365 × 3 Puzzle Production Tracker
 
-Last updated: 2026-12-21
+Last updated: 2026-12-21 (after first three generated puzzles)
 
 ## Target
 
@@ -17,10 +17,13 @@ candidate records are not included.
 
 ## Puzzle inventory
 
-The daily folder currently contains three dated files: 12, 13 and 14 December
-2026. The 14 December file is explicitly a temporary copy of the 13 December
-puzzle for interaction testing; it is not a distinct newly authored puzzle.
-No Medium or Expert daily files are currently present.
+The daily folder contains the historical Easy files for 12, 13 and 14 December
+2026; 14 December is a temporary copy of 13 December and does not count as a
+unique puzzle. It also contains the first generated set for 21 December 2026:
+`2026-12-21.json` (Easy), `2026-12-21-medium.json` (Medium), and
+`2026-12-21-expert.json` (Expert). These three files passed the repository's
+structural validation workflow. They remain `generated_review_required` and
+do not count as editorially complete.
 
 ## Generator work completed
 
@@ -53,3 +56,14 @@ There are not yet enough approved clues to produce a full year of distinct,
 well-varied puzzles. The clue banks must grow towards 500 approved clues per
 difficulty. Reusing the same small set of answers across hundreds of dates is
 not an acceptable substitute.
+
+
+## Latest validation
+
+- GitHub Actions run `50739683668` completed successfully.
+- The workflow generated and validated one test puzzle per difficulty and then
+  validated the three committed 21 December puzzle files against their expected
+  difficulty and dimensions.
+- First generated set: Easy 6 entries; Medium 6; Expert 7.
+- Structural validation is not source-level editorial review. None of these
+  three new files is marked editorially reviewed.
