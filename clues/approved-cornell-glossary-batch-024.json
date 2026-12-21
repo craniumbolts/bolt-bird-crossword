@@ -1,0 +1,83 @@
+[
+  {
+    "id": "CCG200",
+    "answer": "SNOOD",
+    "clue": "The limp, red, fingerlike fleshy structure that projects over the bill from the forehead of a Wild Turkey.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG201",
+    "answer": "SCRAPE",
+    "clue": "A shallow depression created by some birds for use as a nest, usually with little or no nest material.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG202",
+    "answer": "SCLERA",
+    "clue": "The tough, whitish outer layer of connective tissue surrounding the eyeball.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG203",
+    "answer": "SCAPULA",
+    "clue": "The shoulder blade; one of the paired bones that make up the pectoral girdle.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG204",
+    "answer": "SEABIRDS",
+    "clue": "Birds directly associated with the open seas and consistently dependent on the seas for food.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG205",
+    "answer": "STERNUM",
+    "clue": "The breastbone, providing attachment sites for ribs and pectoral muscles.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG206",
+    "answer": "SENESCENCE",
+    "clue": "A decline with age in physical, physiological, or reproductive performance, or an increase in probability of death.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG207",
+    "answer": "SYMPATRY",
+    "clue": "The condition of organisms or groups of organisms occurring in the same place.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG208",
+    "answer": "SYNAPSE",
+    "clue": "A small gap between nerve cells across which nerve impulses travel.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
