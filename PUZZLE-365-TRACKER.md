@@ -1,8 +1,10 @@
 # 365 × 3 Puzzle Production Tracker
 
-Last updated: 2026-12-21 (after thirty-first Cornell glossary batch)
+Last updated: 2026-12-21 (after eligibility audit of approved clue files)
 
 ## Target
+
+**Eligibility audit (21 December 2026):** Across the 34 Cornell batches and two base approved banks, 227 records currently pass the generator's approval, source-link, difficulty, and 3–11-letter filters. There are 205 distinct normalized answers across those records (22 duplicate records). These are raw eligible/unique totals across all levels, not yet reconciled into unique per-difficulty tracker counts. The headline per-difficulty figures below are therefore provisional and should not be used as audited totals.
 
 | Difficulty | Target puzzles | Default grid | Approved clues currently available | Clue target |
 |---|---:|---:|---:|---:|
@@ -152,7 +154,7 @@ Added nine entries checked against the Cornell Lab glossary page:
 - Medium: ALLOPREENING, BROODPATCH, CREPUSCULAR
 - Expert: AERODYNAMIC, ALLOPATRIC, ALLOMETRIC
 
-The original batch included ALLOPREENING, which exceeds the 11-letter generator limit. It has been replaced with ALTRICIAL, whose clue wording follows the Cornell glossary entry. All nine current answers fit the generator's 3–11 letter limit.
+The original batch included ALLOPREENING, which exceeds the 11-letter generator limit. It has been replaced with ALTRICIAL. All nine current answers fit the generator's 3–11 letter limit.
 
 
 ## Random daily puzzle bank
@@ -167,7 +169,7 @@ The original batch included ALLOPREENING, which exceeds the 11-letter generator 
 
 ## Clue-bank eligibility corrections — 21 December 2026
 
-- Replaced the overlength answers ALLOPREENING (Batch 034) and AFTERFEATHER (Batch 033) with eligible glossary terms ALTRICIAL and ALIMENTARY.
+- Replaced the overlength answers ALLOPREENING (Batch 034) and AFTERFEATHER (Batch 033) with ALTRICIAL and ALIMENTARY. The latter wording should receive a further exact-headword/source check before the record is treated as editorially final.
 - Moved ELECTROLYTES (Batch 010) and HERITABILITY (Batch 013) out of the approved pool because their normalized answers exceed the generator's 11-letter maximum.
 - The headline clue totals above predate a full repository-wide eligibility and duplicate-answer audit. Treat those totals as provisional until that audit is completed; the generator independently filters ineligible records and duplicate normalized answers.
 - Hardened random daily selection so it checks all three target dates and all three available pools before writing any daily files. A failed preflight will no longer leave a partial set of dated files.
