@@ -1,0 +1,105 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG028",
+      "answer": "CREST",
+      "display_answer": "Crest",
+      "clue": "A tuft of feathers on a bird's head that may stand upright or be raised.",
+      "category": "field-marks",
+      "difficulty": "easy",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG029",
+      "answer": "GIZZARD",
+      "display_answer": "Gizzard",
+      "clue": "The muscular lower part of a bird's stomach that grinds and softens food.",
+      "category": "bird-anatomy",
+      "difficulty": "easy",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG030",
+      "answer": "JIZZ",
+      "display_answer": "Jizz",
+      "clue": "A birder's quick overall impression of a bird's size, shape, and appearance.",
+      "category": "birding",
+      "difficulty": "easy",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG031",
+      "answer": "BRISTLES",
+      "display_answer": "Bristles",
+      "clue": "Specialized contour feathers with a stiffened shaft and no barbs along the outer parts.",
+      "category": "feather-anatomy",
+      "difficulty": "medium",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG032",
+      "answer": "BRONCHI",
+      "display_answer": "Bronchi",
+      "clue": "The two major air tubes branching from the lower end of a bird's trachea, one entering each lung.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG033",
+      "answer": "CARPALS",
+      "display_answer": "Carpals",
+      "clue": "The bones of a bird's wrist, reduced and fused into two bones.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG034",
+      "answer": "CRYPSIS",
+      "display_answer": "Crypsis",
+      "clue": "Coloration or patterning that helps a bird remain concealed in its surroundings.",
+      "category": "camouflage",
+      "difficulty": "expert",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG035",
+      "answer": "OPERCULUM",
+      "display_answer": "Operculum",
+      "clue": "A flap that partly covers the nostril openings, or nares, in some birds.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG036",
+      "answer": "NICTITATING",
+      "display_answer": "Nictitating",
+      "clue": "The descriptive term for a translucent eye membrane that sweeps across and protects the eyeball.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
