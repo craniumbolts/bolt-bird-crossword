@@ -1,19 +1,19 @@
 # 365 × 3 Puzzle Production Tracker
 
-Last updated: 2026-12-21 (after twenty-seventh Cornell glossary batch)
+Last updated: 2026-12-21 (after twenty-eighth Cornell glossary batch)
 
 ## Target
 
 | Difficulty | Target puzzles | Default grid | Approved clues currently available | Clue target |
 |---|---:|---:|---:|---:|
-| Easy | 365 | 5 rows × 7 columns | 93 | 500 |
-| Medium | 365 | 11 × 11 | 91 | 500 |
-| Expert | 365 | 11 × 11 | 87 | 500 |
-| **Total** | **1,095** | — | **271** | **1,500** |
+| Easy | 365 | 5 rows × 7 columns | 96 | 500 |
+| Medium | 365 | 11 × 11 | 94 | 500 |
+| Expert | 365 | 11 × 11 | 90 | 500 |
+| **Total** | **1,095** | — | **280** | **1,500** |
 
 Counts include the six approved Easy records in `approved-first-puzzle.json`
-and the 30 approved records in `approved-medium-expert-clues.json`, plus two hundred thirty-five
-source-checked records in the twenty-seven Cornell glossary batches. Draft
+and the 30 approved records in `approved-medium-expert-clues.json`, plus two hundred forty-four
+source-checked records in the twenty-eight Cornell glossary batches. Draft
 candidate records are not included.
 
 ## Puzzle inventory
@@ -73,11 +73,11 @@ not an acceptable substitute.
 ## Clue-bank expansion
 
 - Added two hundred eight reviewed glossary clues from Cornell Lab of Ornithology
-  Bird Academy's A-to-Z glossary across twenty-five batches: seventy-nine Easy, seventy-eight
-  Medium and seventy-eight Expert.
-- New approved clue totals: Easy 93, Medium 91, Expert 87 (271 total).
+  Bird Academy's A-to-Z glossary across twenty-five batches: eighty-two Easy, eighty-one
+  Medium and eighty-one Expert.
+- New approved clue totals: Easy 96, Medium 94, Expert 90 (280 total).
 - The generator loads approved clue-bank files matching `approved-*.json` by
-  default, including all twenty-seven Cornell batches.
-- The remaining gap is 407 Easy, 409 Medium and 413 Expert clues to reach
+  default, including all twenty-eight Cornell batches.
+- The remaining gap is 404 Easy, 406 Medium and 410 Expert clues to reach
   500 in each category. The bank still needs substantial expansion before
   producing a full year of varied puzzles.
