@@ -1,0 +1,123 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG136",
+      "answer": "IBA",
+      "display_answer": "IBA",
+      "clue": "Abbreviation for Important Bird Area.",
+      "category": "conservation",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG137",
+      "answer": "ILEUM",
+      "display_answer": "Ileum",
+      "clue": "The short, final portion of the small intestine, running from the jejunum to the large intestine.",
+      "category": "anatomy",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG138",
+      "answer": "ILIUM",
+      "display_answer": "Ilium",
+      "clue": "One of the paired bones forming the pelvic girdle; in birds it is fused with the ischium and synsacrum.",
+      "category": "anatomy",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG139",
+      "answer": "KIDNAPPING",
+      "display_answer": "Kidnapping",
+      "clue": "In avian biology, the aggressive takeover of a brood of young by adults that are not the parents.",
+      "category": "behaviour",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG140",
+      "answer": "KILOHERTZ",
+      "display_answer": "Kilohertz",
+      "clue": "A measure of sound frequency in thousands of cycles per second; one kilohertz equals 1,000 hertz.",
+      "category": "acoustics",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG141",
+      "answer": "URETERS",
+      "display_answer": "Ureters",
+      "clue": "Two tubes, one leading from each kidney, that carry urine to the cloaca in birds.",
+      "category": "anatomy",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG142",
+      "answer": "JUGALARCH",
+      "display_answer": "Jugal arch",
+      "clue": "A bony rod on each side of the upper jaw, involved in the movement that raises the upper jaw as the lower jaw opens.",
+      "category": "anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG143",
+      "answer": "JUGULUM",
+      "display_answer": "Jugulum",
+      "clue": "The lower part of a bird's throat, just below the gular region.",
+      "category": "anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG144",
+      "answer": "UROGENITAL",
+      "display_answer": "Urogenital system",
+      "clue": "The combined urinary and genital systems, which are often considered together because of their proximity and shared structures.",
+      "category": "anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
