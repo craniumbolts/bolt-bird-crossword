@@ -1,0 +1,123 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG055",
+      "answer": "BREAST",
+      "display_answer": "Breast",
+      "clue": "The part of a bird's lower, or ventral, surface between the throat and belly.",
+      "category": "bird-anatomy",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG056",
+      "answer": "BOUNDING",
+      "display_answer": "Bounding",
+      "clue": "A flight pattern in which a bird alternates flapping with glides on closed wings.",
+      "category": "flight",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG057",
+      "answer": "BOREAL",
+      "display_answer": "Boreal",
+      "clue": "Describes the coniferous forest ecosystem dominated by spruce and fir, also called taiga.",
+      "category": "habitat",
+      "difficulty": "easy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG058",
+      "answer": "BRACHIUM",
+      "display_answer": "Brachium",
+      "clue": "The upper, proximal portion of a bird's forelimb or wing, containing the humerus.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG059",
+      "answer": "BOWERBIRDS",
+      "display_answer": "Bowerbirds",
+      "clue": "A passerine family whose males attract females by building and decorating elaborate structures called bowers.",
+      "category": "bird-family",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG060",
+      "answer": "BONE",
+      "display_answer": "Bone",
+      "clue": "Living tissue in a mineralized matrix that supports the body and provides attachment sites for muscles.",
+      "category": "bird-anatomy",
+      "difficulty": "medium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG061",
+      "answer": "BLASTODERM",
+      "display_answer": "Blastoderm",
+      "clue": "In avian development, the flattened disc of dividing cells on the upper surface of the yolk; the first stage of the embryo.",
+      "category": "reproduction",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG062",
+      "answer": "BLINDSPOT",
+      "display_answer": "Blind spot",
+      "clue": "The retinal site where the optic nerve exits, leaving no rods or cones to detect incoming light.",
+      "category": "vision",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG063",
+      "answer": "BRAINSTEM",
+      "display_answer": "Brain stem",
+      "clue": "The part of the brain connecting with the spinal cord; the glossary lists medulla oblongata as an alternate name.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
