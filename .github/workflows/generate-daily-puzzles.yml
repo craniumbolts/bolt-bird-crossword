@@ -7,9 +7,6 @@ on:
         description: "Puzzle date (YYYY-MM-DD). Leave blank for tomorrow in India."
         required: false
         type: string
-  push:
-    paths:
-      - ".github/workflows/generate-daily-puzzles.yml"
   schedule:
     - cron: "30 0 * * *"
 
@@ -29,7 +26,7 @@ jobs:
         shell: bash
         run: |
           if [ "${{ github.event_name }}" = "schedule" ]; then
-            DATE="$(TZ=Asia/Kolkata date +%F)"
+            DATE="$(TZ=Asia/Kolkata date -d tomorrow +%F)"
           elif [ -n "${{ inputs.puzzle_date }}" ]; then
             DATE="${{ inputs.puzzle_date }}"
           else
