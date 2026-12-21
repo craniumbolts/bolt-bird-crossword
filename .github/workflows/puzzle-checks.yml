@@ -32,7 +32,7 @@ jobs:
           python tools/validate_puzzle.py puzzles/daily/2026-12-22.json --expect easy
           python tools/validate_puzzle.py puzzles/daily/2026-12-22-medium.json --expect medium
           python tools/validate_puzzle.py puzzles/daily/2026-12-22-expert.json --expect expert
-      - name: Exercise random bank fill and selection
+      - name: Exercise random bank fill and two-day selection
         run: |
           set -euo pipefail
           python tools/manage_puzzle_bank.py fill --count 2
@@ -52,3 +52,69 @@ jobs:
               second = json.loads(Path(f"puzzles/daily/2099-01-03{suffix}.json").read_text())
               assert first["bank_id"] != second["bank_id"], f"{level} bank reused a puzzle"
           PY
+      - name: Stress-test the full 30-unused-puzzle target
+        run: |
+          set -euo pipefail
+          # The two earlier selections are already consumed. Refill to 30 UNUSED
+          # puzzles per difficulty, then validate every bank record before serving.
+          python tools/manage_puzzle_bank.py fill --count 30
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          from tools.validate_puzzle import validate
+          levels = ("easy", "medium", "expert")
+          for level in levels:
+              paths = sorted((Path("puzzles/bank") / level).glob("*.json"))
+              records = [json.loads(p.read_text(encoding="utf-8")) for p in paths]
+              ids = [p.get("bank_id") for p in records]
+              assert len(ids) == len(set(ids)), f"{level}: duplicate bank IDs"
+              fingerprints = {
+                  json.dumps([p["solution"], sorted((e["answer"], e["row"], e["col"], e["direction"]) for e in p["entries"])], separators=(",", ":"))
+                  for p in records
+              }
+              assert len(fingerprints) == len(records), f"{level}: duplicate puzzle layouts"
+              for path, puzzle in zip(paths, records):
+                  errors = validate(puzzle)
+                  assert not errors, f"{path}: {errors}"
+                  assert puzzle.get("difficulty") == level, f"{path}: wrong difficulty"
+              used = set()
+              for path in Path("puzzles/daily").glob("*.json"):
+                  daily = json.loads(path.read_text(encoding="utf-8"))
+                  if daily.get("difficulty") == level and daily.get("bank_id"):
+                      used.add(daily["bank_id"])
+              unused = [bank_id for bank_id in ids if bank_id not in used]
+              assert len(unused) >= 30, f"{level}: only {len(unused)} unused puzzles available"
+              print(f"{level}: {len(records)} valid bank puzzles; {len(unused)} unused")
+          PY
+          # Consume 30 consecutive dates and validate all 90 served puzzles.
+          for day in $(seq -w 1 30); do
+            date="2099-02-${day}"
+            python tools/manage_puzzle_bank.py select --date "$date"
+            python tools/validate_puzzle.py "puzzles/daily/$date.json" --expect easy
+            python tools/validate_puzzle.py "puzzles/daily/$date-medium.json" --expect medium
+            python tools/validate_puzzle.py "puzzles/daily/$date-expert.json" --expect expert
+          done
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for level, suffix in (("easy", ""), ("medium", "-medium"), ("expert", "-expert")):
+              selected = [
+                  json.loads(Path(f"puzzles/daily/2099-02-{day:02d}{suffix}.json").read_text())
+                  for day in range(1, 31)
+              ]
+              ids = [p["bank_id"] for p in selected]
+              assert len(ids) == 30 and len(set(ids)) == 30, f"{level}: reuse within 30-day run"
+              earlier = [
+                  json.loads(Path(f"puzzles/daily/2099-01-{day:02d}{suffix}.json").read_text())["bank_id"]
+                  for day in (2, 3)
+              ]
+              assert not set(ids).intersection(earlier), f"{level}: reused an earlier selection"
+              print(f"{level}: 30 distinct selections across 30 dates; no reuse")
+          PY
+          # A 31st request must fail cleanly once all 30 fresh puzzles are consumed.
+          if python tools/manage_puzzle_bank.py select --date 2099-02-31; then
+            echo "ERROR: selection unexpectedly succeeded after bank exhaustion"
+            exit 1
+          else
+            echo "PASS: exhausted bank rejected the next selection"
+          fi
