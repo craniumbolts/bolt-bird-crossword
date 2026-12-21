@@ -164,7 +164,8 @@
       "display_answer": "Dentary",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
-      ]
+      ],
+      "editorial_status": "source_checked"
     },
     {
       "number": 2,
@@ -176,7 +177,8 @@
       "display_answer": "Kidneys",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
-      ]
+      ],
+      "editorial_status": "source_checked"
     },
     {
       "number": 3,
@@ -188,7 +190,8 @@
       "display_answer": "Leafbirds",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
-      ]
+      ],
+      "editorial_status": "source_checked"
     },
     {
       "number": 4,
@@ -200,7 +203,8 @@
       "display_answer": "Fledgling",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
-      ]
+      ],
+      "editorial_status": "source_checked"
     },
     {
       "number": 5,
@@ -212,7 +216,8 @@
       "display_answer": "Caeca",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
-      ]
+      ],
+      "editorial_status": "source_checked"
     },
     {
       "number": 6,
@@ -224,7 +229,8 @@
       "display_answer": "YOLKSAC",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
-      ]
+      ],
+      "editorial_status": "source_checked"
     },
     {
       "number": 7,
@@ -236,7 +242,8 @@
       "display_answer": "Fledging",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
-      ]
+      ],
+      "editorial_status": "source_checked"
     }
   ],
   "solution": [
@@ -252,5 +259,10 @@
     "#FLEDGING##",
     "###########"
   ],
-  "status": "generated_review_required"
+  "status": "generated_review_required",
+  "editorial_review": {
+    "status": "source_checked",
+    "reviewed_on": "2026-12-21",
+    "note": "Clue wording and answer definitions checked against the cited primary sources. Structural validation also passed. This is a source-level review, not a claim of independent ornithological peer review."
+  }
 }
