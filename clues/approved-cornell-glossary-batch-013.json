@@ -77,8 +77,8 @@
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
       ],
-      "verified": true,
-      "editorial_status": "approved"
+      "verified": false,
+      "editorial_status": "draft"
     },
     {
       "id": "CCG115",
