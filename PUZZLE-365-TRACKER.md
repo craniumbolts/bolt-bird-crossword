@@ -1,19 +1,19 @@
 # 365 × 3 Puzzle Production Tracker
 
-Last updated: 2026-12-21 (after eleventh Cornell glossary batch)
+Last updated: 2026-12-21 (after twelfth Cornell glossary batch)
 
 ## Target
 
 | Difficulty | Target puzzles | Default grid | Approved clues currently available | Clue target |
 |---|---:|---:|---:|---:|
-| Easy | 365 | 5 rows × 7 columns | 47 | 500 |
-| Medium | 365 | 11 × 11 | 46 | 500 |
-| Expert | 365 | 11 × 11 | 42 | 500 |
-| **Total** | **1,095** | — | **135** | **1,500** |
+| Easy | 365 | 5 rows × 7 columns | 50 | 500 |
+| Medium | 365 | 11 × 11 | 49 | 500 |
+| Expert | 365 | 11 × 11 | 45 | 500 |
+| **Total** | **1,095** | — | **144** | **1,500** |
 
 Counts include the six approved Easy records in `approved-first-puzzle.json`
-and the 30 approved records in `approved-medium-expert-clues.json`, plus ninety-nine
-source-checked records in the eleven Cornell glossary batches. Draft
+and the 30 approved records in `approved-medium-expert-clues.json`, plus one hundred eight
+source-checked records in the twelve Cornell glossary batches. Draft
 candidate records are not included.
 
 ## Puzzle inventory
@@ -72,12 +72,12 @@ not an acceptable substitute.
 
 ## Clue-bank expansion
 
-- Added ninety-nine reviewed glossary clues from Cornell Lab of Ornithology
-  Bird Academy's A-to-Z glossary across eleven batches: thirty-three Easy, thirty-three
-  Medium and thirty-three Expert.
-- New approved clue totals: Easy 47, Medium 46, Expert 42 (135 total).
+- Added one hundred eight reviewed glossary clues from Cornell Lab of Ornithology
+  Bird Academy's A-to-Z glossary across twelve batches: thirty-six Easy, thirty-six
+  Medium and thirty-six Expert.
+- New approved clue totals: Easy 50, Medium 49, Expert 45 (144 total).
 - The generator loads approved clue-bank files matching `approved-*.json` by
   default, including all five Cornell batches.
-- The remaining gap is 453 Easy, 454 Medium and 458 Expert clues to reach
+- The remaining gap is 450 Easy, 451 Medium and 455 Expert clues to reach
   500 in each category. The bank still needs substantial expansion before
   producing a full year of varied puzzles.
