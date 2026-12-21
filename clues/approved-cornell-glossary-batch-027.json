@@ -1,0 +1,92 @@
+[
+  {
+    "id": "CCG236",
+    "answer": "ULNA",
+    "difficulty": "easy",
+    "clue": "The larger and thicker of the two bones in a bird’s forearm.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG237",
+    "answer": "UPPERBEAK",
+    "difficulty": "easy",
+    "clue": "The upper half of a bird’s beak; also called the upper jaw.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG238",
+    "answer": "URVOGEL",
+    "difficulty": "easy",
+    "clue": "A general term, used especially in German, for early primitive birds such as Archaeopteryx.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG239",
+    "answer": "URETERS",
+    "difficulty": "medium",
+    "clue": "The two tubes that carry urine from each kidney to the cloaca in birds.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG240",
+    "answer": "URICACID",
+    "difficulty": "medium",
+    "clue": "The concentrated nitrogenous waste birds produce, helping them conserve water.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG241",
+    "answer": "UTRICULUS",
+    "difficulty": "medium",
+    "clue": "One of two membranous chambers in the inner ear’s bony vestibule; it helps sense head position relative to gravity.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG242",
+    "answer": "ULNARE",
+    "difficulty": "expert",
+    "clue": "The larger of the two wrist bones of birds, consisting of several fused carpals.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG243",
+    "answer": "UPWELLING",
+    "difficulty": "expert",
+    "clue": "The rise of cold, nutrient-rich water from deep ocean layers to the surface.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG244",
+    "answer": "UROGENITAL",
+    "difficulty": "expert",
+    "clue": "Relating to the urinary and reproductive systems, which are often considered together in birds.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
