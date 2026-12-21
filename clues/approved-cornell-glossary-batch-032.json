@@ -1,0 +1,110 @@
+[
+  {
+    "id": "CCG269",
+    "answer": "AXIS",
+    "difficulty": "easy",
+    "clue": "The second cervical vertebra in a bird's neck.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG270",
+    "answer": "BACK",
+    "difficulty": "easy",
+    "clue": "The dorsal side of a bird's body, between the neck and the rump.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG271",
+    "answer": "BILL",
+    "difficulty": "easy",
+    "clue": "A bird's upper and lower jaws, including their external covering; also called the beak.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG272",
+    "answer": "BARBICELS",
+    "difficulty": "medium",
+    "clue": "Tiny hooks on feather barbules that attach to neighboring barbules and help hold a feather vane together.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG273",
+    "answer": "BARBULES",
+    "difficulty": "medium",
+    "clue": "Small branches extending from the barbs of a feather; neighboring ones hook together to hold the vane intact.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG274",
+    "answer": "CARINATES",
+    "difficulty": "medium",
+    "clue": "Birds that have a keel, or carina, on the sternum.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG275",
+    "answer": "CEREBELLUM",
+    "difficulty": "expert",
+    "clue": "A deeply folded structure on the dorsal hindbrain that helps control muscular coordination, balance, posture, and proprioception.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG276",
+    "answer": "CHALAZAE",
+    "difficulty": "expert",
+    "clue": "The usually milky, string-like coils of egg white that surround and suspend a bird's yolk.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  },
+  {
+    "id": "CCG277",
+    "answer": "CORACOIDS",
+    "difficulty": "expert",
+    "clue": "Strong paired bones of a bird's pectoral girdle that brace the shoulder joint during flight.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "verified": true,
+    "editorial_status": "approved",
+    "source_urls": [
+      "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+    ]
+  }
+]
