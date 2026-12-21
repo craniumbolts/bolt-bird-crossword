@@ -5,6 +5,7 @@ on:
     paths:
       - "tools/generate_daily.py"
       - "tools/validate_puzzle.py"
+      - "tools/manage_puzzle_bank.py"
       - "clues/approved-*.json"
       - "puzzles/daily/*.json"
       - ".github/workflows/puzzle-checks.yml"
@@ -31,3 +32,11 @@ jobs:
           python tools/validate_puzzle.py puzzles/daily/2026-12-22.json --expect easy
           python tools/validate_puzzle.py puzzles/daily/2026-12-22-medium.json --expect medium
           python tools/validate_puzzle.py puzzles/daily/2026-12-22-expert.json --expect expert
+      - name: Exercise random bank fill and selection
+        run: |
+          set -euo pipefail
+          python tools/manage_puzzle_bank.py fill --count 1
+          python tools/manage_puzzle_bank.py select --date 2099-01-02
+          python tools/validate_puzzle.py puzzles/daily/2099-01-02.json --expect easy
+          python tools/validate_puzzle.py puzzles/daily/2099-01-02-medium.json --expect medium
+          python tools/validate_puzzle.py puzzles/daily/2099-01-02-expert.json --expect expert
