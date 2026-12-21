@@ -1,4 +1,4 @@
-name: Generate daily bird crosswords
+name: Select random daily bird crosswords
 
 on:
   workflow_dispatch:
@@ -14,7 +14,7 @@ permissions:
   contents: write
 
 jobs:
-  generate:
+  select:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -25,40 +25,34 @@ jobs:
         id: date
         shell: bash
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            DATE="$(TZ=Asia/Kolkata date -d tomorrow +%F)"
-          elif [ -n "${{ inputs.puzzle_date }}" ]; then
+          if [ -n "${{ inputs.puzzle_date }}" ]; then
             DATE="${{ inputs.puzzle_date }}"
           else
             DATE="$(TZ=Asia/Kolkata date -d tomorrow +%F)"
           fi
           python -c 'import datetime,sys; datetime.date.fromisoformat(sys.argv[1])' "$DATE"
           echo "date=$DATE" >> "$GITHUB_OUTPUT"
-      - name: Generate and validate all three puzzles
+      - name: Build or replenish the puzzle bank
+        run: python tools/manage_puzzle_bank.py fill --count 30
+      - name: Randomly select one unused puzzle per difficulty
+        env:
+          PUZZLE_DATE: ${{ steps.date.outputs.date }}
+        run: python tools/manage_puzzle_bank.py select --date "$PUZZLE_DATE"
+      - name: Validate selected puzzles
         env:
           PUZZLE_DATE: ${{ steps.date.outputs.date }}
         run: |
           set -euo pipefail
-          for level in easy medium expert; do
-            if [ "$level" = easy ]; then
-              output="puzzles/daily/$PUZZLE_DATE.json"
-            else
-              output="puzzles/daily/$PUZZLE_DATE-$level.json"
-            fi
-            if [ -e "$output" ]; then
-              echo "Refusing to overwrite existing puzzle: $output"
-              exit 1
-            fi
-            python tools/generate_daily.py --date "$PUZZLE_DATE" --difficulty "$level"
-            python tools/validate_puzzle.py "$output" --expect "$level"
-          done
-      - name: Commit validated daily puzzles
+          python tools/validate_puzzle.py "puzzles/daily/$PUZZLE_DATE.json" --expect easy
+          python tools/validate_puzzle.py "puzzles/daily/$PUZZLE_DATE-medium.json" --expect medium
+          python tools/validate_puzzle.py "puzzles/daily/$PUZZLE_DATE-expert.json" --expect expert
+      - name: Commit bank and daily selections
         env:
           PUZZLE_DATE: ${{ steps.date.outputs.date }}
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "puzzles/daily/$PUZZLE_DATE.json" "puzzles/daily/$PUZZLE_DATE-medium.json" "puzzles/daily/$PUZZLE_DATE-expert.json"
-          git commit -m "Generate daily bird crosswords for $PUZZLE_DATE"
+          git add puzzles/bank puzzles/daily/"$PUZZLE_DATE".json puzzles/daily/"$PUZZLE_DATE"-medium.json puzzles/daily/"$PUZZLE_DATE"-expert.json
+          git commit -m "Select random bird crosswords for $PUZZLE_DATE"
           git push
