@@ -64,10 +64,9 @@ def build(items,R,C,limit,seed):
    if len(chosen)>=min(6,limit):return g,chosen
  raise RuntimeError(f"Unable to create a connected {R}x{C} grid from {len(items)} approved {('clues')}; add more varied approved answers.")
 def serialize(g,chosen,date,level):
- cells=[(r,c) for r,row in enumerate(g) for c,ch in enumerate(row) if ch]
- r0,r1=min(r for r,c in cells),max(r for r,c in cells); c0,c1=min(c for r,c in cells),max(c for r,c in cells)
- g=[row[c0:c1+1] for row in g[r0:r1+1]]; starts={}
- for p in chosen: starts[(p["row"]-r0,p["col"]-c0,p["direction"])]=p
+ # Preserve the requested full grid dimensions; do not crop unused edge cells.
+ starts={}
+ for p in chosen: starts[(p["row"],p["col"],p["direction"])]=p
  nums={}; n=0
  for r in range(len(g)):
   for c in range(len(g[0])):
