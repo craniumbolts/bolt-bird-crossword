@@ -78,7 +78,7 @@ def serialize(g,chosen,date,level):
  entries=[]
  for (r,c,d),p in starts.items():
   x=p["item"]; entries.append({"number":nums[(r,c)],"direction":d,"row":r,"col":c,"answer":x["answer"],"clue":x["clue"],"display_answer":x.get("display_answer",x["answer"]),"source_urls":x["source_urls"]})
- sol=["".join(row) for row in g]
+ sol=["".join(ch or "#" for ch in row) for row in g]
  return {"id":f"bolt-{date}-{level}","date":date,"title":"Bolt Bird Crossword","edition":"Mini","difficulty":level,"grid":{"rows":len(g),"cols":len(g[0]),"cells":[["" if ch else None for ch in row] for row in g]},"entries":sorted(entries,key=lambda e:(e["number"],e["direction"])),"solution":sol,"status":"generated_review_required"}
 def main():
  p=argparse.ArgumentParser(); p.add_argument("--date",required=True); p.add_argument("--difficulty",choices=SIZES,required=True); p.add_argument("--bird-clues",default="clues/species-clue-drafts.json"); p.add_argument("--knowledge-clues",default="clues/birding-knowledge-drafts.json"); p.add_argument("--rows",type=int); p.add_argument("--cols",type=int); p.add_argument("--words",type=int,default=9); p.add_argument("--out")
