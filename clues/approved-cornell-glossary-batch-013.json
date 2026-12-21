@@ -43,9 +43,9 @@
     },
     {
       "id": "CCG112",
-      "answer": "HABITATCORRIDOR",
-      "display_answer": "Habitat corridor",
-      "clue": "An area of habitat that connects larger patches and allows species dependent on that habitat to move between them.",
+      "answer": "CORRIDORS",
+      "display_answer": "Corridors",
+      "clue": "Long, narrow areas of wildlife habitat that connect larger areas, allowing individuals to move between them.",
       "category": "conservation",
       "difficulty": "medium",
       "source_urls": [
