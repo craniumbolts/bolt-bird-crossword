@@ -123,3 +123,13 @@ not an acceptable substitute.
 - Structural CI passed after the 22 December files were added to validation.
 - This is a focused editorial/playability pass, not a full human playtest
   with independent solvers.
+
+
+## Cornell glossary clue bank — Batch 032
+
+Added nine source-linked entries from the Cornell Lab Bird Academy glossary:
+- Easy: AXIS, BACK, BILL
+- Medium: BARBICELS, BARBULES, CARINATES
+- Expert: CEREBELLUM, CHALAZAE, CORACOIDS
+
+All entries are tagged verified and approved against the cited glossary page.
