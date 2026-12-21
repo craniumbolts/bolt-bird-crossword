@@ -24,3 +24,6 @@ jobs:
             python tools/generate_daily.py --date 2099-01-01 --difficulty "$level" --out "/tmp/bolt-$level.json"
             python tools/validate_puzzle.py "/tmp/bolt-$level.json" --expect "$level"
           done
+          python tools/validate_puzzle.py puzzles/daily/2026-12-21.json --expect easy
+          python tools/validate_puzzle.py puzzles/daily/2026-12-21-medium.json --expect medium
+          python tools/validate_puzzle.py puzzles/daily/2026-12-21-expert.json --expect expert
