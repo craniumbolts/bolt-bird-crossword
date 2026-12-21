@@ -1,0 +1,83 @@
+[
+  {
+    "id": "CCG191",
+    "answer": "RHEAS",
+    "clue": "Large, flightless ratites native to South America.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG192",
+    "answer": "RUMP",
+    "clue": "The lower back of a bird, above the tail coverts.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG193",
+    "answer": "RATTLE",
+    "clue": "A harsh trill.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG194",
+    "answer": "RADIUS",
+    "clue": "The smaller of the two bones supporting the bird’s forearm.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG195",
+    "answer": "RAMUS",
+    "clue": "The central shaft of a feather barb.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG196",
+    "answer": "ROSTRAL",
+    "clue": "Toward the beak; used for positions on the head and neck.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG197",
+    "answer": "REFUGIA",
+    "clue": "Areas that remain stable while surrounding areas undergo change, often used for isolated habitat patches.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG198",
+    "answer": "RSELECTED",
+    "clue": "Describes species whose life-history strategy emphasizes high reproduction rates over long-term survival.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG199",
+    "answer": "RITUALISM",
+    "clue": "The evolutionary process by which everyday motions become exaggerated and stereotyped into displays.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
