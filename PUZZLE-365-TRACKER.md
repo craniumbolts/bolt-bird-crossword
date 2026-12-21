@@ -173,3 +173,9 @@ The original batch included ALLOPREENING, which exceeds the 11-letter generator 
 - Moved ELECTROLYTES (Batch 010) and HERITABILITY (Batch 013) out of the approved pool because their normalized answers exceed the generator's 11-letter maximum.
 - The headline clue totals above predate a full repository-wide eligibility and duplicate-answer audit. Treat those totals as provisional until that audit is completed; the generator independently filters ineligible records and duplicate normalized answers.
 - Hardened random daily selection so it checks all three target dates and all three available pools before writing any daily files. A failed preflight will no longer leave a partial set of dated files.
+
+
+### Random puzzle-bank CI smoke test — 21 December 2026
+- The puzzle-check workflow now exercises `manage_puzzle_bank.py fill --count 1`, selects one unused puzzle for each difficulty into a temporary future date, and validates all three outputs.
+- Run `50765045392` completed successfully. All steps passed, including the bank fill/selection smoke test and validation of Easy, Medium, and Expert.
+- This confirms the one-puzzle-per-level path works in a clean CI workspace. It does **not** yet prove that the production target of 30 unused puzzles per difficulty can be generated, nor does it replace source/editorial review of bank puzzles.
