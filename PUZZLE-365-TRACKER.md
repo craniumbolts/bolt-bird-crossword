@@ -1,19 +1,19 @@
 # 365 × 3 Puzzle Production Tracker
 
-Last updated: 2026-12-21 (after twentieth Cornell glossary batch)
+Last updated: 2026-12-21 (after twenty-first Cornell glossary batch)
 
 ## Target
 
 | Difficulty | Target puzzles | Default grid | Approved clues currently available | Clue target |
 |---|---:|---:|---:|---:|
-| Easy | 365 | 5 rows × 7 columns | 74 | 500 |
-| Medium | 365 | 11 × 11 | 73 | 500 |
-| Expert | 365 | 11 × 11 | 69 | 500 |
-| **Total** | **1,095** | — | **216** | **1,500** |
+| Easy | 365 | 5 rows × 7 columns | 77 | 500 |
+| Medium | 365 | 11 × 11 | 76 | 500 |
+| Expert | 365 | 11 × 11 | 72 | 500 |
+| **Total** | **1,095** | — | **225** | **1,500** |
 
 Counts include the six approved Easy records in `approved-first-puzzle.json`
-and the 30 approved records in `approved-medium-expert-clues.json`, plus one hundred eighty
-source-checked records in the twenty Cornell glossary batches. Draft
+and the 30 approved records in `approved-medium-expert-clues.json`, plus one hundred eighty-nine
+source-checked records in the twenty-one Cornell glossary batches. Draft
 candidate records are not included.
 
 ## Puzzle inventory
@@ -72,12 +72,12 @@ not an acceptable substitute.
 
 ## Clue-bank expansion
 
-- Added one hundred eighty reviewed glossary clues from Cornell Lab of Ornithology
+- Added one hundred eighty-nine reviewed glossary clues from Cornell Lab of Ornithology
   Bird Academy's A-to-Z glossary across seventeen batches: fifty-one Easy, fifty-one
   Medium and fifty-one Expert.
-- New approved clue totals: Easy 74, Medium 73, Expert 69 (216 total).
+- New approved clue totals: Easy 77, Medium 76, Expert 72 (225 total).
 - The generator loads approved clue-bank files matching `approved-*.json` by
-  default, including all twenty Cornell batches.
-- The remaining gap is 426 Easy, 427 Medium and 431 Expert clues to reach
+  default, including all twenty-one Cornell batches.
+- The remaining gap is 423 Easy, 424 Medium and 428 Expert clues to reach
   500 in each category. The bank still needs substantial expansion before
   producing a full year of varied puzzles.
