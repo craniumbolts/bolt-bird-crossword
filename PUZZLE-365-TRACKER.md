@@ -133,3 +133,13 @@ Added nine source-linked entries from the Cornell Lab Bird Academy glossary:
 - Expert: CEREBELLUM, CHALAZAE, CORACOIDS
 
 All entries are tagged verified and approved against the cited glossary page.
+
+
+## Cornell glossary clue bank — Batch 033
+
+Added nine glossary-linked clue records:
+- Easy: AFTERFEATHER, BIPEDAL, CARRION
+- Medium: CARPALS, COVERTS, FURCULA
+- Expert: GEOPHAGY, PECTEN, PREMAXILLA
+
+Each record includes the Cornell glossary source URL and approved-bank metadata.
