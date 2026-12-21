@@ -1,0 +1,83 @@
+[
+  {
+    "id": "CCG163",
+    "answer": "NARES",
+    "clue": "The openings of a bird’s nasal cavity, usually near the base of the upper beak; also called nostrils.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG164",
+    "answer": "NEST",
+    "clue": "A structure built, excavated, or taken over by a bird, in which eggs are laid and remain until they hatch.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG165",
+    "answer": "NOCTURNAL",
+    "clue": "Active at night.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG166",
+    "answer": "NATALDOWN",
+    "clue": "The soft down feathers covering young birds before they molt into juvenal plumage.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG167",
+    "answer": "NEOTENY",
+    "clue": "An evolutionary phenomenon in which juvenile traits are retained into adulthood.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG168",
+    "answer": "NEPHRONS",
+    "clue": "Structures within the kidney that filter wastes from the blood to produce urine.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG169",
+    "answer": "NEOGNATHAE",
+    "clue": "One of the two superorders of ornithurine birds; it includes all modern birds except ratites, as well as certain extinct groups.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG170",
+    "answer": "NIDICOLOUS",
+    "clue": "Describes chicks that stay in the nest after hatching.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG171",
+    "answer": "NIDIFUGOUS",
+    "clue": "Describes chicks that leave the nest soon after hatching.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
