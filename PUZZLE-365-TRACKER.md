@@ -1,19 +1,19 @@
 # 365 × 3 Puzzle Production Tracker
 
-Last updated: 2026-12-21 (after first three generated puzzles)
+Last updated: 2026-12-21 (after second Cornell glossary batch)
 
 ## Target
 
 | Difficulty | Target puzzles | Default grid | Approved clues currently available | Clue target |
 |---|---:|---:|---:|---:|
-| Easy | 365 | 5 rows × 7 columns | 17 | 500 |
-| Medium | 365 | 11 × 11 | 16 | 500 |
-| Expert | 365 | 11 × 11 | 12 | 500 |
-| **Total** | **1,095** | — | **45** | **1,500** |
+| Easy | 365 | 5 rows × 7 columns | 20 | 500 |
+| Medium | 365 | 11 × 11 | 19 | 500 |
+| Expert | 365 | 11 × 11 | 15 | 500 |
+| **Total** | **1,095** | — | **54** | **1,500** |
 
 Counts include the six approved Easy records in `approved-first-puzzle.json`
-and the 30 approved records in `approved-medium-expert-clues.json`, plus nine
-source-checked records in `approved-cornell-glossary-batch-001.json`. Draft
+and the 30 approved records in `approved-medium-expert-clues.json`, plus eighteen
+source-checked records in the two Cornell glossary batches. Draft
 candidate records are not included.
 
 ## Puzzle inventory
@@ -72,10 +72,12 @@ not an acceptable substitute.
 
 ## Clue-bank expansion
 
-- Added nine reviewed glossary clues from Cornell Lab of Ornithology Bird
-  Academy's A-to-Z glossary: three Easy, three Medium and three Expert.
-- New approved clue totals: Easy 17, Medium 16, Expert 12 (45 total).
-- The generator now loads this additional approved bank by default.
-- The remaining gap is 483 Easy, 484 Medium and 488 Expert clues to reach
+- Added eighteen reviewed glossary clues from Cornell Lab of Ornithology Bird
+  Academy's A-to-Z glossary across two batches: six Easy, six Medium and six
+  Expert.
+- New approved clue totals: Easy 20, Medium 19, Expert 15 (54 total).
+- The generator loads approved clue-bank files matching `approved-*.json` by
+  default, including both Cornell batches.
+- The remaining gap is 480 Easy, 481 Medium and 485 Expert clues to reach
   500 in each category. The bank still needs substantial expansion before
   producing a full year of varied puzzles.
