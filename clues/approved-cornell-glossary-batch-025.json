@@ -1,0 +1,92 @@
+[
+  {
+    "id": "CCG218",
+    "answer": "TARSUS",
+    "difficulty": "easy",
+    "clue": "The upper section of a bird’s foot, between the heel and the toes.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG219",
+    "answer": "TENDON",
+    "difficulty": "easy",
+    "clue": "A band of connective tissue that attaches muscles to bones.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG220",
+    "answer": "TERRITORY",
+    "difficulty": "easy",
+    "clue": "An area that a bird or other animal defends against others.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG221",
+    "answer": "TARSALS",
+    "difficulty": "medium",
+    "clue": "The ankle bones that fuse with other bones to form parts of a bird’s lower leg and foot.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG222",
+    "answer": "TESTES",
+    "difficulty": "medium",
+    "clue": "The male reproductive glands that produce sperm and sex hormones in birds.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG223",
+    "answer": "TIBIA",
+    "difficulty": "medium",
+    "clue": "The larger lower-leg bone that fuses with ankle bones in birds to form the tibiotarsus.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG224",
+    "answer": "TIBIOTARSUS",
+    "difficulty": "expert",
+    "clue": "The bird lower-leg bone formed by fusion of the tibia with the proximal ankle bones.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG225",
+    "answer": "TYRANNIDAE",
+    "difficulty": "expert",
+    "clue": "The diverse New World suboscine family commonly known as tyrant flycatchers.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG226",
+    "answer": "TURBULENCE",
+    "difficulty": "expert",
+    "clue": "Disorderly airflow that can disrupt smooth movement of air over a bird’s wings.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
