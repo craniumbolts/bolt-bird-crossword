@@ -82,10 +82,10 @@
     },
     {
       "id": "CCG115",
-      "answer": "HETERODACTYL",
-      "display_answer": "Heterodactyl foot",
-      "clue": "A foot arrangement in which the third and fourth toes point forward while the hallux and second toe point backward; found in trogons.",
-      "category": "anatomy",
+      "answer": "HERTZ",
+      "display_answer": "Hertz",
+      "clue": "A measure of sound frequency, in cycles per second.",
+      "category": "acoustics",
       "difficulty": "expert",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
@@ -95,10 +95,10 @@
     },
     {
       "id": "CCG116",
-      "answer": "HETEROCUELOUS",
-      "display_answer": "Heterocoelous centrum ends",
-      "clue": "Saddle-shaped, interlocking ends of avian cervical vertebrae that allow considerable neck flexibility.",
-      "category": "anatomy",
+      "answer": "HOOKLETS",
+      "display_answer": "Hooklets",
+      "clue": "Tiny hooks on feather barbules that catch onto neighboring barbules and help hold the feather vanes together.",
+      "category": "feather-anatomy",
       "difficulty": "expert",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
@@ -108,10 +108,10 @@
     },
     {
       "id": "CCG117",
-      "answer": "HUMPHREYPARKES",
-      "display_answer": "Humphrey-Parkes Nomenclature",
-      "clue": "A system of naming bird plumages and molts based on the basic, alternate, and supplemental plumages.",
-      "category": "ornithology",
+      "answer": "HCP",
+      "display_answer": "HCP",
+      "clue": "Abbreviation for a habitat conservation plan, a plan specifying steps to minimize harm to endangered species and their habitats.",
+      "category": "conservation",
       "difficulty": "expert",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
