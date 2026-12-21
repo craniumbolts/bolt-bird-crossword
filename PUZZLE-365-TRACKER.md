@@ -24,9 +24,11 @@ unique puzzle. It also contains generated sets for 21 and 22 December 2026. The 
 files are `2026-12-21.json` (Easy), `2026-12-21-medium.json` (Medium), and
 `2026-12-21-expert.json` (Expert). The 22 December files are
 `2026-12-22.json` (Easy), `2026-12-22-medium.json` (Medium), and
-`2026-12-22-expert.json` (Expert). Both sets passed structural validation.
-All six files remain `generated_review_required` and do not count as
-editorially complete.
+`2026-12-22-expert.json` (Expert). Both sets passed structural validation. The 22 December set has also had
+its clue answers and wording checked against the cited source pages; each entry
+is marked `source_checked`. This is source-level editorial review, not
+independent ornithological peer review. The 21 December set remains
+`generated_review_required`.
 
 ## Generator work completed
 
@@ -97,3 +99,15 @@ not an acceptable substitute.
   current India calendar date; manual runs accept an optional date.
 - Generation and structural validation do not replace source-level clue checks
   or editorial approval.
+
+
+## 22 December editorial review
+
+- Reviewed all 20 clue entries across the Easy, Medium and Expert puzzles
+  against the cited Cornell Lab, U.S. Fish and Wildlife Service, and Illinois
+  Department of Natural Resources source pages.
+- Updated the OWL clue to cite the current Illinois DNR raptor resource.
+- Marked the 22 December entries and puzzle metadata as `source_checked`.
+- Added the 22 December files to the puzzle-checks workflow so CI validates
+  their dimensions and structure on future puzzle-file changes.
+- Source checking is not a substitute for specialist peer review or playtesting.
