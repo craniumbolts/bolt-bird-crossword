@@ -43,26 +43,55 @@ def placements(g,w):
       if (r,c,d) not in out and can(g,w,r,c,d):out.add((r,c,d))
  return list(out)
 def build(items,R,C,limit,seed):
- rng=random.Random(seed); starters=items[:]; rng.shuffle(starters)
+ rng=random.Random(seed)
+ starters=items[:]
+ rng.shuffle(starters)
+ nodes=0
+ budget=250000
+
+ def search(g,chosen,left):
+  nonlocal nodes
+  nodes+=1
+  if len(chosen)>=limit:
+   return g,chosen
+  if len(chosen)>=min(6,limit) and nodes>budget//2:
+   return g,chosen
+  if nodes>budget:
+   return (g,chosen) if len(chosen)>=min(6,limit) else None
+
+  options=[]
+  for x in left:
+   ps=placements(g,x["answer"])
+   for r,c,d in ps:
+    dr,dc=(0,1) if d=="across" else (1,0)
+    crosses=sum(1 for i,ch in enumerate(x["answer"]) if g[r+dr*i][c+dc*i]==ch)
+    options.append((x,r,c,d,crosses))
+  rng.shuffle(options)
+  # Prefer placements that create multiple crossings; retain randomized tie-breaking.
+  options.sort(key=lambda z:z[4],reverse=True)
+  for x,r,c,d,_ in options:
+   ng=[row[:] for row in g]
+   put(ng,x["answer"],r,c,d)
+   result=search(ng,chosen+[{"item":x,"row":r,"col":c,"direction":d}],
+                 [z for z in left if z["answer"]!=x["answer"]])
+   if result and len(result[1])>=min(6,limit):
+    return result
+  return None
+
  for first in starters:
   w=first["answer"]
   for d in rng.sample(["across","down"],2):
-   if len(w)>(C if d=="across" else R):continue
+   if len(w)>(C if d=="across" else R):
+    continue
    g=[[""]*C for _ in range(R)]
    r=(R-1)//2 if d=="across" else (R-len(w))//2
    c=(C-len(w))//2 if d=="across" else (C-1)//2
-   put(g,w,r,c,d); chosen=[{"item":first,"row":r,"col":c,"direction":d}]
-   left=[x for x in items if x["answer"]!=w]
-   while left and len(chosen)<limit:
-    opts=[]
-    for x in left:
-     opts.extend((x,*p) for p in placements(g,x["answer"]))
-    if not opts:break
-    x,r,c,d=rng.choice(opts); put(g,x["answer"],r,c,d)
-    chosen.append({"item":x,"row":r,"col":c,"direction":d})
-    left=[z for z in left if z["answer"]!=x["answer"]]
-   if len(chosen)>=min(6,limit):return g,chosen
- raise RuntimeError(f"Unable to create a connected {R}x{C} grid from {len(items)} approved {('clues')}; add more varied approved answers.")
+   put(g,w,r,c,d)
+   result=search(g,[{"item":first,"row":r,"col":c,"direction":d}],
+                 [x for x in items if x["answer"]!=w])
+   if result and len(result[1])>=min(6,limit):
+    return result
+ raise RuntimeError(f"Unable to create a connected {R}x{C} grid from {len(items)} approved clues after {nodes} placement attempts; add more varied approved answers.")
 def serialize(g,chosen,date,level):
  # Preserve the requested full grid dimensions; do not crop unused edge cells.
  starts={}
