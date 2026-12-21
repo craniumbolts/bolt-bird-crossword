@@ -164,7 +164,8 @@
       "display_answer": "Rachis",
       "source_urls": [
         "https://www.fws.gov/lab/featheratlas/glossary.html"
-      ]
+      ],
+      "editorial_status": "source_checked"
     },
     {
       "number": 2,
@@ -176,7 +177,8 @@
       "display_answer": "Hinge post",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
-      ]
+      ],
+      "editorial_status": "source_checked"
     },
     {
       "number": 3,
@@ -188,7 +190,8 @@
       "display_answer": "HCP",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
-      ]
+      ],
+      "editorial_status": "source_checked"
     },
     {
       "number": 4,
@@ -200,7 +203,8 @@
       "display_answer": "Jugulum",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
-      ]
+      ],
+      "editorial_status": "source_checked"
     },
     {
       "number": 5,
@@ -212,7 +216,8 @@
       "display_answer": "Patagium",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
-      ]
+      ],
+      "editorial_status": "source_checked"
     },
     {
       "number": 6,
@@ -224,7 +229,8 @@
       "display_answer": "Filoplume",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
-      ]
+      ],
+      "editorial_status": "source_checked"
     },
     {
       "number": 7,
@@ -236,7 +242,8 @@
       "display_answer": "Pessulus",
       "source_urls": [
         "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
-      ]
+      ],
+      "editorial_status": "source_checked"
     }
   ],
   "solution": [
@@ -252,5 +259,10 @@
     "###PESSULUS",
     "#####T#M###"
   ],
-  "status": "generated_review_required"
+  "status": "generated_review_required",
+  "editorial_review": {
+    "status": "source_checked",
+    "reviewed_on": "2026-12-21",
+    "note": "Clue wording and answer definitions checked against the cited primary sources. Structural validation also passed. This is a source-level review, not a claim of independent ornithological peer review."
+  }
 }
