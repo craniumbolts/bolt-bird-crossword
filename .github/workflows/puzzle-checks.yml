@@ -88,7 +88,7 @@ jobs:
           PY
           # Consume 30 consecutive dates and validate all 90 served puzzles.
           for day in $(seq -w 1 30); do
-            date="2099-02-${day}"
+            date="2099-03-${day}"
             python tools/manage_puzzle_bank.py select --date "$date"
             python tools/validate_puzzle.py "puzzles/daily/$date.json" --expect easy
             python tools/validate_puzzle.py "puzzles/daily/$date-medium.json" --expect medium
@@ -99,7 +99,7 @@ jobs:
           from pathlib import Path
           for level, suffix in (("easy", ""), ("medium", "-medium"), ("expert", "-expert")):
               selected = [
-                  json.loads(Path(f"puzzles/daily/2099-02-{day:02d}{suffix}.json").read_text())
+                  json.loads(Path(f"puzzles/daily/2099-03-{day:02d}{suffix}.json").read_text())
                   for day in range(1, 31)
               ]
               ids = [p["bank_id"] for p in selected]
@@ -112,7 +112,7 @@ jobs:
               print(f"{level}: 30 distinct selections across 30 dates; no reuse")
           PY
           # A 31st request must fail cleanly once all 30 fresh puzzles are consumed.
-          if python tools/manage_puzzle_bank.py select --date 2099-02-31; then
+          if python tools/manage_puzzle_bank.py select --date 2099-03-31; then
             echo "ERROR: selection unexpectedly succeeded after bank exhaustion"
             exit 1
           else
