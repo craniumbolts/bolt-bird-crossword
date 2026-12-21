@@ -1,0 +1,92 @@
+[
+  {
+    "id": "CCG227",
+    "answer": "TAPACULOS",
+    "difficulty": "easy",
+    "clue": "Neotropical suboscine birds in the family Rhinocryptidae, known for their cocked tails.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG228",
+    "answer": "TINAMOUS",
+    "difficulty": "easy",
+    "clue": "Primitive, grouse-like birds of Central and South America; they are the only ratites capable of flight.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG229",
+    "answer": "TUNDRA",
+    "difficulty": "easy",
+    "clue": "A treeless Arctic or alpine habitat; the glossary directs readers to its Arctic and alpine forms.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG230",
+    "answer": "TASTEBUDS",
+    "difficulty": "medium",
+    "clue": "Receptors for taste sensations, found in birds mainly on the roof of the mouth or deep in the oral cavity.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG231",
+    "answer": "TUBENOSES",
+    "difficulty": "medium",
+    "clue": "Procellariiform seabirds, including albatrosses and petrels, characterized by tubular nostrils.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG232",
+    "answer": "TUTORSONG",
+    "difficulty": "medium",
+    "clue": "A song played to a bird in laboratory experiments on song learning.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG233",
+    "answer": "TRAPLINING",
+    "difficulty": "expert",
+    "clue": "A repeated foraging route through a set of discrete food sources, often used to describe hummingbirds visiting flower patches.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG234",
+    "answer": "TIPVORTEX",
+    "difficulty": "expert",
+    "clue": "A spiral of air currents shed from a wingtip, a form of turbulence behind a flying bird or aircraft.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG235",
+    "answer": "TYMPANIC",
+    "difficulty": "expert",
+    "clue": "Relating to the eardrum or to the lower fluid-filled canal within the bony cochlea.",
+    "source": "Cornell Lab Bird Academy A-to-Z Glossary of Bird Terms",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
