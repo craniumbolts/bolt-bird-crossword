@@ -143,3 +143,13 @@ Added nine glossary-linked clue records:
 - Expert: GEOPHAGY, PECTEN, PREMAXILLA
 
 Each record includes the Cornell glossary source URL and approved-bank metadata.
+
+
+## Cornell glossary clue bank — Batch 034
+
+Added nine entries checked against the Cornell Lab glossary page:
+- Easy: ABIOTIC, ALBUMEN, ARBOREAL
+- Medium: ALLOPREENING, BROODPATCH, CREPUSCULAR
+- Expert: AERODYNAMIC, ALLOPATRIC, ALLOMETRIC
+
+All answers fit the 3–11 letter limit and each record includes the glossary source URL.
