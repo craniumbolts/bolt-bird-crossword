@@ -1,0 +1,105 @@
+{
+  "dataset": "Cornell Lab Bird Academy glossary clue bank",
+  "source": "Cornell Lab of Ornithology, Bird Academy A-to-Z Glossary of Bird Terms",
+  "records": [
+    {
+      "id": "CCG019",
+      "answer": "BELLY",
+      "display_answer": "Belly",
+      "clue": "The lower surface of a bird's body between the breast and the vent.",
+      "category": "field-marks",
+      "difficulty": "easy",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG020",
+      "answer": "BIPEDAL",
+      "display_answer": "Bipedal",
+      "clue": "Describes an animal that walks or runs on two legs.",
+      "category": "locomotion",
+      "difficulty": "easy",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG021",
+      "answer": "CARRION",
+      "display_answer": "Carrion",
+      "clue": "The flesh of dead animals, eaten by scavenging birds.",
+      "category": "feeding-ecology",
+      "difficulty": "easy",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG022",
+      "answer": "CACHING",
+      "display_answer": "Caching",
+      "clue": "The behaviour of storing food in a hidden place for later retrieval.",
+      "category": "bird-behaviour",
+      "difficulty": "medium",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG023",
+      "answer": "CAMBER",
+      "display_answer": "Camber",
+      "clue": "The curvature of a wing seen in cross-section.",
+      "category": "flight",
+      "difficulty": "medium",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG024",
+      "answer": "GEOPHAGY",
+      "display_answer": "Geophagy",
+      "clue": "The consumption of soil, clay, or sand.",
+      "category": "feeding-ecology",
+      "difficulty": "medium",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG025",
+      "answer": "AERODYNAMIC",
+      "display_answer": "Aerodynamic",
+      "clue": "Relating to the forces and movement of air around a flying bird.",
+      "category": "flight",
+      "difficulty": "expert",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG026",
+      "answer": "CAROTENOIDS",
+      "display_answer": "Carotenoids",
+      "clue": "Pigments that produce bright yellow, orange, or red colours in feathers.",
+      "category": "plumage",
+      "difficulty": "expert",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    },
+    {
+      "id": "CCG027",
+      "answer": "PATAGIUM",
+      "display_answer": "Patagium",
+      "clue": "A fold of skin connecting a bird's shoulder to its wrist along the inner wing.",
+      "category": "bird-anatomy",
+      "difficulty": "expert",
+      "source_urls": ["https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"],
+      "verified": true,
+      "editorial_status": "approved"
+    }
+  ]
+}
