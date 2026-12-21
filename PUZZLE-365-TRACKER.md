@@ -179,3 +179,9 @@ The original batch included ALLOPREENING, which exceeds the 11-letter generator 
 - The puzzle-check workflow now exercises `manage_puzzle_bank.py fill --count 1`, selects one unused puzzle for each difficulty into a temporary future date, and validates all three outputs.
 - Run `50765045392` completed successfully. All steps passed, including the bank fill/selection smoke test and validation of Easy, Medium, and Expert.
 - This confirms the one-puzzle-per-level path works in a clean CI workspace. It does **not** yet prove that the production target of 30 unused puzzles per difficulty can be generated, nor does it replace source/editorial review of bank puzzles.
+
+### Two-day random puzzle-bank CI test — 21 December 2026
+- Strengthened the smoke test to build two bank puzzles per difficulty, select puzzles for two consecutive future dates, and validate all six daily outputs.
+- Added an explicit check that each difficulty receives a different `bank_id` on the two dates, preventing immediate reuse.
+- GitHub Actions run `50765290585` completed successfully on commit `ab8083dd4af1e4a9a5f00675a09a356afa63b989`. The compile, per-difficulty generation, and random bank fill/selection steps all passed.
+- This verifies the two-day no-immediate-reuse path with two available puzzles per level. It does **not** prove that the production pool can maintain 30 unused puzzles per difficulty, and it does not constitute editorial review or independent solver playtesting.
