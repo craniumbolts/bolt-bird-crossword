@@ -1,0 +1,83 @@
+[
+  {
+    "id": "CCG181",
+    "answer": "PALATE",
+    "clue": "The roof of a bird’s mouth.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG182",
+    "answer": "PELAGIC",
+    "clue": "Of the ocean; describes birds that spend most of their lives on the open sea.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG183",
+    "answer": "PELLET",
+    "clue": "A compact ball of indigestible food regurgitated by some birds, such as owls and hawks.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG184",
+    "answer": "PATELLA",
+    "clue": "The kneecap; an ossification within a tendon at the lower end of the femur.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG185",
+    "answer": "PHARYNX",
+    "clue": "The throat area connecting the mouth and esophagus, where digestive and respiratory pathways cross.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG186",
+    "answer": "PECTORALIS",
+    "clue": "A large, powerful flight muscle that attaches to a bird’s sternum.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG187",
+    "answer": "PARABRONCHI",
+    "clue": "Tiny air tubes within the avian lung where gas exchange occurs.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG188",
+    "answer": "PHILOPATRY",
+    "clue": "The tendency of individuals to settle and breed near the area where they were born.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG189",
+    "answer": "PYGOSTYLE",
+    "clue": "The bird’s tail bone, formed by fusion of the final few caudal vertebrae.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
