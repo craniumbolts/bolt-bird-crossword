@@ -153,3 +153,13 @@ Added nine entries checked against the Cornell Lab glossary page:
 - Expert: AERODYNAMIC, ALLOPATRIC, ALLOMETRIC
 
 All answers fit the 3–11 letter limit and each record includes the glossary source URL.
+
+
+## Random daily puzzle bank
+
+- Added `tools/manage_puzzle_bank.py` to build reusable Easy, Medium and Expert puzzle pools from approved clue records.
+- The daily workflow now keeps at least 30 unused puzzles available per difficulty, randomly selects one unused puzzle at each level, and records its `bank_id` in the dated daily file.
+- Selected puzzles are not reused while their bank IDs remain recorded in the daily archive. The pool is replenished when the unused count falls below 30.
+- Every selected daily puzzle is structurally validated before the workflow commits it.
+- Bank generation and random selection are automated in GitHub Actions; the revised workflow has been committed but still needs its first successful run to verify the end-to-end process.
+- Bank puzzles and daily selections remain `generated_review_required` until source-level editorial review is completed.
