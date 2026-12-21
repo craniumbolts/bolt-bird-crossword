@@ -1,0 +1,83 @@
+[
+  {
+    "id": "CCG154",
+    "answer": "MANAKINS",
+    "clue": "A family of small Neotropical birds known for elaborate male courtship displays.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG155",
+    "answer": "MANDIBLE",
+    "clue": "The lower half of a bird’s beak, or lower jaw.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG156",
+    "answer": "MELANIN",
+    "clue": "A pigment that produces earthy colors in feathers and other tissues.",
+    "difficulty": "easy",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG157",
+    "answer": "MAGNUM",
+    "clue": "The glandular first region of the avian oviduct after the infundibulum.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG158",
+    "answer": "MALARSTRIPE",
+    "clue": "A distinctively colored stripe on the cheek region of a bird.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG159",
+    "answer": "MEGAPODES",
+    "clue": "A family of birds that incubate eggs using environmental heat rather than their own body heat.",
+    "difficulty": "medium",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG160",
+    "answer": "MAGNETICMAP",
+    "clue": "A mechanism by which birds may use the earth’s magnetic field as a map.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG161",
+    "answer": "POLYANDRY",
+    "clue": "A mating system in which one female mates with several males in one breeding season.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  },
+  {
+    "id": "CCG162",
+    "answer": "MUTUALISM",
+    "clue": "An association between organisms in which all participants benefit.",
+    "difficulty": "expert",
+    "source_url": "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/",
+    "verified": true,
+    "editorial_status": "approved"
+  }
+]
