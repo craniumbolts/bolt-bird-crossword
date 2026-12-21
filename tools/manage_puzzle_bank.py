@@ -23,10 +23,13 @@ def fingerprint(puzzle):
     return json.dumps([puzzle["solution"], sorted((e["answer"], e["row"], e["col"], e["direction"]) for e in puzzle["entries"])], separators=(",", ":"))
 
 def fill(count):
+    if count < 1:
+        raise SystemExit("Bank target must be at least 1 unused puzzle per difficulty.")
     rng = random.SystemRandom()
+    pending_writes = []
+    summaries = []
     for level in LEVELS:
         folder = ROOT / "puzzles" / "bank" / level
-        folder.mkdir(parents=True, exist_ok=True)
         existing = list(folder.glob("*.json"))
         used = set()
         daily = ROOT / "puzzles" / "daily"
@@ -63,16 +66,29 @@ def fill(count):
             if key in seen:
                 continue
             seen.add(key)
-            bank_id = f"{level}-{len(existing) + added + 1:04d}"
+            occupied_ids = {path.stem for path in existing}
+            occupied_ids.update(item[0] for item in pending_writes if item[1].parent == folder)
+            serial = 1
+            while f"{level}-{serial:04d}" in occupied_ids:
+                serial += 1
+            bank_id = f"{level}-{serial:04d}"
             puzzle["id"] = f"bank-{bank_id}"
             puzzle["bank_id"] = bank_id
             puzzle["status"] = "generated_review_required"
             target = folder / f"{bank_id}.json"
-            target.write_text(json.dumps(puzzle, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+            pending_writes.append((bank_id, target, puzzle))
             added += 1
-        print(f"{level}: added {added} bank puzzles; {available_count + added} unused puzzles now available.")
+        summaries.append((level, added, available_count + added))
         if added < needed:
             raise SystemExit(f"Could not replenish {level} bank to {count} unused puzzles; expand the approved clue bank.")
+    # Commit files only after all three difficulty pools can reach their targets.
+    for _, target, puzzle in pending_writes:
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if target.exists():
+            raise SystemExit(f"Refusing to overwrite existing bank puzzle: {target}")
+        target.write_text(json.dumps(puzzle, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    for level, added, total in summaries:
+        print(f"{level}: added {added} bank puzzles; {total} unused puzzles now available.")
 
 def select(date):
     daily = ROOT / "puzzles" / "daily"
