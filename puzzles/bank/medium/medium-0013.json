@@ -1,0 +1,257 @@
+{
+  "id": "bank-medium-0013",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "CORACOIDS",
+      "clue": "Strong paired bones of a bird's pectoral girdle that brace the shoulder during flight.",
+      "display_answer": "Coracoids",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "answer": "KIDNEYS",
+      "clue": "Paired organs of the excretory system that remove waste products from the blood and help maintain the balance of salt ions.",
+      "display_answer": "Kidneys",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "EGGTOOTH",
+      "clue": "A short, pointed structure on a developing chick's bill used to break open the eggshell during hatching.",
+      "display_answer": "Egg tooth",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "GEOPHAGY",
+      "clue": "The consumption of soil, clay, or sand.",
+      "display_answer": "Geophagy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "BONE",
+      "clue": "Living tissue in a mineralized matrix that supports the body and provides attachment sites for muscles.",
+      "display_answer": "Bone",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "HYDROLOGY",
+      "clue": "The study of water.",
+      "display_answer": "Hydrology",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "YOLKSAC",
+      "clue": "The extra-embryonic membrane inside a bird's egg that surrounds the developing embryo's yolk.",
+      "display_answer": "YOLKSAC",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#####C###K#",
+    "EGGTOOTH#I#",
+    "#E###R###D#",
+    "BONE#A###N#",
+    "#P###C###E#",
+    "#HYDROLOGY#",
+    "#A###I###S#",
+    "#G###D#####",
+    "#YOLKSAC###",
+    "###########",
+    "###########"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "medium-0013"
+}

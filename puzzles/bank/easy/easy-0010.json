@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0010",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        null,
+        "",
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "SWAN",
+      "clue": "A type of waterfowl, grouped with ducks and geese in this bird guide.",
+      "display_answer": "Swan",
+      "source_urls": [
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/birdsunit1.pdf"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "BACK",
+      "clue": "The dorsal side of a bird's body, between the neck and the rump.",
+      "display_answer": "BACK",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "ALULA",
+      "clue": "A small group of feathers at the bend of the wing that helps control airflow.",
+      "display_answer": "Alula",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "ALBUMEN",
+      "clue": "The egg white, composed primarily of water and protein.",
+      "display_answer": "Albumen",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "EGG",
+      "clue": "The ovum, or female reproductive cell, before and just after fertilization by a sperm cell.",
+      "display_answer": "Egg",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "IBA",
+      "clue": "Abbreviation for Important Bird Area.",
+      "display_answer": "IBA",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "S#BACK#",
+    "W##L###",
+    "ALBUMEN",
+    "N##L#G#",
+    "#IBA#G#"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0010"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0020",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "answer": "BEAK",
+      "clue": "A bird’s upper and lower jaws, including their external covering; also called the bill.",
+      "display_answer": "Beak",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "BILL",
+      "clue": "A bird's upper and lower jaws, including their external covering; also called the beak.",
+      "display_answer": "Bill",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "ALULA",
+      "clue": "A small group of feathers at the bend of the wing that helps control airflow.",
+      "display_answer": "Alula",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CERE",
+      "clue": "A leathery band of skin covering the base of a bird's bill, where the nostrils open.",
+      "display_answer": "Cere",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "ALBUMEN",
+      "clue": "The egg white, composed primarily of water and protein.",
+      "display_answer": "Albumen",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "NAPE",
+      "clue": "The back of a bird’s neck.",
+      "display_answer": "Nape",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#BEAK##",
+    "#I#L#C#",
+    "ALBUMEN",
+    "#L#L#R#",
+    "##NAPE#"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0020"
+}

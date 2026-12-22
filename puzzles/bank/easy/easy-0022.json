@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0022",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        "",
+        null,
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "BARBS",
+      "clue": "The parallel branches extending from a feather’s central shaft.",
+      "display_answer": "Barbs",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "OWL",
+      "clue": "A bird group commonly associated with nighttime activity and hunting.",
+      "display_answer": "Owl",
+      "source_urls": [
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/birdsunit1.pdf"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "WICK",
+      "clue": "A beakful of vegetation dipped in mud and carried to a nest under construction.",
+      "display_answer": "WICK",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "YOLK",
+      "clue": "The yellow portion of an egg that contains much of the fat and protein needed by a developing embryo.",
+      "display_answer": "YOLK",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "CALL",
+      "clue": "A bird vocalization that is usually shorter and simpler than a typical song.",
+      "display_answer": "Call",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "BEAK",
+      "clue": "A bird’s upper and lower jaws, including their external covering; also called the bill.",
+      "display_answer": "Beak",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "B#OWL#Y",
+    "A##I##O",
+    "R##CALL",
+    "BEAK##K",
+    "S######"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0022"
+}

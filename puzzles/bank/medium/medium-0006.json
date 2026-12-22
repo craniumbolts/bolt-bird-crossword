@@ -1,0 +1,257 @@
+{
+  "id": "bank-medium-0006",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "BARBICELS",
+      "clue": "Tiny hooks on feather barbules that attach to neighboring barbules and help hold a feather vane together.",
+      "display_answer": "BARBICELS",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "DENTARY",
+      "clue": "In birds, the bone forming each side of the lower beak.",
+      "display_answer": "Dentary",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "NESTLING",
+      "clue": "A young bird that is still living in the nest.",
+      "display_answer": "Nestling",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "CALAMUS",
+      "clue": "The hollow lower part of a feather shaft, which lacks vanes.",
+      "display_answer": "Calamus",
+      "source_urls": [
+        "https://www.fws.gov/lab/featheratlas/glossary.html"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "answer": "ALLOPATRIC",
+      "clue": "Describes populations that occur in separate geographic regions with no overlap.",
+      "display_answer": "Allopatric",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "REMIGES",
+      "clue": "The flight feathers of a bird's wing, including primaries and secondaries.",
+      "display_answer": "Remiges",
+      "source_urls": [
+        "https://www.fws.gov/lab/featheratlas/glossary.html"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "answer": "ESOPHAGUS",
+      "clue": "A thin, muscular tube that carries food from the pharynx to the stomach.",
+      "display_answer": "Esophagus",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "###########",
+    "########B##",
+    "####DENTARY",
+    "#C####E#R##",
+    "#A####S#B##",
+    "ALLOPATRIC#",
+    "#A####L#C##",
+    "#M#REMIGES#",
+    "#U####N#L##",
+    "ESOPHAGUS##",
+    "###########"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "medium-0006"
+}

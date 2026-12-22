@@ -1,0 +1,269 @@
+{
+  "id": "bank-expert-0018",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "expert",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "HOMEOSTATIC",
+      "clue": "Relating to mechanisms that preserve a relatively stable internal balance in an organism.",
+      "display_answer": "Homeostatic",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "OPERCULUM",
+      "clue": "A flap that partly covers the nostril openings, or nares, in some birds.",
+      "display_answer": "Operculum",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CORACOIDS",
+      "clue": "Strong paired bones of a bird's pectoral girdle that brace the shoulder joint during flight.",
+      "display_answer": "CORACOIDS",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "LIFEZONE",
+      "clue": "A geographic region, or an elevational band on mountains, characterized by a distinct group of animal and plant species.",
+      "display_answer": "Life zone",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "HOMOGAMETIC",
+      "clue": "Describes individuals whose sex chromosomes are alike and that produce only one type of sex chromosome in their gametes.",
+      "display_answer": "Homogametic",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 6,
+      "col": 0,
+      "answer": "ETHOLOGY",
+      "clue": "The study of animal behavior, including how behaviors develop, function, and evolve.",
+      "display_answer": "Ethology",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 9,
+      "col": 5,
+      "answer": "SYRINX",
+      "clue": "The vocal organ of a bird, located near the base of the trachea.",
+      "display_answer": "Syrinx",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 10,
+      "col": 0,
+      "answer": "HCP",
+      "clue": "Abbreviation for a habitat conservation plan, a plan specifying steps to minimize harm to endangered species and their habitats.",
+      "display_answer": "HCP",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#H#########",
+    "#OPERCULUM#",
+    "#M###O#####",
+    "#E###R###L#",
+    "HOMOGAMETIC",
+    "#S###C###F#",
+    "ETHOLOGY#E#",
+    "#A###I###Z#",
+    "#T###D###O#",
+    "#I###SYRINX",
+    "HCP######E#"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "expert-0018"
+}

@@ -1,0 +1,269 @@
+{
+  "id": "bank-expert-0026",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "expert",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "CAROTENOIDS",
+      "clue": "Pigments that produce bright yellow, orange, or red colours in feathers.",
+      "display_answer": "Carotenoids",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "NICTITATING",
+      "clue": "Describes the translucent third eyelid that sweeps across a bird's eye to clean and protect it.",
+      "display_answer": "Nictitating",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 2,
+      "answer": "APTERIA",
+      "clue": "Regions of a bird’s skin that are bare or less densely feathered between feather tracts.",
+      "display_answer": "Apteria",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "PESSULUS",
+      "clue": "A cartilaginous support found in the syrinx at the division of the bronchi in songbirds.",
+      "display_answer": "Pessulus",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "SYRINX",
+      "clue": "The vocal organ of a bird, located near the base of the trachea.",
+      "display_answer": "Syrinx",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DENDRITES",
+      "clue": "Rootlet-like extensions from a neuron's cell body that usually receive nerve impulses from other nerve cells, but may transmit them as well.",
+      "display_answer": "Dendrites",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "down",
+      "row": 6,
+      "col": 0,
+      "answer": "DURA",
+      "clue": "The outermost, toughest, most fibrous vascularized membrane surrounding the brain and spinal cord.",
+      "display_answer": "Dura",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "UROGENITAL",
+      "clue": "The combined urinary and genital systems, which are often considered together because of their proximity and shared structures.",
+      "display_answer": "Urogenital system",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "##C####N###",
+    "##APTERIA##",
+    "##R####C#P#",
+    "##O##S#T#E#",
+    "##T##Y#I#S#",
+    "#DENDRITES#",
+    "D#N##I#A#U#",
+    "UROGENITAL#",
+    "R#I##X#I#U#",
+    "A#D####N#S#",
+    "##S####G###"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "expert-0026"
+}

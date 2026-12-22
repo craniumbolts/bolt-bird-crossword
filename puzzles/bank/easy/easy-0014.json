@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0014",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "BIOME",
+      "clue": "An ecological community of organisms found across a broad geographic region defined by location, history, and climate.",
+      "display_answer": "Biome",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "ILIUM",
+      "clue": "One of the paired bones forming the pelvic girdle; in birds it is fused with the ischium and synsacrum.",
+      "display_answer": "Ilium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "EGG",
+      "clue": "The ovum, or female reproductive cell, before and just after fertilization by a sperm cell.",
+      "display_answer": "Egg",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "NAPE",
+      "clue": "The back of a bird’s neck.",
+      "display_answer": "Nape",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "AXIS",
+      "clue": "The second cervical vertebra in a bird's neck.",
+      "display_answer": "AXIS",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "MOLT",
+      "clue": "The process in which a bird sheds feathers and grows replacements.",
+      "display_answer": "Molt",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "##BIOME",
+    "#N#L##G",
+    "#AXIS#G",
+    "#P#U###",
+    "#E#MOLT"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0014"
+}

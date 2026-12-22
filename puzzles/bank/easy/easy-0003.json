@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0003",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        ""
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "answer": "MOLT",
+      "clue": "The process in which a bird sheds feathers and grows replacements.",
+      "display_answer": "Molt",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "LENS",
+      "clue": "The structure near the front of the eye that changes curvature to focus images at different distances on the retina.",
+      "display_answer": "Lens",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "CREST",
+      "clue": "A tuft of feathers on a bird's head that may stand upright or be raised.",
+      "display_answer": "Crest",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 0,
+      "answer": "AXIS",
+      "clue": "The second cervical vertebra in a bird's neck.",
+      "display_answer": "AXIS",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "NAPE",
+      "clue": "The back of a bird’s neck.",
+      "display_answer": "Nape",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "IBIS",
+      "clue": "A wading bird; members of this group have curved bills, often used to probe mud.",
+      "display_answer": "Ibis",
+      "source_urls": [
+        "https://www.audubon.org/magazine/ask-kenn-egret-ibis-flamingo-heron-stork-whats-difference"
+      ]
+    }
+  ],
+  "solution": [
+    "#MOLT#C",
+    "A##E##R",
+    "X##NAPE",
+    "IBIS##S",
+    "S#####T"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0003"
+}

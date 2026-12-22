@@ -1,0 +1,281 @@
+{
+  "id": "bank-medium-0030",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "answer": "CAECA",
+      "clue": "In birds, side-pouches opening into the large intestine or rectum.",
+      "display_answer": "Caeca",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "ANISODACTYL",
+      "clue": "Describes a foot arrangement with three toes forward and the hallux pointing backward.",
+      "display_answer": "Anisodactyl",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "BONE",
+      "clue": "Living tissue in a mineralized matrix that supports the body and provides attachment sites for muscles.",
+      "display_answer": "Bone",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 10,
+      "answer": "REMIGES",
+      "clue": "The flight feathers of a bird's wing, including primaries and secondaries.",
+      "display_answer": "Remiges",
+      "source_urls": [
+        "https://www.fws.gov/lab/featheratlas/glossary.html"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "HYBRIDZONE",
+      "clue": "A geographic area where two species or distinct populations come into contact and hybridize.",
+      "display_answer": "Hybrid zone",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "BRONCHI",
+      "clue": "The two major air tubes branching from the lower end of a bird's trachea, one entering each lung.",
+      "display_answer": "Bronchi",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 6,
+      "col": 3,
+      "answer": "CHALAZAE",
+      "clue": "The twisted, string-like coils of egg white that surround and suspend the yolk during development.",
+      "display_answer": "Chalazae",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "DISTAL",
+      "clue": "Positioned away from the center of the body or from the origin of a structure.",
+      "display_answer": "Distal",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 10,
+      "col": 0,
+      "answer": "BRISTLES",
+      "clue": "Specialized contour feathers with a stiffened shaft and no barbs along the outer parts.",
+      "display_answer": "Bristles",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#CAECA#####",
+    "#####N##B#R",
+    "#HYBRIDZONE",
+    "###R#S##N#M",
+    "###O#O##E#I",
+    "###N#D####G",
+    "###CHALAZAE",
+    "###H#C####S",
+    "##DISTAL###",
+    "#####Y#####",
+    "BRISTLES###"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "medium-0030"
+}

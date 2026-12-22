@@ -1,0 +1,269 @@
+{
+  "id": "bank-expert-0014",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "expert",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "OPERCULUM",
+      "clue": "A flap that partly covers the nostril openings, or nares, in some birds.",
+      "display_answer": "Operculum",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "COLUMELLA",
+      "clue": "A small bone in a bird's middle ear that transmits sound vibrations to the inner ear.",
+      "display_answer": "Columella",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "HCP",
+      "clue": "Abbreviation for a habitat conservation plan, a plan specifying steps to minimize harm to endangered species and their habitats.",
+      "display_answer": "HCP",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 3,
+      "col": 0,
+      "answer": "HERTZ",
+      "clue": "A measure of sound frequency, in cycles per second.",
+      "display_answer": "Hertz",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "PATAGIUM",
+      "clue": "A fold of skin connecting a bird's shoulder to its wrist along the inner wing.",
+      "display_answer": "Patagium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "ABDUCENT",
+      "clue": "Relating to the sixth cranial nerve, which stimulates an eye muscle and muscles that move the nictitating membrane.",
+      "display_answer": "Abducent",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 6,
+      "col": 2,
+      "answer": "APTERIA",
+      "clue": "Regions of a bird’s skin that are bare or less densely feathered between feather tracts.",
+      "display_answer": "Apteria",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "FIBULA",
+      "clue": "The thinner of the two lower hind-limb bones; in birds it is reduced to a slender bone alongside the tibiotarsus.",
+      "display_answer": "Fibula",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "###########",
+    "#OPERCULUM#",
+    "#####O#####",
+    "HCP##L#####",
+    "E#ABDUCENT#",
+    "R#T##M#####",
+    "T#APTERIA##",
+    "Z#G##L#####",
+    "#FIBULA####",
+    "##U##A#####",
+    "##M########"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "expert-0014"
+}

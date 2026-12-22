@@ -1,0 +1,245 @@
+{
+  "id": "bank-medium-0011",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "PTERYLAE",
+      "clue": "Areas of a bird's skin where feathers are attached; also called feather tracts.",
+      "display_answer": "Pterylae",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "FLEDGLING",
+      "clue": "A young bird that has recently left the nest.",
+      "display_answer": "Fledgling",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "DISTAL",
+      "clue": "Positioned away from the center of the body or from the origin of a structure.",
+      "display_answer": "Distal",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "DERMIS",
+      "clue": "The inner layer of the skin, just beneath the epidermis, containing blood vessels, muscles, and nerves.",
+      "display_answer": "Dermis",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 2,
+      "col": 10,
+      "answer": "CACHING",
+      "clue": "The behaviour of storing food in a hidden place for later retrieval.",
+      "display_answer": "Caching",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "PREENING",
+      "clue": "Feather maintenance in which a bird uses its bill to clean and arrange its feathers.",
+      "display_answer": "Preening",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "###########",
+    "#####P#F###",
+    "##DISTAL##C",
+    "##E##E#E##A",
+    "##R##R#D##C",
+    "##M##Y#G##H",
+    "##I##L#L##I",
+    "##S##A#I##N",
+    "###PREENING",
+    "#######G###",
+    "###########"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "medium-0011"
+}

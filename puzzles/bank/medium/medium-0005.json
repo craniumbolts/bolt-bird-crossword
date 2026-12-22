@@ -1,0 +1,257 @@
+{
+  "id": "bank-medium-0005",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 1,
+      "col": 0,
+      "answer": "ESOPHAGUS",
+      "clue": "A thin, muscular tube that carries food from the pharynx to the stomach.",
+      "display_answer": "Esophagus",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "COURTSHIP",
+      "clue": "Behaviour involving displays that help birds acquire mates, maintain pair bonds, or coordinate breeding.",
+      "display_answer": "Courtship",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "BONE",
+      "clue": "Living tissue in a mineralized matrix that supports the body and provides attachment sites for muscles.",
+      "display_answer": "Bone",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "GEOPHAGY",
+      "clue": "The consumption of soil, clay, or sand.",
+      "display_answer": "Geophagy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "answer": "HERBIVORES",
+      "clue": "Organisms that eat primarily plants.",
+      "display_answer": "Herbivores",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "GASEXCHANGE",
+      "clue": "The movement of gases between an organism and its environment, such as oxygen entering blood and carbon dioxide leaving it in the lungs.",
+      "display_answer": "Gas exchange",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 10,
+      "col": 2,
+      "answer": "PTERYLAE",
+      "clue": "Areas of a bird's skin where feathers are attached; also called feather tracts.",
+      "display_answer": "Pterylae",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "###########",
+    "E##########",
+    "S#C#####B##",
+    "O#O###G#O##",
+    "P#U###E#N##",
+    "HERBIVORES#",
+    "A#T###P####",
+    "GASEXCHANGE",
+    "U#H###A####",
+    "S#I###G####",
+    "##PTERYLAE#"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "medium-0005"
+}

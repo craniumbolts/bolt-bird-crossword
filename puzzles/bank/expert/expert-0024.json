@@ -1,0 +1,269 @@
+{
+  "id": "bank-expert-0024",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "expert",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        ""
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "RACHIS",
+      "clue": "The upper portion of a feather shaft, to which the barbs are attached.",
+      "display_answer": "Rachis",
+      "source_urls": [
+        "https://www.fws.gov/lab/featheratlas/glossary.html"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CORACOIDS",
+      "clue": "Strong paired bones of a bird's pectoral girdle that brace the shoulder joint during flight.",
+      "display_answer": "CORACOIDS",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 10,
+      "answer": "JUGALARCH",
+      "clue": "A bony rod on each side of the upper jaw, involved in the movement that raises the upper jaw as the lower jaw opens.",
+      "display_answer": "Jugal arch",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "GAMETES",
+      "clue": "The reproductive cells: ova (egg cells) and sperm cells.",
+      "display_answer": "Gametes",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "FIBULA",
+      "clue": "The thinner of the two lower hind-limb bones; in birds it is reduced to a slender bone alongside the tibiotarsus.",
+      "display_answer": "Fibula",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "answer": "HOLARCTIC",
+      "clue": "A zoogeographic region combining the Nearctic and Palearctic regions and encompassing the Northern Hemisphere north of the tropics.",
+      "display_answer": "Holarctic",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "GAPE",
+      "clue": "The fleshy edges or opening at the sides of a bird's bill.",
+      "display_answer": "Gape",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "answer": "HOMEOSTATIC",
+      "clue": "Relating to mechanisms that preserve a relatively stable internal balance in an organism.",
+      "display_answer": "Homeostatic",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "###########",
+    "###RACHIS##",
+    "#####O####J",
+    "#####R####U",
+    "###G#A#F##G",
+    "HOLARCTIC#A",
+    "###M#O#B##L",
+    "GAPE#I#U##A",
+    "###T#D#L##R",
+    "HOMEOSTATIC",
+    "###S######H"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "expert-0024"
+}

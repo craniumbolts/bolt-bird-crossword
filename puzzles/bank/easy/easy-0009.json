@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0009",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "OWL",
+      "clue": "A bird group commonly associated with nighttime activity and hunting.",
+      "display_answer": "Owl",
+      "source_urls": [
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/birdsunit1.pdf"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "LENS",
+      "clue": "The structure near the front of the eye that changes curvature to focus images at different distances on the retina.",
+      "display_answer": "Lens",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "CALL",
+      "clue": "A bird vocalization that is usually shorter and simpler than a typical song.",
+      "display_answer": "Call",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "DIURNAL",
+      "clue": "Active during daylight.",
+      "display_answer": "Diurnal",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "IBA",
+      "clue": "Abbreviation for Important Bird Area.",
+      "display_answer": "IBA",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "BACK",
+      "clue": "The dorsal side of a bird's body, between the neck and the rump.",
+      "display_answer": "BACK",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "##OWL#C",
+    "####E#A",
+    "DIURNAL",
+    "#B##S#L",
+    "BACK###"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0009"
+}

@@ -1,0 +1,281 @@
+{
+  "id": "bank-medium-0012",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "HYDROLOGY",
+      "clue": "The study of water.",
+      "display_answer": "Hydrology",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "HUMERUS",
+      "clue": "The bone that supports the brachium, or upper arm of a bird's wing.",
+      "display_answer": "Humerus",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "HOMOZYGOUS",
+      "clue": "Possessing two identical alleles for a given gene.",
+      "display_answer": "Homozygous",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "YOLKSAC",
+      "clue": "The extra-embryonic membrane inside a bird's egg that surrounds the developing embryo's yolk.",
+      "display_answer": "YOLKSAC",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "CARTILAGE",
+      "clue": "A flexible tissue with living cells in a nonmineralized matrix, found in joints and capable of growth or resorption.",
+      "display_answer": "Cartilage",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 4,
+      "col": 0,
+      "answer": "CARPALS",
+      "clue": "The bones of a bird's wrist, reduced and fused into two bones.",
+      "display_answer": "Carpals",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 5,
+      "col": 9,
+      "answer": "DERMIS",
+      "clue": "The inner layer of the skin, just beneath the epidermis, containing blood vessels, muscles, and nerves.",
+      "display_answer": "Dermis",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 8,
+      "col": 2,
+      "answer": "BRACHIUM",
+      "clue": "The upper, proximal portion of a bird's forelimb or wing, containing the humerus.",
+      "display_answer": "Brachium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 10,
+      "col": 3,
+      "answer": "COVERTS",
+      "clue": "The smaller feathers that partly overlie the flight feathers of the wing and tail at their bases.",
+      "display_answer": "COVERTS",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "##HYDROLOGY",
+    "##U########",
+    "HOMOZYGOUS#",
+    "##E##O#####",
+    "CARTILAGE##",
+    "A#U##K###D#",
+    "R#S##S###E#",
+    "P####A###R#",
+    "A#BRACHIUM#",
+    "L########I#",
+    "S##COVERTS#"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "medium-0012"
+}

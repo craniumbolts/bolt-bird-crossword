@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0005",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 3,
+      "answer": "IBA",
+      "clue": "Abbreviation for Important Bird Area.",
+      "display_answer": "IBA",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "BIOME",
+      "clue": "An ecological community of organisms found across a broad geographic region defined by location, history, and climate.",
+      "display_answer": "Biome",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "CERE",
+      "clue": "A leathery band of skin covering the base of a bird's bill, where the nostrils open.",
+      "display_answer": "Cere",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "HORMONE",
+      "clue": "A chemical substance secreted into the blood and carried to other parts of the body, where it may stimulate or regulate the activities of glands or organs.",
+      "display_answer": "Hormone",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "OWL",
+      "clue": "A bird group commonly associated with nighttime activity and hunting.",
+      "display_answer": "Owl",
+      "source_urls": [
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/birdsunit1.pdf"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "LORE",
+      "clue": "The small area between a bird's eye and the base of its upper beak.",
+      "display_answer": "Lore",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "###IBA#",
+    "####I#C",
+    "HORMONE",
+    "#W##M#R",
+    "#LORE#E"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0005"
+}

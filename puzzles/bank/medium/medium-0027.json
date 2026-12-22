@@ -1,0 +1,269 @@
+{
+  "id": "bank-medium-0027",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "GASEXCHANGE",
+      "clue": "The movement of gases between an organism and its environment, such as oxygen entering blood and carbon dioxide leaving it in the lungs.",
+      "display_answer": "Gas exchange",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "TERTIALS",
+      "clue": "The innermost flight feathers of the wing, attached to the upper arm bone.",
+      "display_answer": "Tertials",
+      "source_urls": [
+        "https://www.fws.gov/lab/featheratlas/glossary.html"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "CARINATES",
+      "clue": "Birds that have a keel, or carina, on the sternum; this group includes all flying birds and some flightless birds.",
+      "display_answer": "Carinates",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 10,
+      "answer": "ANTIPHONAL",
+      "clue": "Describes a vocal exchange in which two birds alternate their contributions.",
+      "display_answer": "Antiphonal",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "KILOHERTZ",
+      "clue": "A measure of sound frequency in thousands of cycles per second; one kilohertz equals 1,000 hertz.",
+      "display_answer": "Kilohertz",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "answer": "ALTRICIAL",
+      "clue": "Describes young birds that hatch undeveloped and in many cases naked or with sparse down, requiring complete parental care.",
+      "display_answer": "ALTRICIAL",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "CARPALS",
+      "clue": "The bones of a bird's wrist, reduced and fused into two bones.",
+      "display_answer": "Carpals",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 10,
+      "col": 2,
+      "answer": "WATERFOWL",
+      "clue": "Ducks, geese, and swans, belonging to the family Anatidae.",
+      "display_answer": "WATERFOWL",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#####G#T###",
+    "CARINATES#A",
+    "#####S#R##N",
+    "KILOHERTZ#T",
+    "#####X#I##I",
+    "ALTRICIAL#P",
+    "#####H#L##H",
+    "#CARPALS##O",
+    "#####N####N",
+    "#####G####A",
+    "##WATERFOWL"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "medium-0027"
+}

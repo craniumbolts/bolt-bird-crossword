@@ -1,0 +1,281 @@
+{
+  "id": "bank-expert-0013",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "expert",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "DUODENUM",
+      "clue": "The U-shaped first loop of the small intestine, running from the stomach to the jejunum.",
+      "display_answer": "Duodenum",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "DURA",
+      "clue": "The outermost, toughest, most fibrous vascularized membrane surrounding the brain and spinal cord.",
+      "display_answer": "Dura",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "UROGENITAL",
+      "clue": "The combined urinary and genital systems, which are often considered together because of their proximity and shared structures.",
+      "display_answer": "Urogenital system",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 10,
+      "answer": "LIFETABLE",
+      "clue": "An actuarial table describing the probability of death at each age, sometimes including expected reproductive output at each age.",
+      "display_answer": "Life table",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 4,
+      "col": 5,
+      "answer": "LUMPING",
+      "clue": "An informal term for classification changes that merge two or more taxa previously considered separate species into one species.",
+      "display_answer": "Lumping",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "JEJUNUM",
+      "clue": "The long middle section of the small intestine, between the duodenum and ileum.",
+      "display_answer": "Jejunum",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 7,
+      "col": 1,
+      "answer": "GAPE",
+      "clue": "The fleshy edges or opening at the sides of a bird's bill.",
+      "display_answer": "Gape",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 7,
+      "col": 4,
+      "answer": "APTERIA",
+      "clue": "Regions of a bird’s skin that are bare or less densely feathered between feather tracts.",
+      "display_answer": "Apteria",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 10,
+      "col": 1,
+      "answer": "EMARGINATE",
+      "clue": "Describes a tail shape in which the rectrices become slightly longer from the inside out; also called notched.",
+      "display_answer": "Emarginate",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "##DUODENUM#",
+    "##U########",
+    "#UROGENITAL",
+    "##A#######I",
+    "#####L####F",
+    "##JEJUNUM#E",
+    "#####M####T",
+    "#G##APTERIA",
+    "#A###I####B",
+    "#P###N####L",
+    "#EMARGINATE"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "expert-0013"
+}

@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0029",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        "",
+        null,
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "LORE",
+      "clue": "The small area between a bird's eye and the base of its upper beak.",
+      "display_answer": "Lore",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "ILIUM",
+      "clue": "One of the paired bones forming the pelvic girdle; in birds it is fused with the ischium and synsacrum.",
+      "display_answer": "Ilium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "ILEUM",
+      "clue": "The short, final portion of the small intestine, running from the jejunum to the large intestine.",
+      "display_answer": "Ileum",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "MOLT",
+      "clue": "The process in which a bird sheds feathers and grows replacements.",
+      "display_answer": "Molt",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 1,
+      "col": 0,
+      "answer": "OWL",
+      "clue": "A bird group commonly associated with nighttime activity and hunting.",
+      "display_answer": "Owl",
+      "source_urls": [
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/birdsunit1.pdf"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 2,
+      "answer": "EGG",
+      "clue": "The ovum, or female reproductive cell, before and just after fertilization by a sperm cell.",
+      "display_answer": "Egg",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "L#ILIUM",
+    "OWL###O",
+    "R#EGG#L",
+    "E#U###T",
+    "##M####"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0029"
+}

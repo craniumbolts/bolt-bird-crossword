@@ -1,0 +1,269 @@
+{
+  "id": "bank-expert-0007",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "expert",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "AXILLARIES",
+      "clue": "A cluster of feathers in the bird’s underwing area, corresponding to the armpit.",
+      "display_answer": "Axillaries",
+      "source_urls": [
+        "https://www.fws.gov/lab/featheratlas/glossary.html"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "LIFEZONE",
+      "clue": "A geographic region, or an elevational band on mountains, characterized by a distinct group of animal and plant species.",
+      "display_answer": "Life zone",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 0,
+      "col": 7,
+      "answer": "GAPE",
+      "clue": "The fleshy edges or opening at the sides of a bird's bill.",
+      "display_answer": "Gape",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "answer": "APTERIA",
+      "clue": "Regions of a bird’s skin that are bare or less densely feathered between feather tracts.",
+      "display_answer": "Apteria",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "GAMETES",
+      "clue": "The reproductive cells: ova (egg cells) and sperm cells.",
+      "display_answer": "Gametes",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 3,
+      "col": 0,
+      "answer": "LIFETABLE",
+      "clue": "An actuarial table describing the probability of death at each age, sometimes including expected reproductive output at each age.",
+      "display_answer": "Life table",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 5,
+      "col": 0,
+      "answer": "ALLOMETRIC",
+      "clue": "Describes changes in a trait's magnitude related to, but not directly proportional to, changes in another measure.",
+      "display_answer": "Allometric",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "SYRINX",
+      "clue": "The vocal organ of a bird, located near the base of the trachea.",
+      "display_answer": "Syrinx",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "A##L###GAPE",
+    "X##I####P##",
+    "I##F#G##T##",
+    "LIFETABLE##",
+    "L##Z#M##R##",
+    "ALLOMETRIC#",
+    "R##N#T##A##",
+    "I##E#E#####",
+    "E####SYRINX",
+    "S##########",
+    "###########"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "expert-0007"
+}

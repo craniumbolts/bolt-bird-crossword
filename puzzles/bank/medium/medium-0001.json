@@ -1,0 +1,257 @@
+{
+  "id": "bank-medium-0001",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 5,
+      "answer": "CAMBER",
+      "clue": "The curvature of a wing seen in cross-section.",
+      "display_answer": "Camber",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 8,
+      "answer": "BONE",
+      "clue": "Living tissue in a mineralized matrix that supports the body and provides attachment sites for muscles.",
+      "display_answer": "Bone",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "CARINATES",
+      "clue": "Birds that have a keel, or carina, on the sternum; this group includes all flying birds and some flightless birds.",
+      "display_answer": "Carinates",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "CHALAZAE",
+      "clue": "The twisted, string-like coils of egg white that surround and suspend the yolk during development.",
+      "display_answer": "Chalazae",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "CACHING",
+      "clue": "The behaviour of storing food in a hidden place for later retrieval.",
+      "display_answer": "Caching",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "ADOPTION",
+      "clue": "In avian biology, the peaceful acquisition of a lone chick or chicks by adults other than their biological parents.",
+      "display_answer": "Adoption",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "CORRIDORS",
+      "clue": "Long, narrow areas of wildlife habitat that connect larger areas, allowing individuals to move between them.",
+      "display_answer": "Corridors",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#####CAMBER",
+    "########O##",
+    "#####C##N##",
+    "#CHALAZAE##",
+    "#A###R#D###",
+    "#CORRIDORS#",
+    "#H###N#P###",
+    "#I###A#T###",
+    "#N###T#I###",
+    "#G###E#O###",
+    "#####S#N###"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "medium-0001"
+}

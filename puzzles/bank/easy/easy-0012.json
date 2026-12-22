@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0012",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "COMB",
+      "clue": "A fleshy, often serrated structure running along the top of a bird's head, as in domestic chickens.",
+      "display_answer": "Comb",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "OWL",
+      "clue": "A bird group commonly associated with nighttime activity and hunting.",
+      "display_answer": "Owl",
+      "source_urls": [
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/birdsunit1.pdf"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "BACK",
+      "clue": "The dorsal side of a bird's body, between the neck and the rump.",
+      "display_answer": "BACK",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "LIFT",
+      "clue": "The force acting on a moving airfoil perpendicular to the airflow; in level flight or gliding, it acts upward against gravity.",
+      "display_answer": "Lift",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "DIALECT",
+      "clue": "A geographic cluster of similar vocalizations that results from vocalizations being learned.",
+      "display_answer": "Dialect",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "TERN",
+      "clue": "A graceful open-water bird that dives to catch fish near the surface.",
+      "display_answer": "Tern",
+      "source_urls": [
+        "https://www.allaboutbirds.org/guide/Common_Tern"
+      ]
+    }
+  ],
+  "solution": [
+    "##COMB#",
+    "#L#W#A#",
+    "DIALECT",
+    "#F###K#",
+    "#TERN##"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0012"
+}

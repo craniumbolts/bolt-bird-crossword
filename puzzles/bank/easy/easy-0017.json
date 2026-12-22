@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0017",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        null,
+        "",
+        null,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "SWAN",
+      "clue": "A type of waterfowl, grouped with ducks and geese in this bird guide.",
+      "display_answer": "Swan",
+      "source_urls": [
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/birdsunit1.pdf"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 0,
+      "col": 3,
+      "answer": "CERE",
+      "clue": "A leathery band of skin covering the base of a bird's bill, where the nostrils open.",
+      "display_answer": "Cere",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "EGG",
+      "clue": "The ovum, or female reproductive cell, before and just after fertilization by a sperm cell.",
+      "display_answer": "Egg",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "HAWKING",
+      "clue": "A foraging technique in which a bird flies from a perch to catch an insect in midair, then returns to a perch.",
+      "display_answer": "Hawking",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "IBA",
+      "clue": "Abbreviation for Important Bird Area.",
+      "display_answer": "IBA",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "CRANE",
+      "clue": "A member of the Gruidae family; the Whooping Crane is one example.",
+      "display_answer": "Crane",
+      "source_urls": [
+        "https://www.allaboutbirds.org/guide/Whooping_Crane"
+      ]
+    }
+  ],
+  "solution": [
+    "#S#CERE",
+    "#W####G",
+    "HAWKING",
+    "#N##B##",
+    "##CRANE"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0017"
+}

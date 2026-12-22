@@ -1,0 +1,257 @@
+{
+  "id": "bank-medium-0004",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 5,
+      "answer": "DERMIS",
+      "clue": "The inner layer of the skin, just beneath the epidermis, containing blood vessels, muscles, and nerves.",
+      "display_answer": "Dermis",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "ECLIPSE",
+      "clue": "A brief period of dull-colored plumage worn by some adult birds, such as ducks, after the breeding season.",
+      "display_answer": "Eclipse",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "HUMERUS",
+      "clue": "The bone that supports the brachium, or upper arm of a bird's wing.",
+      "display_answer": "Humerus",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 2,
+      "col": 9,
+      "answer": "CARPALS",
+      "clue": "The bones of a bird's wrist, reduced and fused into two bones.",
+      "display_answer": "Carpals",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "COURTSHIP",
+      "clue": "Behaviour involving displays that help birds acquire mates, maintain pair bonds, or coordinate breeding.",
+      "display_answer": "Courtship",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 5,
+      "col": 1,
+      "answer": "CAECA",
+      "clue": "In birds, side-pouches opening into the large intestine or rectum.",
+      "display_answer": "Caeca",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "answer": "CAMBER",
+      "clue": "The curvature of a wing seen in cross-section.",
+      "display_answer": "Camber",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#####DERMIS",
+    "####H#C####",
+    "####U#L##C#",
+    "####M#I##A#",
+    "####E#P##R#",
+    "#COURTSHIP#",
+    "#A##U#E##A#",
+    "#E##S####L#",
+    "#C#######S#",
+    "CAMBER#####",
+    "###########"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "medium-0004"
+}

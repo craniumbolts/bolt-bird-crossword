@@ -1,0 +1,281 @@
+{
+  "id": "bank-medium-0023",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "answer": "BRONCHI",
+      "clue": "The two major air tubes branching from the lower end of a bird's trachea, one entering each lung.",
+      "display_answer": "Bronchi",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "BOWERBIRDS",
+      "clue": "A passerine family whose males attract females by building and decorating elaborate structures called bowers.",
+      "display_answer": "Bowerbirds",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "CLUTCH",
+      "clue": "The complete set of eggs laid by a female for a single nesting attempt.",
+      "display_answer": "Clutch",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 10,
+      "answer": "CALAMUS",
+      "clue": "The hollow lower part of a feather shaft, which lacks vanes.",
+      "display_answer": "Calamus",
+      "source_urls": [
+        "https://www.fws.gov/lab/featheratlas/glossary.html"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 4,
+      "answer": "FURCULA",
+      "clue": "The V-shaped bone of a bird's pectoral girdle, formed by the fused clavicles; also called the wishbone.",
+      "display_answer": "FURCULA",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "HUMERUS",
+      "clue": "The bone that supports the brachium, or upper arm of a bird's wing.",
+      "display_answer": "Humerus",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "BRACHIUM",
+      "clue": "The upper, proximal portion of a bird's forelimb or wing, containing the humerus.",
+      "display_answer": "Brachium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "CAMBER",
+      "clue": "The curvature of a wing seen in cross-section.",
+      "display_answer": "Camber",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "answer": "ESOPHAGUS",
+      "clue": "A thin, muscular tube that carries food from the pharynx to the stomach.",
+      "display_answer": "Esophagus",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#BRONCHI###",
+    "#O###L####C",
+    "#W##FURCULA",
+    "#E###T####L",
+    "#R###C#H##A",
+    "#BRACHIUM#M",
+    "#I#####M##U",
+    "#R#CAMBER#S",
+    "#D#####R###",
+    "ESOPHAGUS##",
+    "#######S###"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "medium-0023"
+}

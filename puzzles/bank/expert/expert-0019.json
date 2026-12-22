@@ -1,0 +1,257 @@
+{
+  "id": "bank-expert-0019",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "expert",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        ""
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "ZYGOTE",
+      "clue": "The fertilized egg: the single-celled product of the union of the male sperm-cell nucleus and the female ovum nucleus.",
+      "display_answer": "ZYGOTE",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "FIBULA",
+      "clue": "The thinner of the two lower hind-limb bones; in birds it is reduced to a slender bone alongside the tibiotarsus.",
+      "display_answer": "Fibula",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 3,
+      "col": 2,
+      "answer": "HOOKLETS",
+      "clue": "Tiny hooks on feather barbules that catch onto neighboring barbules and help hold the feather vanes together.",
+      "display_answer": "Hooklets",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 3,
+      "col": 4,
+      "answer": "SYRINX",
+      "clue": "The vocal organ of a bird, located near the base of the trachea.",
+      "display_answer": "Syrinx",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 4,
+      "col": 10,
+      "answer": "HUMERAL",
+      "clue": "Relating to the humerus, the bone supporting the upper arm or wing.",
+      "display_answer": "Humeral",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "LIFETABLE",
+      "clue": "An actuarial table describing the probability of death at each age, sometimes including expected reproductive output at each age.",
+      "display_answer": "Life table",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 9,
+      "col": 4,
+      "answer": "FURCULA",
+      "clue": "The fused collarbones of a bird, commonly called the wishbone.",
+      "display_answer": "Furcula",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "###########",
+    "###########",
+    "#####Z#F###",
+    "##H#SYRINX#",
+    "##O##G#B##H",
+    "##O##O#U##U",
+    "##K##T#L##M",
+    "##LIFETABLE",
+    "##E#######R",
+    "##T#FURCULA",
+    "##S#######L"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "expert-0019"
+}

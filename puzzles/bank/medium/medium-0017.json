@@ -1,0 +1,257 @@
+{
+  "id": "bank-medium-0017",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "BARBICELS",
+      "clue": "Tiny hooks on feather barbules that attach to neighboring barbules and help hold a feather vane together.",
+      "display_answer": "BARBICELS",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "KIDNEYS",
+      "clue": "Paired organs of the excretory system that remove waste products from the blood and help maintain the balance of salt ions.",
+      "display_answer": "Kidneys",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "DISTAL",
+      "clue": "Positioned away from the center of the body or from the origin of a structure.",
+      "display_answer": "Distal",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "BOWERBIRDS",
+      "clue": "A passerine family whose males attract females by building and decorating elaborate structures called bowers.",
+      "display_answer": "Bowerbirds",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 1,
+      "answer": "BARBULES",
+      "clue": "Small branches extending from the barbs of a feather; neighboring ones hook together to hold the vane intact.",
+      "display_answer": "BARBULES",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 5,
+      "col": 3,
+      "answer": "BRISTLES",
+      "clue": "Specialized contour feathers with a stiffened shaft and no barbs along the outer parts.",
+      "display_answer": "Bristles",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 9,
+      "col": 0,
+      "answer": "DERMIS",
+      "clue": "The inner layer of the skin, just beneath the epidermis, containing blood vessels, muscles, and nerves.",
+      "display_answer": "Dermis",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "###########",
+    "#####B###K#",
+    "#####A#D#I#",
+    "#BOWERBIRDS",
+    "#A###B#S#N#",
+    "#R#BRISTLES",
+    "#B###C#A#Y#",
+    "#U###E#L#S#",
+    "#L###L#####",
+    "DERMIS#####",
+    "#S#########"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "medium-0017"
+}

@@ -1,0 +1,281 @@
+{
+  "id": "bank-expert-0029",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "expert",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "CORACOIDS",
+      "clue": "Strong paired bones of a bird's pectoral girdle that brace the shoulder joint during flight.",
+      "display_answer": "CORACOIDS",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 0,
+      "col": 2,
+      "answer": "BARBICELS",
+      "clue": "Tiny hooks on feather barbules that attach neighbouring barbules to form a vane.",
+      "display_answer": "Barbicels",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "AERODYNAMIC",
+      "clue": "Relating to the forces and movement of air around a flying bird.",
+      "display_answer": "Aerodynamic",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 0,
+      "col": 9,
+      "answer": "LUMPING",
+      "clue": "An informal term for classification changes that merge two or more taxa previously considered separate species into one species.",
+      "display_answer": "Lumping",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "FILOPLUME",
+      "clue": "A hairlike feather with few or no barbs and sensory receptors near its base.",
+      "display_answer": "Filoplume",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "LIFEZONE",
+      "clue": "A geographic region, or an elevational band on mountains, characterized by a distinct group of animal and plant species.",
+      "display_answer": "Life zone",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "ZYGOTE",
+      "clue": "The fertilized egg: the single-celled product of the union of the male sperm-cell nucleus and the female ovum nucleus.",
+      "display_answer": "ZYGOTE",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 7,
+      "col": 0,
+      "answer": "DURA",
+      "clue": "The outermost, toughest, most fibrous vascularized membrane surrounding the brain and spinal cord.",
+      "display_answer": "Dura",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 9,
+      "direction": "across",
+      "row": 10,
+      "col": 1,
+      "answer": "PECTEN",
+      "clue": "A highly vascularized structure projecting from the choroid layer into the vitreous body of a bird's eye.",
+      "display_answer": "Pecten",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "C#BARBICELS",
+    "O##E#####U#",
+    "R##R#F#L#M#",
+    "A##O#I#I#P#",
+    "C##D#L#F#I#",
+    "O#ZYGOTE#N#",
+    "I##N#P#Z#G#",
+    "DURA#L#O###",
+    "S##M#U#N###",
+    "###I#M#E###",
+    "#PECTEN####"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "expert-0029"
+}

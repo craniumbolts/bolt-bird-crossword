@@ -1,0 +1,269 @@
+{
+  "id": "bank-medium-0028",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "ALTRICIAL",
+      "clue": "Describes young birds that hatch undeveloped and in many cases naked or with sparse down, requiring complete parental care.",
+      "display_answer": "ALTRICIAL",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "FURCULA",
+      "clue": "The V-shaped bone of a bird's pectoral girdle, formed by the fused clavicles; also called the wishbone.",
+      "display_answer": "FURCULA",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 2,
+      "col": 6,
+      "answer": "CAECA",
+      "clue": "In birds, side-pouches opening into the large intestine or rectum.",
+      "display_answer": "Caeca",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 3,
+      "col": 10,
+      "answer": "URETERS",
+      "clue": "Two tubes, one leading from each kidney, that carry urine to the cloaca in birds.",
+      "display_answer": "Ureters",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "YOLKSAC",
+      "clue": "The extra-embryonic membrane inside a bird's egg that surrounds the developing embryo's yolk.",
+      "display_answer": "YOLKSAC",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "BRONCHI",
+      "clue": "The two major air tubes branching from the lower end of a bird's trachea, one entering each lung.",
+      "display_answer": "Bronchi",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "BONE",
+      "clue": "Living tissue in a mineralized matrix that supports the body and provides attachment sites for muscles.",
+      "display_answer": "Bone",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "BARBULES",
+      "clue": "Small branches extending from the barbs of a feather; neighboring ones hook together to hold the vane intact.",
+      "display_answer": "BARBULES",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "###########",
+    "########A##",
+    "###FURCULA#",
+    "######A#T#U",
+    "####Y#E#R#R",
+    "##BRONCHI#E",
+    "##O#L#A#C#T",
+    "##N#K###I#E",
+    "##E#S###A#R",
+    "###BARBULES",
+    "####C######"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "medium-0028"
+}

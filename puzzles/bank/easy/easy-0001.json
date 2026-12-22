@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0001",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        null,
+        null,
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        null,
+        "",
+        null,
+        ""
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "answer": "COMB",
+      "clue": "A fleshy, often serrated structure running along the top of a bird's head, as in domestic chickens.",
+      "display_answer": "Comb",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "BARBS",
+      "clue": "The parallel branches extending from a feather’s central shaft.",
+      "display_answer": "Barbs",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "FEMUR",
+      "clue": "The bone that supports the upper hind limb, or thigh.",
+      "display_answer": "Femur",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 0,
+      "answer": "CERE",
+      "clue": "A leathery band of skin covering the base of a bird's bill, where the nostrils open.",
+      "display_answer": "Cere",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "EARDRUM",
+      "clue": "The tympanic membrane that separates the outer ear from the middle ear.",
+      "display_answer": "Eardrum",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "EGG",
+      "clue": "The ovum, or female reproductive cell, before and just after fertilization by a sperm cell.",
+      "display_answer": "Egg",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#COMB#F",
+    "C###A#E",
+    "EARDRUM",
+    "R###B#U",
+    "EGG#S#R"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0001"
+}

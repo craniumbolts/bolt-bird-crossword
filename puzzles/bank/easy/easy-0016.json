@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0016",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        null,
+        "",
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "answer": "CANOPY",
+      "clue": "The upper, continuous layer of vegetation in a forest.",
+      "display_answer": "Canopy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "CRANE",
+      "clue": "A member of the Gruidae family; the Whooping Crane is one example.",
+      "display_answer": "Crane",
+      "source_urls": [
+        "https://www.allaboutbirds.org/guide/Whooping_Crane"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "OWL",
+      "clue": "A bird group commonly associated with nighttime activity and hunting.",
+      "display_answer": "Owl",
+      "source_urls": [
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/birdsunit1.pdf"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "WATTLES",
+      "clue": "Ornamental folds of skin that hang from the head or neck of some birds.",
+      "display_answer": "WATTLES",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "EGG",
+      "clue": "The ovum, or female reproductive cell, before and just after fertilization by a sperm cell.",
+      "display_answer": "Egg",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "TERN",
+      "clue": "A graceful open-water bird that dives to catch fish near the surface.",
+      "display_answer": "Tern",
+      "source_urls": [
+        "https://www.allaboutbirds.org/guide/Common_Tern"
+      ]
+    }
+  ],
+  "solution": [
+    "#CANOPY",
+    "#R##W##",
+    "WATTLES",
+    "#N###G#",
+    "TERN#G#"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0016"
+}

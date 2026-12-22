@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0004",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        "",
+        "",
+        "",
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 0,
+      "answer": "CALL",
+      "clue": "A bird vocalization that is usually shorter and simpler than a typical song.",
+      "display_answer": "Call",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 0,
+      "answer": "CERE",
+      "clue": "A leathery band of skin covering the base of a bird's bill, where the nostrils open.",
+      "display_answer": "Cere",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "LORE",
+      "clue": "The small area between a bird's eye and the base of its upper beak.",
+      "display_answer": "Lore",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "ILIUM",
+      "clue": "One of the paired bones forming the pelvic girdle; in birds it is fused with the ischium and synsacrum.",
+      "display_answer": "Ilium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "OWL",
+      "clue": "A bird group commonly associated with nighttime activity and hunting.",
+      "display_answer": "Owl",
+      "source_urls": [
+        "https://dnr.illinois.gov/content/dam/soi/en/web/dnr/education/documents/birdsunit1.pdf"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "FEMUR",
+      "clue": "The bone that supports the upper hind limb, or thigh.",
+      "display_answer": "Femur",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "CALL#I#",
+    "E##OWL#",
+    "R##R#I#",
+    "E#FEMUR",
+    "#####M#"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0004"
+}

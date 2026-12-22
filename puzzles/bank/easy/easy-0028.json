@@ -1,0 +1,141 @@
+{
+  "id": "bank-easy-0028",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        null,
+        "",
+        null,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        "",
+        "",
+        ""
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "FLANK",
+      "clue": "The side of a bird's body behind and above the leg.",
+      "display_answer": "Flank",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 0,
+      "col": 3,
+      "answer": "IBIS",
+      "clue": "A wading bird; members of this group have curved bills, often used to probe mud.",
+      "display_answer": "Ibis",
+      "source_urls": [
+        "https://www.audubon.org/magazine/ask-kenn-egret-ibis-flamingo-heron-stork-whats-difference"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 3,
+      "answer": "ILIUM",
+      "clue": "One of the paired bones forming the pelvic girdle; in birds it is fused with the ischium and synsacrum.",
+      "display_answer": "Ilium",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "IBA",
+      "clue": "Abbreviation for Important Bird Area.",
+      "display_answer": "IBA",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "HABITAT",
+      "clue": "The physical surroundings in which an organism lives, including physical factors and living organisms.",
+      "display_answer": "Habitat",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 4,
+      "col": 3,
+      "answer": "MOLT",
+      "clue": "The process in which a bird sheds feathers and grows replacements.",
+      "display_answer": "Molt",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#F#IBIS",
+    "#L#L#B#",
+    "HABITAT",
+    "#N#U###",
+    "#K#MOLT"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0028"
+}
