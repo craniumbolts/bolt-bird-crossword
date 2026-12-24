@@ -1,0 +1,145 @@
+{
+  "id": "bolt-2026-12-25-easy",
+  "date": "2026-12-25",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "easy",
+  "grid": {
+    "rows": 5,
+    "cols": 7,
+    "cells": [
+      [
+        null,
+        "",
+        null,
+        null,
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        ""
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 1,
+      "answer": "LENS",
+      "clue": "The structure near the front of the eye that changes curvature to focus images at different distances on the retina.",
+      "display_answer": "Lens",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "across",
+      "row": 0,
+      "col": 4,
+      "answer": "IBA",
+      "clue": "Abbreviation for Important Bird Area.",
+      "display_answer": "IBA",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 4,
+      "answer": "ILEUM",
+      "clue": "The short, final portion of the small intestine, running from the jejunum to the large intestine.",
+      "display_answer": "Ileum",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 0,
+      "col": 6,
+      "answer": "AXIS",
+      "clue": "The second cervical vertebra in a bird's neck.",
+      "display_answer": "AXIS",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "NAPE",
+      "clue": "The back of a bird’s neck.",
+      "display_answer": "Nape",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 4,
+      "col": 2,
+      "answer": "COMB",
+      "clue": "A fleshy, often serrated structure running along the top of a bird's head, as in domestic chickens.",
+      "display_answer": "Comb",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#L##IBA",
+    "#E##L#X",
+    "#NAPE#I",
+    "#S##U#S",
+    "##COMB#"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "easy-0024",
+  "editorial_review": {
+    "status": "review_required",
+    "note": "Selected at random from the pre-generated puzzle bank. Structural validation is required; source and editorial review are still required."
+  }
+}

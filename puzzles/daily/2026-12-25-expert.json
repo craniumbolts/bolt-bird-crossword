@@ -1,0 +1,273 @@
+{
+  "id": "bolt-2026-12-25-expert",
+  "date": "2026-12-25",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "expert",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        "",
+        "",
+        "",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null,
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "answer": "HCP",
+      "clue": "Abbreviation for a habitat conservation plan, a plan specifying steps to minimize harm to endangered species and their habitats.",
+      "display_answer": "HCP",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 2,
+      "answer": "CIRCANNUAL",
+      "clue": "Describes cycles of behaviour, growth, or physiology that occur on an approximately yearly basis and are regulated by an internal biological clock.",
+      "display_answer": "Circannual",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 0,
+      "answer": "BARBICELS",
+      "clue": "Tiny hooks on feather barbules that attach neighbouring barbules to form a vane.",
+      "display_answer": "Barbicels",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CYTOPLASM",
+      "clue": "The contents of a cell outside the nucleus but within the cell membrane.",
+      "display_answer": "Cytoplasm",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "EMARGINATE",
+      "clue": "Describes a tail shape in which the rectrices become slightly longer from the inside out; also called notched.",
+      "display_answer": "Emarginate",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 2,
+      "col": 0,
+      "answer": "AERODYNAMIC",
+      "clue": "Relating to the forces and movement of air around a flying bird.",
+      "display_answer": "Aerodynamic",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 4,
+      "col": 0,
+      "answer": "BLASTODERM",
+      "clue": "In avian development, the flattened disc of dividing cells on the upper surface of the yolk; the first stage of the embryo.",
+      "display_answer": "Blastoderm",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 8,
+      "direction": "across",
+      "row": 8,
+      "col": 7,
+      "answer": "GAPE",
+      "clue": "The fleshy edges or opening at the sides of a bird's bill.",
+      "display_answer": "Gape",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#HCP#######",
+    "B#I##C##E##",
+    "AERODYNAMIC",
+    "R#C##T##A##",
+    "BLASTODERM#",
+    "I#N##P##G##",
+    "C#N##L##I##",
+    "E#U##A##N##",
+    "L#A##S#GAPE",
+    "S#L##M##T##",
+    "########E##"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "expert-0021",
+  "editorial_review": {
+    "status": "review_required",
+    "note": "Selected at random from the pre-generated puzzle bank. Structural validation is required; source and editorial review are still required."
+  }
+}
