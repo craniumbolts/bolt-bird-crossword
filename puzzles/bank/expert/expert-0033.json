@@ -1,0 +1,245 @@
+{
+  "id": "bank-expert-0033",
+  "date": "2099-01-01",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "expert",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "HCP",
+      "clue": "Abbreviation for a habitat conservation plan, a plan specifying steps to minimize harm to endangered species and their habitats.",
+      "display_answer": "HCP",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "CORACOIDS",
+      "clue": "Strong paired bones of a bird's pectoral girdle that brace the shoulder joint during flight.",
+      "display_answer": "CORACOIDS",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 3,
+      "col": 3,
+      "answer": "HERTZ",
+      "clue": "A measure of sound frequency, in cycles per second.",
+      "display_answer": "Hertz",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "FURCULA",
+      "clue": "The fused collarbones of a bird, commonly called the wishbone.",
+      "display_answer": "Furcula",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "LUMPING",
+      "clue": "An informal term for classification changes that merge two or more taxa previously considered separate species into one species.",
+      "display_answer": "Lumping",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "TARSUS",
+      "clue": "The lower leg segment between a bird's ankle and toes.",
+      "display_answer": "Tarsus",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "###########",
+    "####HCP####",
+    "#####O#####",
+    "###HERTZ###",
+    "#####A#####",
+    "##FURCULA##",
+    "#####O#####",
+    "#LUMPING###",
+    "#####D#####",
+    "##TARSUS###",
+    "###########"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "expert-0033"
+}

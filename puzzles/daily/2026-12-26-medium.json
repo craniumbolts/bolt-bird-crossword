@@ -1,0 +1,261 @@
+{
+  "id": "bolt-2026-12-26-medium",
+  "date": "2026-12-26",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "medium",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 1,
+      "answer": "GEOPHAGY",
+      "clue": "The consumption of soil, clay, or sand.",
+      "display_answer": "Geophagy",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "HOMEOTHERM",
+      "clue": "An organism that maintains its internal body temperature at a constant or nearly constant level regardless of environmental conditions.",
+      "display_answer": "Homeotherm",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "BONE",
+      "clue": "Living tissue in a mineralized matrix that supports the body and provides attachment sites for muscles.",
+      "display_answer": "Bone",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 4,
+      "col": 7,
+      "answer": "URETERS",
+      "clue": "Two tubes, one leading from each kidney, that carry urine to the cloaca in birds.",
+      "display_answer": "Ureters",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "DENTARY",
+      "clue": "In birds, the bone forming each side of the lower beak.",
+      "display_answer": "Dentary",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "COVERTS",
+      "clue": "The smaller feathers that partly overlie the flight feathers of the wing and tail at their bases.",
+      "display_answer": "COVERTS",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "HUMERUS",
+      "clue": "The bone that supports the brachium, or upper arm of a bird's wing.",
+      "display_answer": "Humerus",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#GEOPHAGY##",
+    "#####O#####",
+    "#####M#####",
+    "##BONE#####",
+    "#####O#U###",
+    "##DENTARY##",
+    "#####H#E###",
+    "##COVERTS##",
+    "#####R#E###",
+    "###HUMERUS#",
+    "#######S###"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "medium-0003",
+  "editorial_review": {
+    "status": "review_required",
+    "note": "Selected at random from the pre-generated puzzle bank. Structural validation is required; source and editorial review are still required."
+  }
+}

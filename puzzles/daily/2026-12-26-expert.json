@@ -1,0 +1,273 @@
+{
+  "id": "bolt-2026-12-26-expert",
+  "date": "2026-12-26",
+  "title": "Bolt Bird Crossword",
+  "edition": "Mini",
+  "difficulty": "expert",
+  "grid": {
+    "rows": 11,
+    "cols": 11,
+    "cells": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        null,
+        "",
+        null,
+        "",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        null,
+        null
+      ]
+    ]
+  },
+  "entries": [
+    {
+      "number": 1,
+      "direction": "across",
+      "row": 0,
+      "col": 5,
+      "answer": "HERTZ",
+      "clue": "A measure of sound frequency, in cycles per second.",
+      "display_answer": "Hertz",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 1,
+      "direction": "down",
+      "row": 0,
+      "col": 5,
+      "answer": "HYPERPHAGIA",
+      "clue": "Excessive eating or an unusually high rate of food consumption.",
+      "display_answer": "Hyperphagia",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 2,
+      "direction": "down",
+      "row": 0,
+      "col": 7,
+      "answer": "RACHIS",
+      "clue": "The upper portion of a feather shaft, to which the barbs are attached.",
+      "display_answer": "Rachis",
+      "source_urls": [
+        "https://www.fws.gov/lab/featheratlas/glossary.html"
+      ]
+    },
+    {
+      "number": 3,
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "ALLOMETRIC",
+      "clue": "Describes changes in a trait's magnitude related to, but not directly proportional to, changes in another measure.",
+      "display_answer": "Allometric",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 4,
+      "direction": "down",
+      "row": 1,
+      "col": 3,
+      "answer": "PREMAXILLA",
+      "clue": "The main bone forming each side of a bird's upper beak; the two halves together are the premaxillary bones.",
+      "display_answer": "PREMAXILLA",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 5,
+      "direction": "across",
+      "row": 2,
+      "col": 5,
+      "answer": "PECTEN",
+      "clue": "A highly vascularized structure projecting from the choroid layer into the vitreous body of a bird's eye.",
+      "display_answer": "Pecten",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 6,
+      "direction": "across",
+      "row": 8,
+      "col": 5,
+      "answer": "GAPE",
+      "clue": "The fleshy edges or opening at the sides of a bird's bill.",
+      "display_answer": "Gape",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    },
+    {
+      "number": 7,
+      "direction": "across",
+      "row": 10,
+      "col": 1,
+      "answer": "CHALAZAE",
+      "clue": "The usually milky, string-like coils of egg white that surround and suspend a bird's yolk.",
+      "display_answer": "CHALAZAE",
+      "source_urls": [
+        "https://academy.allaboutbirds.org/bird-academys-a-to-z-glossary-of-bird-terms/"
+      ]
+    }
+  ],
+  "solution": [
+    "#####HERTZ#",
+    "#A#P#Y#A###",
+    "#L#R#PECTEN",
+    "#L#E#E#H###",
+    "#O#M#R#I###",
+    "#M#A#P#S###",
+    "#E#X#H#####",
+    "#T#I#A#####",
+    "#R#L#GAPE##",
+    "#I#L#I#####",
+    "#CHALAZAE##"
+  ],
+  "status": "generated_review_required",
+  "bank_id": "expert-0028",
+  "editorial_review": {
+    "status": "review_required",
+    "note": "Selected at random from the pre-generated puzzle bank. Structural validation is required; source and editorial review are still required."
+  }
+}
